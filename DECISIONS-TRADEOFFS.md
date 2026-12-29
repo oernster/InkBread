@@ -13,7 +13,7 @@ faults and history. Someone who wants to be led by the hand through a first loaf
 **No verdict on which bread is best.** Lists can be sorted by name, kind, country or grain and by nothing that judges. A reader who
 wants a recommendation has to look elsewhere.
 
-**No price, no shop and no maker of today.** The app helps nobody to sell. Names a baker sees every week are missing from it.
+**No shop's price, no shop and no maker of today.** The app helps nobody to sell; the only prices are the reader's own. Names a baker sees every week are missing from it.
 
 **No advice on health and nothing called free of gluten.** A grain is said to hold gluten only where a public authority names it. The
 app cannot help someone who bakes for an allergy.
@@ -75,10 +75,31 @@ judge the flour.
 
 **No heat treatment of flour at home.** The authorities advise against it. The page says that and stops there.
 
-**No diary of bakes yet.** Notes by hand are there for each bread. They cannot be sorted, counted or copied.
-
 **New figures come with a new version of the app, not by download.** The app asks for nothing but articles and the code stays small. A
 harvest published after a version was made is not in it.
+
+## What the reader writes
+
+**A diary marked as the reader's own.** What is written there is not checked and never mixed with what the app holds. The app will not point out a slip.
+
+**A bake keeps its formula as it was on the day.** Changing the formula later does not change what was baked. The same ingredients are stored again with each bake.
+
+**The starter is a part of its own in the percentages.** Its flour and water are not shared out, since what is in it is seldom known. The water shown is less than the
+whole dough holds; the page says so.
+
+**The reader has the last word on what counts as flour.** The app first goes by the name, which can be wrong for a mix or a home-made meal. Percentages can then be set up in a way no
+other baker would read.
+
+**What was not written down is a gap, never a nought or a guess.** Heights far apart are not joined and an untimed phase is a question mark. A careless diary gives few answers.
+
+**A loaf's cost waits for every price.** The sum of the rest is shown beside what is missing. Even water needs a price before the loaf has one.
+
+**Bakes stand side by side without a verdict.** The flour, the weather and the hand change too. The app rarely gives the plain answer a baker hopes for.
+
+**No reminder to feed or to bake.** The app does not run while it is closed. Someone who forgets a starter gets no help from it.
+
+**A copy brought in adds only what is new.** Nothing on the tablet is replaced; an entry that has changed since comes in beside the one here. The reader is left with two
+to sort out. Pages of notes are not part of a copy.
 
 ## Pictures and drawings
 

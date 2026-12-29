@@ -22,6 +22,9 @@ are the golden images in `cmd/screenshot/testdata`, one for each layout.
 | I-12 | The sums of the laboratory hold; what cannot be worked out is refused in words | `TestTheWorkedExamples`, `TestRefusals` in `internal/application`; the tests of `internal/domain/dough` |
 | I-13 | A photograph that is not the one chosen or whose licence does not let it be passed on stops the packing | `TestEachPartFindsItsFault` in `cmd/packinkbread` |
 | I-14 | No page gives a rising time of the app's own; every page where dough is handled carries an authority's words on raw flour | `TestNoRisingTime`, `TestRawFlour` in `internal/application` |
+| I-15 | What the reader writes down is kept until the reader deletes it; what cannot be saved stays on the page and is said to be unsaved | the shared `application/diary` tests (`TestDeleting`, `TestASaveThatFails`); `TestEntriesAfterARestart` in the shared `infrastructure/records` |
+| I-16 | A bake keeps its formula as it was on the day | `TestABakeKeepsItsFormula` in `internal/application` |
+| I-17 | Two heights are joined only when nothing is missing between them | `TestGaps` in `internal/domain/rise`; `TestHowFarAStarterRose` in `internal/application` |
 
 ## 2. Layers
 
@@ -29,7 +32,9 @@ are the golden images in `cmd/screenshot/testdata`, one for each layout.
 internal/domain/
   breads                    the breads: what they are chosen by, sorted by and found by
   world                     the customs with their days; the protected names
-  dough                     baker's percentages, preferments, warmth, ice, loss, blends, units, a plan counted backwards
+  dough                     baker's percentages, preferments, warmth, ice, loss, blends, units, a plan counted backwards;
+                            the percentages of a formula of the reader's
+  rise                      the heights of a starter in its jar: how far it rose, where nothing was written down
   measured                  the sets of measured figures and the harvests
   workshop                  what goes into a recipe by weight; the faults with their causes
 internal/application        what the app does: Book (the page behind every link and every word it shows), with
@@ -78,21 +83,35 @@ The pages of a thing, a list, a moment, a person, a patent and a recipe are thos
 
 A tool takes its settings from the shared dials, asks `domain/dough` and lays out what comes back. The domain answers a result or
 the reason why there is none; the page writes that reason in the result's place with the settings that would mend it. No tool keeps
-anything but its settings.
+anything but its settings, save when the reader taps "Keep this feeding": that writes an entry of My bread.
 
-### 3.5 The loop
+### 3.5 My bread
+
+What the reader writes down is a `record.Entry` of the shared module: a kind, a number never given again, its fields and its ingredients.
+`application/mine.go` says which kinds InkBread keeps, a bake, a formula, a starter, a feeding and a flour, with the fields of each; the shared
+`application/diary` writes, changes, deletes and copies them and works out their cost. The pages that only InkBread has are in files of their own:
+`minehome.go`, `bake.go`, `hours.go`, `together.go`, `formula.go`, `starters.go`, `risen.go` and `myflours.go`, with `sheet.go` for an entry of several figures
+and `minedrawings.go` for the bars.
+
+A bake takes the ingredients of its formula with it, so a later change of the formula leaves it alone. Whether an ingredient is flour is first told by its name; what
+the reader says outranks that and is kept with the entry. A tap that changes an entry is a `leaves.Write`; one that only leads on is a `leaves.To`, so the walk through
+every page changes nothing.
+
+### 3.6 The loop
 
 One goroutine, the shared `ui/atlas/loop`, owns the desk and the screen. A page records the
 places on it that answer a tap as it draws them, so what is drawn and what answers cannot
 differ. An act on a page is a link to another place, a setting changed or both; no subject has code of its own for a tap.
 
-### 3.6 What is kept
+### 3.7 What is kept
 
 | File | Holds |
 |---|---|
 | `~/.config/inkbread/state.json` | the bookmarks, the order of the notes, the pens as they were last left |
 | `~/.config/inkbread/experiments.json` | the settings of the tools and the choices made |
 | `~/.config/inkbread/notes/` | one file for each thing written about |
+| `~/.config/inkbread/mine.json` | the reader's own entries, handwriting included |
+| `~/inkbread-journal/` | a folder for each day's copy: `entries.json`, `bakes.csv`, `formulas.csv`, `starters.csv`, `feedings.csv` and `flours.csv` |
 | `~/.cache/inkbread/articles/` | one file an article, with an index |
 | `~/.cache/inkbread/pictures/` | each picture as fetched |
 
@@ -107,6 +126,7 @@ cannot be read are moved aside and kept.
 | `domain/dates`, `infrastructure/clock` | the day and what has its turn on it |
 | `domain/almanac`, `infrastructure/compendium`, `application/compendium` | things, moments, people, patents, recipes and warnings: held, read, held to their sources and shown |
 | `domain/kitchen`, `domain/dials` | amounts and heats of recipes; the settings of a tool |
+| `domain/record`, `domain/ink`, `application/diary`, `infrastructure/records` | the reader's own entries: what one holds, its handwriting, its pages, its file and its copies |
 | `application/leaves`, `ui/leaf` | pages as data; the one painter of them; the desk over them |
 | `infrastructure/sources`, `photographs`, `answers`, `pace` | holding the data to its sources and making the photographs |
 | `application/atlas`, `ui/atlas`, `ui/atlas/loop` | bookmarks, notes, moves, the head and foot of a page, the search, the run loop |
@@ -130,6 +150,8 @@ cannot be read are moved aside and kept.
 | The sorts of cause of a fault | ours, said on the page | the manual's own | the manual lists causes without sorting them |
 | Flour types of countries | side by side with no table between them | a conversion | their scales measure different things |
 | A recipe | whole and as printed, with its source | mended or made up here | nobody baked it for this app |
+| A starter in a formula of the reader's | a part of its own | its flour and water shared out among the others | what is in it is seldom known and bakers write it as one line |
+| Heights far apart in time | a gap | one line through all | the peak may lie where nobody looked |
 | Weights that a recipe does not state | none worked out | cups turned into grams | what a cup weighs depends on how it is filled |
 | The counts on every page | counted from the data | written down | a bread added would make them wrong |
 | What has no photograph | a page laid out without one | an empty box or a picture of something else | a picture of something else is a wrong statement |

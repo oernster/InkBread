@@ -46,13 +46,14 @@ passed.
 ## What each suite proves
 
 `internal/domain/breads`, `world`, `workshop`: the choosing, sorting and finding of breads; the customs by day; the weights of a recipe and the
-sorts of cause. `dough` and `measured`: the worked examples of REQUIREMENTS.md with every refusal; the harvests and the curves as their sources
+sorts of cause. `rise`: how far a starter rose and where nothing was written down. `dough` and `measured`: the worked examples of REQUIREMENTS.md with every refusal; the harvests and the curves as their sources
 have them.
 
 `internal/application`: every page that a tap leads to is there; the worked examples of the laboratory and what it refuses; every sentence has its
 source; every step with dough and every recipe carries the words on raw flour; no page gives a rising time of its own; nothing is called free of
 gluten, best or invented in a country; lavash's two entries never stand apart; no protected name heads a recipe; the bread of the day, each of them
-once before any comes again.
+once before any comes again. For My bread it taps, writes and types as a reader would: a bake with its hours, a formula and what counts as flour in it, a starter fed
+and measured, a feeding kept from the Laboratory, flours, bakes side by side, what a loaf cost, a deletion and a copy out and in.
 
 `internal/infrastructure/packed`: what is built in reads back whole and as many of each as there should be; every
 photograph is there in both sizes; damaged data is refused, each kind of damage by a planted fault.
@@ -60,7 +61,8 @@ photograph is there in both sizes; damaged data is refused, each kind of damage 
 `tests/fit` starts at the front page of every day and goes everywhere a tap leads, in both layouts: nothing may be cut or
 lie on anything else, the fonts must hold every letter, every button must be large enough for a finger and must lead
 somewhere, no two ways on a page may go by one name and Back must be there. The page that chooses breads is drawn with each box alone and with
-pairs of them; the search is drawn for every name. What the loop does for every such app is tested in reMarkablePro-common.
+pairs of them; the search is drawn for every name. The pages of My bread are walked as well, with short entries, with very long names and many ingredients and with a formula
+begun from each recipe held here. What the loop does for every such app is tested in reMarkablePro-common.
 
 `cmd/screenshot` compares the screens in both layouts with their golden images. Plain
 shapes stand in for the photographs.

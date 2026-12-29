@@ -273,7 +273,7 @@ func (b *Book) percentsOf(id string) (leaves.Leaf, bool) {
 		sum += p.Grams
 	}
 	slices.SortStableFunc(parts, func(x, y weighing) int { return int(math.Copysign(1, y.percent-x.percent)) })
-	left := []leaves.Block{bar("Weights and baker's percentages", "the flour is 100%"), leaves.Draw{What: percents(parts, 470), Low: 58 * len(parts), Most: 130 * len(parts), Weight: 1}}
+	left := []leaves.Block{bar("Weights and baker's percentages", "the flour is 100%"), leaves.Draw{What: percents(parts, 470, largest(parts)), Low: 58 * len(parts), Most: 130 * len(parts), Weight: 1}}
 	right := []leaves.Block{leaves.Name{Name: r.Name, Under: r.Book}, leaves.Facts{Rows: [][2]string{{"All that is weighed", leaves.Num(math.Round(sum)) + " g"}, {"Raised by", m.Raised}}}}
 	if m.Differs {
 		right = append(right, leaves.Note{Words: otherSums})

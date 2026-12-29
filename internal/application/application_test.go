@@ -173,10 +173,10 @@ func TestEveryPageIsThere(t *testing.T) {
 	leafkit.Walk{Book: testkit.Book(), Least: leastPages}.Everywhere(t)
 }
 
-// FR-001, FR-019: eleven subjects under a bread that is another one every day until each with a photograph has come once.
+// FR-001, FR-019: twelve subjects under a bread that is another one every day until each with a photograph has come once.
 func TestTheFrontPage(t *testing.T) {
 	t.Parallel()
-	const subjects = 11
+	const subjects = 12
 	front := testkit.Book().Front()
 	if len(front.Tiles) != subjects || len(testkit.Book().Subjects()) != subjects {
 		t.Errorf("%d tiles", len(front.Tiles))
@@ -257,7 +257,7 @@ func TestWhatTheNumbersCover(t *testing.T) {
 		application.Breads: "262 breads: 201 in full, 61 with a shorter page. 34 of them are next to bread and are marked so. They are those that our sources describe, not all there are.",
 		application.World:  "Of 61 protected names, 7 are applied for", application.Customs: "45 customs", application.Grain: "FAO keeps no line of its own for teff", application.Mill: "33 mills and machines; 17 ovens",
 		application.Dough: "None foretells yours", application.Oven: "None foretells yours", application.Workshop: "211 recipes, whole. None was baked for this app.", application.Faults: "13 faults",
-		application.History: "49 of these 90 moments", application.Laboratory: "is our own",
+		application.History: "49 of these 90 moments", application.Laboratory: "is our own", application.Mine: "what you did not write down is never filled in",
 	} {
 		said := b.Behind(of)
 		if !strings.Contains(said[0], want) || len(said) == 1 {

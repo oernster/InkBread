@@ -71,18 +71,32 @@ type Fresh struct{ Set application.Settings }
 func (f Fresh) Read() (application.Settings, error) { return f.Set, nil }
 func (Fresh) Write(application.Settings) error      { return nil }
 
-// Draw draws every screen over what is built in.
-func Draw(held application.Held, today func() dates.Date, about screens.About, pictures atlas.Pictures, log logging.Logger) ([]shots.Shot, error) {
+// Draw draws the screens that are wanted over what is built in, all of them where wants is nil. What a picture had
+// no room for is logged.
+func Draw(held application.Held, today func() dates.Date, about screens.About, pictures atlas.Pictures, log logging.Logger, wants func(name string) bool) ([]shots.Shot, error) {
 	fonts, err := canvas.NewFonts()
 	if err != nil {
 		return nil, err
 	}
-	b := application.New(held, application.Clock{Today: today, Minute: Noon})
+	b := application.New(held, application.Clock{Today: today, Minute: Noon}, Unwritten(log))
 	var out []shots.Shot
+	draw := func(name string, l surface.Layout, p *leaf.Painter, desk func() *leaves.Desk) {
+		if wants != nil && !wants(name) {
+			return
+		}
+		of := leaf.Shown(desk(), p, "")
+		if len(of.Cut) > 0 {
+			log.Printf("%s, %s: no room for %q", name, l, of.Cut)
+		}
+		out = append(out, shots.Of("inkbread", name, l, of.Frame))
+	}
 	painters := look.Painters(fonts, about, pictures)
 	for l, p := range map[surface.Layout]*leaf.Painter{surface.Landscape: painters.Landscape, surface.Portrait: painters.Portrait} {
 		for _, s := range All(b) {
-			out = append(out, shots.Of("inkbread", s.Name, l, leaf.Shown(s.Desk(b, log), p, "").Frame))
+			draw(s.Name, l, p, func() *leaves.Desk { return s.Desk(b, log) })
+		}
+		for _, s := range Mine(held, log) {
+			draw(s.Name, l, p, func() *leaves.Desk { return Screen{At: s.At}.Desk(s.Book, log) })
 		}
 	}
 	return out, nil

@@ -2,14 +2,14 @@
 
 From grain to golden crust, for the eInk reMarkable Paper Pro device
 
-![The front page in landscape: the bread of the day beside the eleven subjects](docs/inkbread-front-landscape.png)
+![The front page in landscape: the bread of the day beside the twelve subjects](docs/inkbread-front-landscape.png)
 
 *The app's own screens, drawn by `cmd/screenshot`. Held the other way round, the
 tablet shows the [portrait page](docs/screens/inkbread-front-portrait.png).*
 
 A companion to bread. It goes from a bread to its grain, to the mill that ground it, to the oven that baked it and to the people who
 eat it at a wedding or on a feast. It shows a loaf in the oven minute by minute, what salt does to a dough and which cause stands
-behind which fault. What is built in needs no network; the full articles of Wikipedia do.
+behind which fault. My bread is a diary of your own bakes. What is built in needs no network; the full articles of Wikipedia do.
 
 > **Commercial licences available.** InkBread is free and open source under
 > GPL-3.0. If those terms do not suit what you are building, such as a
@@ -27,13 +27,17 @@ bakes bread, eats it or wonders where it comes from. A sliced loaf is as welcome
 
 *One loaf in one oven, to the heights that were measured. It is no forecast for another.*
 
+![A feeding in landscape: nine heights of a starter in its jar, a gap where none was written down and the highest mark at 2.4 times the first](docs/screens/inkbread-mine-feeding-landscape.png)
+
+*My bread, with entries made up for the picture.*
+
 ## Who it is not for
 
 - An unmodified tablet.
 - Anyone who wants advice on health or needs to know that a food is free of an allergen: the app never says so.
 - Anyone who wants to be told how long a dough rises: that goes with its warmth, so InkBread gives no universal rising time.
 - Anyone who wants to turn one country's flour types into another's: the scales measure different things.
-- Anyone looking for a shop, a price or the best bread: there is no price and nothing is judged by quality.
+- Anyone looking for a shop, a shop's price or the best bread: the only prices are those you write down yourself and nothing is judged by quality.
 
 ## What it does
 
@@ -50,6 +54,9 @@ bakes bread, eats it or wonders where it comes from. A sliced loaf is as welcome
 - **History:** 90 dated moments, 25 people and 10 patents. Slavery is told plainly.
 - **Laboratory:** baker's percentages, more or fewer loaves, a preferment, feeding a starter, the water's temperature, ice, the weight lost in baking,
   two flours, units and a plan counted backwards.
+- **My bread:** a diary of your own, by hand or by keys. Bakes with their warmth, their hours as planned and as they went, their weight before and after the oven,
+  crust, crumb and flavour; formulas in baker's percentages, your own or begun from a recipe held here; starters with their feedings and how far each rose; flours with
+  the figures on their bags. Set two or three bakes side by side and see what a loaf cost by your own prices. One button writes a copy of it all on the tablet; it can be brought in again.
 - **Bread of the day** on the front page.
 - **Find** any of them by name, accents or not.
 - **Notes by hand** about any one of them.
@@ -68,9 +75,10 @@ written "not known".
 - It does not forecast your dough or your oven. A study's minutes are those of its own loaves.
 - It has no recipe of its own and names eight breads for which no free one was found. The recipes are printed as their sources have them; nobody has baked them for this app.
 - It does not advise tasting raw dough. Every recipe carries a public authority's words on raw flour.
-- It keeps no diary of your own bakes, only notes by hand.
+- It does not remind you to feed a starter or to bake: it does not run while it is closed. Nor does it say when a starter is ripe.
+- It does not check what you write in My bread. One bake beside another proves little; the page says so. A copy holds no page of Notes.
 
-It asks for no account and uses no AI. Nothing leaves the tablet but the
+What you write in My bread is kept until you delete it. It asks for no account and uses no AI. Nothing leaves the tablet but the
 requests for an article you ask to read. Each names the app, its version and
 this page, as Wikipedia asks.
 
@@ -145,6 +153,9 @@ After a reMarkable software update, AppLoad has to be
 - [Where breads are told of](docs/screens/inkbread-world-landscape.png)
 - [Faults and their causes](docs/screens/inkbread-faults-landscape.png)
 - [A preferment worked out](docs/screens/inkbread-preferment-landscape.png)
+- [One bake of your own](docs/screens/inkbread-mine-bake-portrait.png)
+- [A formula of your own](docs/screens/inkbread-mine-formula-portrait.png)
+- [Three bakes side by side](docs/screens/inkbread-mine-side-landscape.png)
 
 ## Documents
 
@@ -156,11 +167,11 @@ After a reMarkable software update, AppLoad has to be
 
 ## Room on the tablet
 
-InkBread takes about 94 MB, most of it photographs. InkFoundry keeps the old copy until an update is in place, so an update needs about twice that for a moment.
+InkBread takes about 95 MB, most of it photographs. InkFoundry keeps the old copy until an update is in place, so an update needs about twice that for a moment.
 
 Each Wikipedia article you open is kept with its pictures and is not in that figure. The few measured across these apps took 0.5 to 4 MB each. Nothing kept is removed by itself, so it grows as you read. The app does not watch the room left. On a full tablet a new article does not open; nor can what you write be saved. If you mean to read a lot, about 500 MB free is a sensible amount: room for more than a hundred at the larger size.
 
-To clear only the saved articles, open InkFoundry 1.13.0 or later, press More beside the app, then Clear what it saved; the button shows once there is enough to be worth it. Your handwritten notes, bookmarks and settings stay. Reading an article again then needs Wi-Fi, since it is fetched afresh.
+To clear only the saved articles, open InkFoundry 1.13.0 or later, press More beside the app, then Clear what it saved; the button shows once there is enough to be worth it. Your handwritten notes, My bread, bookmarks and settings stay. Reading an article again then needs Wi-Fi, since it is fetched afresh.
 
 ## Supporting the project
 

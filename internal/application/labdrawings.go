@@ -2,6 +2,7 @@ package application
 
 import (
 	"math"
+	"strings"
 
 	"remarkablepro-common/application/leaves"
 
@@ -9,22 +10,43 @@ import (
 )
 
 // percents are parts of a dough as bars beside the flour, every bar on one scale.
-func percents(of []weighing, left float64) leaves.Drawing {
+func percents(of []weighing, left, top float64) leaves.Drawing {
 	const tail, mid, px, big, deepest, share, edge, least = 380, 170, 38, 44, 96, .64, 4, 6
-	top := 0.0
-	for _, p := range of {
-		top = max(top, p.percent)
-	}
 	return func(r leaves.Room) (out []leaves.Mark) {
 		each := r.H / float64(len(of))
 		for i, p := range of {
 			y := each * (float64(i) + .5)
 			deep := min(each*share, deepest)
-			out = append(out, text(p.name, 0, y+13, px, leaves.Start, leaves.Plain, left-14), leaves.Box(left, y-deep/2, max(least, (r.W-left-tail)*p.percent/top), deep, p.fill, edge),
+			out = append(append(out, barName(r, p.name, y, px, left-14, each)...), leaves.Box(left, y-deep/2, max(least, (r.W-left-tail)*p.percent/top), deep, p.fill, edge),
 				text(percentSaid(p.percent), r.W, y+14, big, leaves.End, leaves.Bold, mid-10), text(gramsSaid(p.grams), r.W-mid, y+13, px-2, leaves.End, leaves.Plain, tail-mid-14))
 		}
 		return out
 	}
+}
+
+// largest is the most that any part has in percent.
+func largest(of []weighing) (top float64) {
+	for _, p := range of {
+		top = max(top, p.percent)
+	}
+	return top
+}
+
+// barName is a name before a bar about y, on two lines where one does not hold it and the row is tall enough. What still
+// does not go on is left out behind three points: a reader's names are of any length.
+func barName(r leaves.Room, name string, y float64, px int, room, tall float64) []leaves.Mark {
+	const least, apart, drop, small = 30, 34, 13, 10
+	line := func(words string, y float64, px int) leaves.Mark {
+		return leaves.Text{Words: words, Y: y, Px: px, Least: least, Room: room, Cut: true}
+	}
+	if words := strings.Fields(name); len(words) > 1 && tall >= apart+apart && r.Width(strings.Join(words, " "), least, leaves.Plain) > room {
+		n := 1
+		for r.Width(strings.Join(words[:n+1], " "), least, leaves.Plain) <= room {
+			n++
+		}
+		return []leaves.Mark{line(strings.Join(words[:n], " "), y-apart/2+small, least), line(strings.Join(words[n:], " "), y+apart/2+small, least)}
+	}
+	return []leaves.Mark{line(name, y+drop, px)}
 }
 
 // weights are weights as bars with no share of anything.

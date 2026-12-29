@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"testing"
 
+	"remarkablepro-common/application/diary"
 	"remarkablepro-common/application/leaves"
 	"remarkablepro-common/domain/dials"
 	"remarkablepro-common/domain/surface"
@@ -34,7 +35,7 @@ func boxes(at leaves.Link) bool { return at.Subject == application.Breads && at.
 // FR-002, FR-003, FR-019, FR-021, NFR-LEGIBLE-001, NFR-TOUCH-001: every page in both layouts holds its words, none is a
 // dead end and nothing leads to nowhere.
 func TestEveryPageFits(t *testing.T) {
-	leafkit.Crawl{Book: testkit.Book(), Name: application.Name, Motto: application.Motto, Kinds: []string{"Sources", "Measured", "Worked out", "Schematic"}, Least: leastPages, Fronts: testkit.Fronts(), Leaves: boxes}.Everywhere(t)
+	leafkit.Crawl{Book: testkit.Book(), Name: application.Name, Motto: application.Motto, Kinds: []string{"Sources", "Measured", "Worked out", "Schematic", diary.Yours}, Least: leastPages, Fronts: testkit.Fronts(), Leaves: boxes}.Everywhere(t)
 }
 
 // FR-004: what About says of the app and its sources ends above Back, with a blank strip between them.

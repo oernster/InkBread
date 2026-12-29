@@ -1,5 +1,5 @@
-// Package application is what InkBread tells: a book of eleven subjects over what is built in, each subject in
-// files of its own.
+// Package application is what InkBread tells: a book of eleven subjects over what is built in and one of what
+// the reader writes, each subject in files of its own.
 package application
 
 import (
@@ -7,6 +7,7 @@ import (
 	"strings"
 
 	"remarkablepro-common/application/compendium"
+	"remarkablepro-common/application/diary"
 	"remarkablepro-common/application/leaves"
 	"remarkablepro-common/domain/almanac"
 	"remarkablepro-common/domain/countries"
@@ -40,6 +41,7 @@ const (
 	Faults
 	History
 	Laboratory
+	Mine // what the reader writes down
 )
 
 // The sorts of the things.
@@ -101,10 +103,12 @@ type Book struct {
 	pages   compendium.Pages
 	history *compendium.History
 	clock   Clock
+	mine    *diary.Diary
+	sheet   sheet // what the figures of My bread are entered on
 }
 
-// New is the app over what is built in.
-func New(held Held, clock Clock) *Book {
+// New is the app over what is built in and what the reader wrote before.
+func New(held Held, clock Clock, keeps diary.Deps) *Book {
 	b := &Book{Held: held, clock: clock}
 	b.pages = compendium.Pages{Of: held.Almanac, Rooms: rooms, Asides: b.asides}
 	h := b.told()
@@ -114,6 +118,9 @@ func New(held Held, clock Clock) *Book {
 	}
 	h.Pages = b.pages
 	b.history = h.Opened()
+	keeps.Today = clock.Today
+	b.mine = b.opensMine(keeps)
+	b.offersFlours()
 	return b
 }
 
@@ -151,7 +158,7 @@ var homes = map[string]compendium.Home{
 	fault:              home("the fault", Faults, faultView, subjects[Faults-1], opened(Faults)),
 }
 
-var subjects = []string{"Breads", "The world", "Customs", "Grain and flour", "Mill and oven", "Dough", "In the oven", "Workshop", "Faults", "History", "Laboratory"}
+var subjects = []string{"Breads", "The world", "Customs", "Grain and flour", "Mill and oven", "Dough", "In the oven", "Workshop", "Faults", "History", "Laboratory", "My bread"}
 
 // Subjects are the names of the subjects.
 func (*Book) Subjects() []string { return subjects }
@@ -173,7 +180,7 @@ func (b *Book) Rack() dials.Rack {
 // Settled puts right what the dial turned has upset; no dial here upsets another.
 func (*Book) Settled(set dials.Set, _ string) dials.Set { return set }
 
-// Leaf is a page, whose ways on can be told apart (FR-001 to FR-084).
+// Leaf is a page, whose ways on can be told apart (FR-001 to FR-088).
 func (b *Book) Leaf(at leaves.Link, set dials.Set) (leaves.Leaf, bool) {
 	of, has := b.leaf(at, leaves.Reckoner{Rack: b.Rack(), Set: set})
 	if !has {
@@ -206,6 +213,8 @@ func (b *Book) leaf(at leaves.Link, d leaves.Reckoner) (leaves.Leaf, bool) {
 		return b.past(at)
 	case Laboratory:
 		return b.lab(at, d)
+	case Mine:
+		return b.ours(at, d)
 	}
 	return leaves.Leaf{}, false
 }

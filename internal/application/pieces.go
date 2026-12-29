@@ -58,10 +58,7 @@ func count(n int, one string) string {
 	return figure(n) + " " + one + "s"
 }
 
-func capital(s string) string {
-	of := []rune(s)
-	return strings.ToUpper(string(of[:1])) + string(of[1:])
-}
+func capital(s string) string { return leaves.Capital(s) }
 
 // orUnknown is some things in a row; where no source gives any it says so (FR-005).
 func orUnknown(of []string) string {

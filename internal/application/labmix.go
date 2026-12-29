@@ -41,7 +41,7 @@ func (b *Book) percent(d leaves.Reckoner) leaves.Leaf {
 	for i := range parts {
 		parts[i].percent, _ = dough.Share(parts[i].grams, of.Flour)
 	}
-	w.draw, w.bigs = percents(parts, 230), []leaves.Block{big("Whole dough", gramsSaid(of.All())), big("All parts together", percentSaid(all))}
+	w.draw, w.bigs = percents(parts, 230, largest(parts)), []leaves.Block{big("Whole dough", gramsSaid(of.All())), big("All parts together", percentSaid(all))}
 	return w.leaf()
 }
 
@@ -134,11 +134,12 @@ func (b *Book) starter(d leaves.Reckoner) leaves.Leaf {
 	w := worked{
 		title: "Feed a starter", draw: jars(kept, of), low: 560, bigs: []leaves.Block{big("Starter after feeding", gramsSaid(of.All)), big("Its water after feeding", percentSaid(of.Hydration))},
 		set:  [][]leaves.Setting{{d.Setting(keptDial, "Starter kept", leaves.With("g")), d.Setting(keptWetDial, "Its water", percentSaid)}, {d.Setting(feedFlourDial, "Parts of flour", parts), d.Setting(feedWaterDial, "Parts of water", parts)}},
-		says: []leaves.Block{says("A water of 100% is as much water as flour by weight. A part is as much as the starter you kept.")}, no: []string{"How many hours until it is ripe: that goes with its warmth and with the starter itself."},
+		says: []leaves.Block{says("A water of 100% is as much water as flour by weight. A part is as much as the starter you kept.", "“Keep this feeding” writes it down under My bread, for the starter fed last.")}, no: []string{"How many hours until it is ripe: that goes with its warmth and with the starter itself."},
 	}
 	if all, wetter := int(math.Round(of.All)), int(math.Round(of.Hydration)); d.Rack[aheadDial].Has(all) && d.Rack[aheadWetDial].Has(wetter) {
 		w.foot = append(w.foot, leaves.Button{Label: "As a preferment", Act: leaves.To(leaves.At(Laboratory, prefermentView, ""), leaves.Preset{Dial: aheadDial, To: all}, leaves.Preset{Dial: aheadWetDial, To: wetter})})
 	}
+	w.foot = append([]leaves.Button{b.keepsFeeding(kept, wet, of)}, w.foot...)
 	w.foot = append(w.foot, way("Sourdough", Dough, sourdoughView, ""), again(keptDial, keptWetDial, feedFlourDial, feedWaterDial))
 	return w.leaf()
 }

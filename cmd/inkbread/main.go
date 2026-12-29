@@ -11,11 +11,13 @@ import (
 	"time"
 
 	worded "remarkablepro-common/application/atlas"
+	"remarkablepro-common/application/diary"
 	"remarkablepro-common/application/leaves"
 	"remarkablepro-common/infrastructure/awake"
 	"remarkablepro-common/infrastructure/clock"
 	"remarkablepro-common/infrastructure/launch"
 	"remarkablepro-common/infrastructure/notebooks"
+	"remarkablepro-common/infrastructure/records"
 	"remarkablepro-common/infrastructure/shelf"
 	"remarkablepro-common/infrastructure/statefile"
 	"remarkablepro-common/ui/atlas"
@@ -35,6 +37,9 @@ const (
 	stateFile       = "state.json"
 	experimentsFile = "experiments.json"
 	notesDir        = "notes"
+	entriesFile     = "mine.json"
+	// journalDir is the folder under the reader's own that copies are written to.
+	journalDir = appName + "-journal"
 	// stateFormat versions the state file and that of the experiments.
 	stateFormat = 1
 )
@@ -72,9 +77,16 @@ func run() int {
 	}
 	pictures := atlas.Pictures{Read: packed.Picture, Log: log}
 	notes := notebooks.In(filepath.Join(session.Config, notesDir), log)
-	book := application.New(held, application.Clock{Today: clock.Today, Minute: minute})
+	home, err := os.UserHomeDir()
+	if err != nil { // the copies are then beside the app, which their page says
+		log.Printf("the home folder: %v", err)
+	}
+	book := application.New(held, application.Clock{Today: clock.Today, Minute: minute}, diary.Deps{
+		Store: records.At(filepath.Join(session.Config, entriesFile)), Books: notes, Copies: records.CopiesIn(filepath.Join(home, journalDir), application.Name, log), Log: log,
+	})
 	desk := leaves.Open(book, statefile.New[application.Settings](filepath.Join(session.Config, experimentsFile), stateFormat),
 		statefile.New[worded.State[leaves.Page]](filepath.Join(session.Config, stateFile), stateFormat), notes, log)
+	book.Unwrites(desk.Unwrite)
 
 	ctx, stop := signal.NotifyContext(context.Background(), syscall.SIGTERM, os.Interrupt)
 	defer stop()

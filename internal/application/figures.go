@@ -34,6 +34,7 @@ var behind = [][]string{
 	{faultsBy + " The sorts of cause are ours."},
 	{wiki, "Patents of the United States, read on Google Patents"},
 	{"Rules for water and ice: " + army, wiki},
+	{"Whatever is written there is yours. A formula begun from a recipe held here has its words: " + cookbook},
 }
 
 // covered says for a subject what its numbers cover and what they leave out (FR-004).
@@ -57,6 +58,8 @@ func (b *Book) covered(of leaves.Subject) string {
 		return fmt.Sprintf("%d steps, %d tools and %d recipes, whole. None was baked for this app.", n(step), n(tool), len(b.Almanac.Recipes.All()))
 	case Faults:
 		return fmt.Sprintf("%d faults, as one manual tells them.", n(fault))
+	case Mine:
+		return "Your own bakes, formulas, starters and flours. The shares, sums and losses are worked out here from your figures; what you did not write down is never filled in."
 	case History:
 		return fmt.Sprintf("%d people and %s. ", len(b.Almanac.People.All()), count(len(b.Almanac.Patents.All()), "patent")) + b.leaning()
 	}
@@ -89,6 +92,9 @@ var alone = map[leaves.Subject][]string{
 
 // Entries are what Find finds under a subject, each with its sort (FR-014).
 func (b *Book) Entries(of leaves.Subject) []leaves.Entry {
+	if of == Mine {
+		return b.mine.Entries()
+	}
 	out := leaves.PagesOf(b, of, alone[of]...)
 	if of == World {
 		out = append(out, b.nameEntries()...)

@@ -22,7 +22,7 @@ Whoever reads it on the tablet and whoever builds and maintains it.
 | Phase | Release | Contents |
 |---|---|---|
 | 1 | 1.0.0 | Breads, The world, Customs, Grain and flour, Mill and oven, Dough, In the oven, Workshop, Faults, History, Laboratory; Find, Bookmarks, Notes and About these figures from every page that can use them |
-| 2 | 1.1.0 | My bread: the reader's own bakes, starters, flours and formulas, a photograph-free diary of them and a copy to keep. Named here and not drawn |
+| 2 | 1.1.0 | My bread: the reader's own bakes, starters, flours and formulas, a photograph-free diary of them and a copy to keep |
 
 Won't, in any release planned here: one rising time for everyone, advice on health, prices from a source, shopping, a ranking of breads by quality,
 advice to taste raw dough, heating flour at home, turning one country's flour types into another's.
@@ -510,23 +510,32 @@ Acceptance: 100 units of water at 80 °F for 60 °F need 10.4 of ice; a dough of
 
 ### 3.11 Phase 2: My bread
 
-Named and not drawn. Its drawings come before its code.
-
 **FR-085 My bakes** (Must, phase 2)
-When the reader keeps a bake, InkBread shall hold its date, bread, formula, times, notes by hand and how it came out.
-Acceptance: it is there after a restart and after an update.
+When the reader keeps a bake, InkBread shall hold its date, formula, flour, warmth, weights, phases as planned and as they went, words by hand and how it came out. The formula stays as it was on that day.
+What was not written down says "not written down" and is counted nowhere.
+Acceptance: it is there after a restart and after an update; with 360 g of water to 500 g of flour the bake says 72%, still so after its formula is changed.
 
 **FR-086 My starters and flours** (Must, phase 2)
 InkBread shall hold the reader's starters with their feedings and flours with the figures on the bag. It sends no reminder, since it does not run in the background.
-Acceptance: a feeding worked out in the Laboratory can be kept with one tap.
+Heights over 2 hours apart are not joined on the chart.
+Acceptance: a feeding worked out in the Laboratory can be kept with one tap and goes to the starter fed last; from 4 cm at the feeding to 9.6 cm at 6 hours it rose 2.4 times.
 
 **FR-087 A copy to keep** (Must, phase 2)
 InkBread shall write and read back a copy of all the reader's own entries.
-Acceptance: what is read back equals what was written.
+It says that a copy never holds the pages under Notes.
+Acceptance: what is read back equals what was written; a copy brought in twice adds nothing the second time.
 
 **FR-088 Cost of a loaf** (Could, phase 2)
 InkBread shall work out what a loaf cost from prices the reader has typed; with a price missing it says so and shows no 0.
 Acceptance: one price left empty gives "not worked out".
+
+**FR-089 My formulas** (Must, phase 2)
+InkBread shall hold the reader's formulas with their baker's percentages, begun empty or from a recipe held here. The reader can change what counts as flour; a starter is a part of its own.
+Acceptance: 450 g and 50 g of flour, 365 g of water, 100 g of starter and 10 g of salt give 90, 10, 73, 20 and 2%.
+
+**FR-090 Bakes side by side** (Should, phase 2)
+InkBread shall set two or three bakes side by side with their hours on one scale. A phase that was not timed is a question mark whose width means nothing.
+Acceptance: three bakes with no cooling written down each show a question mark at their end.
 
 ### 3.12 Non-functional requirements
 
@@ -719,6 +728,12 @@ None is open. These were settled before the first page was built:
 | FR-082 | `application`: `TestTheWorkedExamples`; `domain/dough`: `TestUnits` |
 | FR-083 | `application`: `TestTheWorkedExamples`, `TestThePlansDays`; `domain/dough`: `TestAPlanIsCountedBackwards`, `TestTwoStepsAtOnce`, `TestAStepLeftOut`, `TestPlansThatAreRefused` |
 | FR-084 | `application`: `TestTheWorkedExamples`; `domain/dough`: `TestIce` |
+| FR-085 | `application`: `TestABakeIsWrittenDown`, `TestTheListOfBakes`, `TestABakeKeepsItsFormula`, `TestTheHoursOfABake`; the shared `infrastructure/records`: `TestEntriesAfterARestart` |
+| FR-086 | `application`: `TestAStarterIsFed`, `TestAFeedingIsKeptWithOneTap`, `TestHowFarAStarterRose`, `TestAFlourOfOnesOwn`; `domain/rise`: `TestHowFarItRose`, `TestGaps` |
+| FR-087 | `application`: `TestACopyOutAndIn` |
+| FR-088 | `application`: `TestWhatALoafCost` |
+| FR-089 | `application`: `TestAFormulaOfOnesOwn`, `TestWhatCountsAsFlour`, `TestALongFormula`; `domain/dough`: `TestPercents`; `tests/fit`: `TestEveryCopyOfAHeldRecipeFits` |
+| FR-090 | `application`: `TestBakesSideBySide`; `domain/dough`: `TestLasted` |
 | NFR-SPEED-001 | `tests/speed`, run on the tablet |
 | NFR-START-001 | by hand on the tablet |
 | NFR-ACCURATE-001 | `cmd/packinkbread` against the sources themselves |
