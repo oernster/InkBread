@@ -1,0 +1,567 @@
+[
+ {
+  "Name": "Kritiko paximadi",
+  "Own": "Κρητικό παξιμάδι",
+  "Lands": [
+   "GR"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 1996
+ },
+ {
+  "Name": "Skånsk spettkaka",
+  "Lands": [
+   "SE"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 1999
+ },
+ {
+  "Name": "Kainuun rönttönen",
+  "Lands": [
+   "FI"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 1999
+ },
+ {
+  "Name": "Pane casareccio di Genzano",
+  "Lands": [
+   "IT"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 1997
+ },
+ {
+  "Name": "Pan de Cea",
+  "Lands": [
+   "ES"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2004
+ },
+ {
+  "Name": "Coppia Ferrarese",
+  "Lands": [
+   "IT"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2000,
+  "Bread": "coppia-ferrarese"
+ },
+ {
+  "Name": "Pane di Altamura",
+  "Lands": [
+   "IT"
+  ],
+  "Kind": "PDO",
+  "Status": "registered",
+  "Year": 2001,
+  "Bread": "pane-di-altamura"
+ },
+ {
+  "Name": "Brioche vendéenne",
+  "Lands": [
+   "FR"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2003
+ },
+ {
+  "Name": "Ensaimada de Mallorca",
+  "Lands": [
+   "ES"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2003
+ },
+ {
+  "Name": "Bremer Klaben",
+  "Lands": [
+   "DE"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2004,
+  "Bread": "bremer-klaben"
+ },
+ {
+  "Name": "Lomnické suchary",
+  "Lands": [
+   "CZ"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2004
+ },
+ {
+  "Name": "Pane di Matera",
+  "Lands": [
+   "IT"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2007
+ },
+ {
+  "Name": "Karlovarský suchar",
+  "Lands": [
+   "CZ"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2004
+ },
+ {
+  "Name": "Skalický trdelník",
+  "Lands": [
+   "SK"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2007
+ },
+ {
+  "Name": "Pagnotta del Dittaino",
+  "Lands": [
+   "IT"
+  ],
+  "Kind": "PDO",
+  "Status": "registered",
+  "Year": 2006
+ },
+ {
+  "Name": "Pan de Cruz de Ciudad Real",
+  "Lands": [
+   "ES"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2007
+ },
+ {
+  "Name": "Obwarzanek krakowski",
+  "Lands": [
+   "PL"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2008,
+  "Bread": "obwarzanek-krakowski"
+ },
+ {
+  "Name": "Dresdner Christstollen",
+  "Lands": [
+   "DE"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2008,
+  "Bread": "stollen"
+ },
+ {
+  "Name": "Chleb prądnicki",
+  "Lands": [
+   "PL"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2008
+ },
+ {
+  "Name": "Rogal świętomarciński",
+  "Lands": [
+   "PL"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2006
+ },
+ {
+  "Name": "Kołocz śląski",
+  "Lands": [
+   "PL"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2008
+ },
+ {
+  "Name": "Pa de Pagès Català",
+  "Lands": [
+   "ES"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2011,
+  "Bread": "pa-de-pages"
+ },
+ {
+  "Name": "Focaccia di Recco col formaggio",
+  "Lands": [
+   "IT"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2012
+ },
+ {
+  "Name": "Gâche vendéenne",
+  "Lands": [
+   "FR"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2011
+ },
+ {
+  "Name": "Pan de Alfacar",
+  "Lands": [
+   "ES"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2011,
+  "Bread": "bread-of-alfacar"
+ },
+ {
+  "Name": "Waterford Blaa",
+  "Lands": [
+   "IE"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2012,
+  "Bread": "blaa"
+ },
+ {
+  "Name": "Valašský frgál",
+  "Lands": [
+   "CZ"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2010
+ },
+ {
+  "Name": "Daujėnų naminė duona",
+  "Lands": [
+   "LT"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2012
+ },
+ {
+  "Name": "Bayerische Breze",
+  "Lands": [
+   "DE"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2012
+ },
+ {
+  "Name": "Upplandskubb",
+  "Lands": [
+   "SE"
+  ],
+  "Kind": "PDO",
+  "Status": "registered",
+  "Year": 2013,
+  "Bread": "upplandskubb"
+ },
+ {
+  "Name": "Cebularz lubelski",
+  "Lands": [
+   "PL"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2013
+ },
+ {
+  "Name": "Piadina Romagnola",
+  "Lands": [
+   "IT"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2012,
+  "Bread": "piadina-romagnola"
+ },
+ {
+  "Name": "Westfälischer Pumpernickel",
+  "Lands": [
+   "DE"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2013,
+  "Bread": "pumpernickel"
+ },
+ {
+  "Name": "Folar de Valpaços",
+  "Lands": [
+   "PT"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2015
+ },
+ {
+  "Name": "Fogaça da Feira",
+  "Lands": [
+   "PT"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2015
+ },
+ {
+  "Name": "Poljički soparnik",
+  "Lands": [
+   "HR"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2014
+ },
+ {
+  "Name": "Pane Toscano",
+  "Lands": [
+   "IT"
+  ],
+  "Kind": "PDO",
+  "Status": "registered",
+  "Year": 2012
+ },
+ {
+  "Name": "Rudarska greblica",
+  "Lands": [
+   "HR"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2018
+ },
+ {
+  "Name": "Mollete de Antequera",
+  "Lands": [
+   "ES"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2018,
+  "Bread": "mollete-de-antequera"
+ },
+ {
+  "Name": "Varaždinski klipič",
+  "Lands": [
+   "HR"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2018
+ },
+ {
+  "Name": "Südtiroler Schüttelbrot",
+  "Lands": [
+   "IT"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2018
+ },
+ {
+  "Name": "Zagorski mlinci",
+  "Lands": [
+   "HR"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2017
+ },
+ {
+  "Name": "Pan Galego",
+  "Lands": [
+   "ES"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2017,
+  "Bread": "galician-bread"
+ },
+ {
+  "Name": "Lesachtaler Brot",
+  "Lands": [
+   "AT"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2022
+ },
+ {
+  "Name": "Pită de Pecica",
+  "Lands": [
+   "RO"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2022
+ },
+ {
+  "Name": "Skedvi Bröd",
+  "Lands": [
+   "SE"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2020
+ },
+ {
+  "Name": "Aglonas maizes veistūklis",
+  "Lands": [
+   "LV"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2023
+ },
+ {
+  "Name": "Yläsavolainen muurinpohjalettu",
+  "Lands": [
+   "FI"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2023
+ },
+ {
+  "Name": "Caralhotas de Almeirim",
+  "Lands": [
+   "PT"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2020
+ },
+ {
+  "Name": "Antep Lahmacunu",
+  "Lands": [
+   "TR"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2023
+ },
+ {
+  "Name": "Aitoo perunarieska",
+  "Lands": [
+   "FI"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2024
+ },
+ {
+  "Name": "Maraş Çöreği",
+  "Lands": [
+   "TR"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2020
+ },
+ {
+  "Name": "Hatay Kaytaz Böreği",
+  "Lands": [
+   "TR"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2023
+ },
+ {
+  "Name": "Lumblija",
+  "Lands": [
+   "HR"
+  ],
+  "Kind": "PGI",
+  "Status": "registered",
+  "Year": 2021
+ },
+ {
+  "Name": "Vakfıkebir Ekmeği",
+  "Lands": [
+   "TR"
+  ],
+  "Kind": "PGI",
+  "Status": "applied",
+  "Year": 2026,
+  "Bread": "vakfikebir-bread"
+ },
+ {
+  "Name": "Pão de Ul",
+  "Lands": [
+   "PT"
+  ],
+  "Kind": "PGI",
+  "Status": "applied",
+  "Year": 2025
+ },
+ {
+  "Name": "Regueifa de Ul",
+  "Lands": [
+   "PT"
+  ],
+  "Kind": "PGI",
+  "Status": "applied",
+  "Year": 2025
+ },
+ {
+  "Name": "Canoco de Ul",
+  "Lands": [
+   "PT"
+  ],
+  "Kind": "PGI",
+  "Status": "applied",
+  "Year": 2025
+ },
+ {
+  "Name": "Pane Coccoi",
+  "Lands": [
+   "IT"
+  ],
+  "Kind": "PGI",
+  "Status": "applied",
+  "Year": 2026
+ },
+ {
+  "Name": "Athienitiko psomi",
+  "Own": "Αθηαινίτικο ψωμί",
+  "Lands": [
+   "CY"
+  ],
+  "Kind": "PGI",
+  "Status": "applied",
+  "Year": 2026
+ },
+ {
+  "Name": "Hopa Hamsili Ekmeği",
+  "Lands": [
+   "TR"
+  ],
+  "Kind": "PGI",
+  "Status": "applied",
+  "Year": 2022
+ }
+]

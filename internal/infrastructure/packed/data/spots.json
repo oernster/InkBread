@@ -1,0 +1,812 @@
+[
+ {
+  "Of": "bread/anadama-bread",
+  "Name": "Rockport, Massachusetts",
+  "Lat": 42.6556,
+  "Lon": -70.6208
+ },
+ {
+  "Of": "bread/anpan",
+  "Name": "Tokyo",
+  "Lat": 35.6897,
+  "Lon": 139.6922
+ },
+ {
+  "Of": "bread/appam",
+  "Name": "Kerala",
+  "Lat": 10,
+  "Lon": 76.3
+ },
+ {
+  "Of": "bread/bagel",
+  "Name": "Kraków",
+  "Lat": 50.0614,
+  "Lon": 19.9372
+ },
+ {
+  "Of": "bread/baguette",
+  "Name": "Paris",
+  "Lat": 48.8567,
+  "Lon": 2.3522
+ },
+ {
+  "Of": "bread/balep-korkun",
+  "Name": "Tibet",
+  "Lat": 29.65,
+  "Lon": 91.1
+ },
+ {
+  "Of": "bread/bannock-british-and-irish-food",
+  "Name": "Scotland",
+  "Lat": 57,
+  "Lon": -4
+ },
+ {
+  "Of": "bread/basler-brot",
+  "Name": "Basel",
+  "Lat": 47.5581,
+  "Lon": 7.5878
+ },
+ {
+  "Of": "bread/bath-bun",
+  "Name": "Bath, Somerset",
+  "Lat": 51.3814,
+  "Lon": -2.3597
+ },
+ {
+  "Of": "bread/bati-bread",
+  "Name": "Rajasthan",
+  "Lat": 26.6,
+  "Lon": 73.8
+ },
+ {
+  "Of": "bread/bhakri",
+  "Name": "Maharashtra",
+  "Lat": 18.97,
+  "Lon": 72.82
+ },
+ {
+  "Of": "bread/bolillo",
+  "Name": "Mexico City",
+  "Lat": 19.4333,
+  "Lon": -99.1333
+ },
+ {
+  "Of": "bread/borodinsky-bread",
+  "Name": "Moscow",
+  "Lat": 55.7558,
+  "Lon": 37.6178
+ },
+ {
+  "Of": "bread/bread-of-alfacar",
+  "Name": "Alfacar",
+  "Lat": 37.2333,
+  "Lon": -3.5667
+ },
+ {
+  "Of": "bread/banh-mi",
+  "Name": "Ho Chi Minh City",
+  "Lat": 10.7756,
+  "Lon": 106.7019
+ },
+ {
+  "Of": "bread/candeal-bread",
+  "Name": "Castile and León",
+  "Lat": 41.645,
+  "Lon": -4.7425
+ },
+ {
+  "Of": "bread/casatiello",
+  "Name": "Naples",
+  "Lat": 40.8358,
+  "Lon": 14.2486
+ },
+ {
+  "Of": "bread/cha-siu-bao",
+  "Name": "Guangdong",
+  "Lat": 23.4,
+  "Lon": 113.5
+ },
+ {
+  "Of": "bread/ciabatta",
+  "Name": "Adria",
+  "Lat": 45.05,
+  "Lon": 12.05
+ },
+ {
+  "Of": "bread/dalieba",
+  "Name": "Harbin",
+  "Lat": 45.7576,
+  "Lon": 126.6409
+ },
+ {
+  "Of": "bread/dampfnudel",
+  "Name": "Palatinate (region)",
+  "Lat": 49.4333,
+  "Lon": 7.7667
+ },
+ {
+  "Of": "bread/dosa-food",
+  "Name": "Udupi",
+  "Lat": 13.3389,
+  "Lon": 74.7451
+ },
+ {
+  "Of": "bread/eish-baladi",
+  "Name": "Cairo",
+  "Lat": 30.0444,
+  "Lon": 31.2358
+ },
+ {
+  "Of": "bread/eish-shamsi",
+  "Name": "Upper Egypt",
+  "Lat": 24.1,
+  "Lon": 32.7
+ },
+ {
+  "Of": "bread/faraoa-ipo",
+  "Name": "Tuamotus",
+  "Lat": -18.75,
+  "Lon": -141.76
+ },
+ {
+  "Of": "bread/farinata",
+  "Name": "Liguria",
+  "Lat": 44.45,
+  "Lon": 8.7667
+ },
+ {
+  "Of": "bread/flour-tortilla",
+  "Name": "Sonora",
+  "Lat": 29.6461,
+  "Lon": -110.8689
+ },
+ {
+  "Of": "bread/galician-bread",
+  "Name": "Galicia (Spain)",
+  "Lat": 42.8,
+  "Lon": -7.9
+ },
+ {
+  "Of": "bread/handesh",
+  "Name": "Sylhet",
+  "Lat": 24.9,
+  "Lon": 91.8667
+ },
+ {
+  "Of": "bread/jerusalem-ka-ak",
+  "Name": "Jerusalem",
+  "Lat": 31.7789,
+  "Lon": 35.2256
+ },
+ {
+  "Of": "bread/jianbing",
+  "Name": "Shandong",
+  "Lat": 36.4,
+  "Lon": 118.4
+ },
+ {
+  "Of": "bread/johnnycake",
+  "Name": "New England",
+  "Lat": 44,
+  "Lon": -71
+ },
+ {
+  "Of": "bread/kaiser-roll",
+  "Name": "Vienna",
+  "Lat": 48.2083,
+  "Lon": 16.3725
+ },
+ {
+  "Of": "bread/kalakukko",
+  "Name": "Kuopio",
+  "Lat": 62.8925,
+  "Lon": 27.6783
+ },
+ {
+  "Of": "bread/krotekake",
+  "Name": "Hardanger",
+  "Lat": 60.3333,
+  "Lon": 6.5
+ },
+ {
+  "Of": "bread/kulcha",
+  "Name": "Amritsar",
+  "Lat": 31.64,
+  "Lon": 74.86
+ },
+ {
+  "Of": "bread/kurtoskalacs",
+  "Name": "Székely Land",
+  "Lat": 46.4849,
+  "Lon": 25.7166
+ },
+ {
+  "Of": "bread/litti-dish",
+  "Name": "Bihar",
+  "Lat": 25.4,
+  "Lon": 85.1
+ },
+ {
+  "Of": "bread/luchi",
+  "Name": "Bengal",
+  "Lat": 23.9888,
+  "Lon": 88.7311
+ },
+ {
+  "Of": "bread/makki-ki-roti",
+  "Name": "Punjab",
+  "Lat": 31,
+  "Lon": 74
+ },
+ {
+  "Of": "bread/maltese-bread",
+  "Name": "Qormi",
+  "Lat": 35.8794,
+  "Lon": 14.4722
+ },
+ {
+  "Of": "bread/mandoca",
+  "Name": "Zulia",
+  "Lat": 9.84,
+  "Lon": -72.25
+ },
+ {
+  "Of": "bread/marraqueta",
+  "Name": "Valparaíso",
+  "Lat": -33.0461,
+  "Lon": -71.6197
+ },
+ {
+  "Of": "bread/oatcake",
+  "Name": "Scotland",
+  "Lat": 57,
+  "Lon": -4
+ },
+ {
+  "Of": "bread/obwarzanek-krakowski",
+  "Name": "Kraków",
+  "Lat": 50.0614,
+  "Lon": 19.9372
+ },
+ {
+  "Of": "bread/pa-de-pages",
+  "Name": "Catalonia",
+  "Lat": 41.85,
+  "Lon": 1.5667
+ },
+ {
+  "Of": "bread/pane-carasau",
+  "Name": "Sardinia",
+  "Lat": 40,
+  "Lon": 9
+ },
+ {
+  "Of": "bread/pane-di-altamura",
+  "Name": "Altamura",
+  "Lat": 40.8167,
+  "Lon": 16.55
+ },
+ {
+  "Of": "bread/pane-ticinese",
+  "Name": "Ticino",
+  "Lat": 46.3167,
+  "Lon": 8.8167
+ },
+ {
+  "Of": "bread/panettone",
+  "Name": "Milan",
+  "Lat": 45.4669,
+  "Lon": 9.19
+ },
+ {
+  "Of": "bread/paximathia",
+  "Name": "Crete",
+  "Lat": 35.21,
+  "Lon": 24.91
+ },
+ {
+  "Of": "bread/piadina-romagnola",
+  "Name": "Romagna",
+  "Lat": 44.75,
+  "Lon": 11
+ },
+ {
+  "Of": "bread/pinsa-bread",
+  "Name": "Rome",
+  "Lat": 41.8933,
+  "Lon": 12.4828
+ },
+ {
+  "Of": "bread/pizza",
+  "Name": "Naples",
+  "Lat": 40.8358,
+  "Lon": 14.2486
+ },
+ {
+  "Of": "bread/poee",
+  "Name": "Goa",
+  "Lat": 15.5,
+  "Lon": 73.83
+ },
+ {
+  "Of": "bread/pumpernickel",
+  "Name": "Westphalia",
+  "Lat": 51.6083,
+  "Lon": 7.9333
+ },
+ {
+  "Of": "bread/pao-de-mafra",
+  "Name": "Mafra, Portugal",
+  "Lat": 38.9411,
+  "Lon": -9.3319
+ },
+ {
+  "Of": "bread/pao-de-queijo",
+  "Name": "Minas Gerais",
+  "Lat": -19.7822,
+  "Lon": -43.9514
+ },
+ {
+  "Of": "bread/saffron-bun",
+  "Name": "Cornwall",
+  "Lat": 50.4,
+  "Lon": -4.9
+ },
+ {
+  "Of": "bread/simit",
+  "Name": "Istanbul",
+  "Lat": 41.0136,
+  "Lon": 28.955
+ },
+ {
+  "Of": "bread/socca-food",
+  "Name": "Nice",
+  "Lat": 43.7034,
+  "Lon": 7.2663
+ },
+ {
+  "Of": "bread/sopaipilla",
+  "Name": "New Mexico",
+  "Lat": 34,
+  "Lon": -106
+ },
+ {
+  "Of": "bread/south-indian-parotta",
+  "Name": "Kerala",
+  "Lat": 10,
+  "Lon": 76.3
+ },
+ {
+  "Of": "bread/staffordshire-oatcake",
+  "Name": "Staffordshire",
+  "Lat": 52.8069,
+  "Lon": -2.1161
+ },
+ {
+  "Of": "bread/stollen",
+  "Name": "Dresden",
+  "Lat": 51.05,
+  "Lon": 13.74
+ },
+ {
+  "Of": "bread/stottie-cake",
+  "Name": "North East England",
+  "Lat": 55,
+  "Lon": -1.87
+ },
+ {
+  "Of": "bread/taguella",
+  "Name": "Sahara",
+  "Lat": 23,
+  "Lon": 13
+ },
+ {
+  "Of": "bread/talo-food",
+  "Name": "Basque Country (greater region)",
+  "Lat": 42.8819,
+  "Lon": -1.9169
+ },
+ {
+  "Of": "bread/tattie-scone",
+  "Name": "Scotland",
+  "Lat": 57,
+  "Lon": -4
+ },
+ {
+  "Of": "bread/telera-spanish-bread",
+  "Name": "Córdoba, Spain",
+  "Lat": 37.89,
+  "Lon": -4.78
+ },
+ {
+  "Of": "bread/thepla",
+  "Name": "Gujarat",
+  "Lat": 23.22,
+  "Lon": 72.655
+ },
+ {
+  "Of": "bread/torta-de-gazpacho",
+  "Name": "La Mancha",
+  "Lat": 39.4011,
+  "Lon": -3.015
+ },
+ {
+  "Of": "bread/totopo",
+  "Name": "Isthmus of Tehuantepec",
+  "Lat": 17.2,
+  "Lon": -94.7
+ },
+ {
+  "Of": "bread/upplandskubb",
+  "Name": "Uppland",
+  "Lat": 60,
+  "Lon": 18
+ },
+ {
+  "Of": "bread/uttapam",
+  "Name": "Tamil Nadu",
+  "Lat": 11,
+  "Lon": 79
+ },
+ {
+  "Of": "bread/vakfikebir-bread",
+  "Name": "Vakfıkebir",
+  "Lat": 41.0475,
+  "Lon": 39.2797
+ },
+ {
+  "Of": "bread/barm-cake",
+  "Name": "North West England",
+  "Lat": 54.075,
+  "Lon": -2.75
+ },
+ {
+  "Of": "bread/bisciola",
+  "Name": "Valtellina",
+  "Lat": 46.1667,
+  "Lon": 9.8667
+ },
+ {
+  "Of": "bread/blaa",
+  "Name": "Waterford",
+  "Lat": 52.2567,
+  "Lon": -7.1292
+ },
+ {
+  "Of": "bread/bolo-do-caco",
+  "Name": "Madeira",
+  "Lat": 32.75,
+  "Lon": -17
+ },
+ {
+  "Of": "bread/borona",
+  "Name": "Asturias",
+  "Lat": 43.3614,
+  "Lon": -5.8478
+ },
+ {
+  "Of": "bread/breadstick",
+  "Name": "Turin",
+  "Lat": 45.0792,
+  "Lon": 7.6761
+ },
+ {
+  "Of": "bread/bremer-klaben",
+  "Name": "Bremen",
+  "Lat": 53.0758,
+  "Lon": 8.8072
+ },
+ {
+  "Of": "bread/buchteln",
+  "Name": "Bohemia",
+  "Lat": 50,
+  "Lon": 15
+ },
+ {
+  "Of": "bread/chelsea-bun",
+  "Name": "Chelsea, London",
+  "Lat": 51.4875,
+  "Lon": -0.1684
+ },
+ {
+  "Of": "bread/coca-pastry",
+  "Name": "Catalonia",
+  "Lat": 41.85,
+  "Lon": 1.5667
+ },
+ {
+  "Of": "bread/coppia-ferrarese",
+  "Name": "Ferrara",
+  "Lat": 44.8392,
+  "Lon": 11.6175
+ },
+ {
+  "Of": "bread/crescia",
+  "Name": "Marche",
+  "Lat": 43.6167,
+  "Lon": 13.5167
+ },
+ {
+  "Of": "bread/dakos",
+  "Name": "Crete",
+  "Lat": 35.21,
+  "Lon": 24.91
+ },
+ {
+  "Of": "bread/eish-merahrah",
+  "Name": "Upper Egypt",
+  "Lat": 24.1,
+  "Lon": 32.7
+ },
+ {
+  "Of": "bread/fougasse-bread",
+  "Name": "Provence",
+  "Lat": 43.5,
+  "Lon": 5.5
+ },
+ {
+  "Of": "bread/ftira",
+  "Name": "Gozo",
+  "Lat": 36.05,
+  "Lon": 14.25
+ },
+ {
+  "Of": "bread/galette",
+  "Name": "Brittany",
+  "Lat": 48,
+  "Lon": -3
+ },
+ {
+  "Of": "bread/gua-bao",
+  "Name": "Fujian",
+  "Lat": 25.9,
+  "Lon": 118.3
+ },
+ {
+  "Of": "bread/guokui",
+  "Name": "Shaanxi",
+  "Lat": 35.6,
+  "Lon": 109.3
+ },
+ {
+  "Of": "bread/hornazo",
+  "Name": "Salamanca",
+  "Lat": 40.965,
+  "Lon": -5.6642
+ },
+ {
+  "Of": "bread/hujiao-bing",
+  "Name": "Fuzhou",
+  "Lat": 26.0743,
+  "Lon": 119.2964
+ },
+ {
+  "Of": "bread/honokaka",
+  "Name": "Hönö",
+  "Lat": 57.7667,
+  "Lon": 11.7
+ },
+ {
+  "Of": "bread/karelian-pasty",
+  "Name": "Karelia",
+  "Lat": 63,
+  "Lon": 32
+ },
+ {
+  "Of": "bread/king-cake",
+  "Name": "New Orleans",
+  "Lat": 29.9761,
+  "Lon": -90.0783
+ },
+ {
+  "Of": "bread/kolach-cake",
+  "Name": "Bohemia",
+  "Lat": 50,
+  "Lon": 15
+ },
+ {
+  "Of": "bread/lardy-cake",
+  "Name": "Wiltshire",
+  "Lat": 51.3,
+  "Lon": -1.9
+ },
+ {
+  "Of": "bread/mandazi",
+  "Name": "Swahili coast",
+  "Lat": -9,
+  "Lon": 39
+ },
+ {
+  "Of": "bread/medfouna",
+  "Name": "Rissani",
+  "Lat": 31.2859,
+  "Lon": -4.2751
+ },
+ {
+  "Of": "bread/mollete-de-antequera",
+  "Name": "Antequera",
+  "Lat": 37.0183,
+  "Lon": -4.5597
+ },
+ {
+  "Of": "bread/montreal-style-bagel",
+  "Name": "Montreal",
+  "Lat": 45.5089,
+  "Lon": -73.5542
+ },
+ {
+  "Of": "bread/mughlai-paratha",
+  "Name": "Bengal",
+  "Lat": 23.9888,
+  "Lon": 88.7311
+ },
+ {
+  "Of": "bread/pain-brie",
+  "Name": "Normandy",
+  "Lat": 48.88,
+  "Lon": 0.17
+ },
+ {
+  "Of": "bread/pain-de-seigle-valaisan",
+  "Name": "Valais",
+  "Lat": 46.275,
+  "Lon": 7.5
+ },
+ {
+  "Of": "bread/pan-de-siosa",
+  "Name": "Visayas",
+  "Lat": 11,
+  "Lon": 123.5
+ },
+ {
+  "Of": "bread/pinca",
+  "Name": "Istria",
+  "Lat": 45.2611,
+  "Lon": 13.9044
+ },
+ {
+  "Of": "bread/pineapple-bun",
+  "Name": "Hong Kong",
+  "Lat": 22.3,
+  "Lon": 114.2
+ },
+ {
+  "Of": "bread/roggelchen",
+  "Name": "Rhineland",
+  "Lat": 50.277,
+  "Lon": 6.8607
+ },
+ {
+  "Of": "bread/sally-lunn-bun",
+  "Name": "Bath, Somerset",
+  "Lat": 51.3814,
+  "Lon": -2.3597
+ },
+ {
+  "Of": "bread/sevillian-bollo",
+  "Name": "Seville",
+  "Lat": 37.3886,
+  "Lon": -5.995
+ },
+ {
+  "Of": "bread/sfiha",
+  "Name": "Baalbek",
+  "Lat": 34.0063,
+  "Lon": 36.2073
+ },
+ {
+  "Of": "bread/shengjian-mantou",
+  "Name": "Shanghai",
+  "Lat": 31.2325,
+  "Lon": 121.4692
+ },
+ {
+  "Of": "bread/taralli",
+  "Name": "Apulia",
+  "Lat": 41,
+  "Lon": 16
+ },
+ {
+  "Of": "bread/tingmo",
+  "Name": "Tibet",
+  "Lat": 29.65,
+  "Lon": 91.1
+ },
+ {
+  "Of": "bread/tlacoyo",
+  "Name": "Puebla",
+  "Lat": 19,
+  "Lon": -97.8833
+ },
+ {
+  "Of": "bread/tlayuda",
+  "Name": "Oaxaca",
+  "Lat": 17.055,
+  "Lon": -96.655
+ },
+ {
+  "Of": "bread/tortas-de-aceite",
+  "Name": "Seville",
+  "Lat": 37.3886,
+  "Lon": -5.995
+ },
+ {
+  "Of": "bread/touton",
+  "Name": "Newfoundland (island)",
+  "Lat": 48.5417,
+  "Lon": -56.125
+ },
+ {
+  "Of": "bread/zhingyalov-hats",
+  "Name": "Syunik Province",
+  "Lat": 39.25,
+  "Lon": 46.25
+ },
+ {
+  "Of": "bread/zwieback",
+  "Name": "East Prussia",
+  "Lat": 54.71,
+  "Lon": 20.51
+ },
+ {
+  "Of": "mill/panemone-windmill",
+  "Name": "Nashtifan",
+  "Lat": 34.435,
+  "Lon": 60.18111111
+ },
+ {
+  "Of": "mill/barbegal-aqueduct-and-mills",
+  "Name": "Barbegal aqueduct and mills",
+  "Lat": 43.7025,
+  "Lon": 4.72138889
+ },
+ {
+  "Of": "mill/albion-mills-southwark",
+  "Name": "Albion Mills, Southwark",
+  "Lat": 51.50833333,
+  "Lon": -0.10277778
+ },
+ {
+  "Of": "mill/three-mills",
+  "Name": "Three Mills",
+  "Lat": 51.5273,
+  "Lon": -0.0075
+ },
+ {
+  "Of": "mill/house-mill",
+  "Name": "House Mill",
+  "Lat": 51.5274,
+  "Lon": -0.0079
+ },
+ {
+  "Of": "mill/millennium-mills",
+  "Name": "Millennium Mills",
+  "Lat": 51.5054,
+  "Lon": 0.0303
+ },
+ {
+  "Of": "mill/pillsbury-a-mill",
+  "Name": "Pillsbury A-Mill",
+  "Lat": 44.98393889,
+  "Lon": -93.25266389
+ },
+ {
+  "Of": "mill/grands-moulins-de-paris",
+  "Name": "Grands Moulins de Paris",
+  "Lat": 50.67222222,
+  "Lon": 3.0575
+ },
+ {
+  "Of": "mill/moulin-de-la-galette",
+  "Name": "Moulin de la Galette",
+  "Lat": 48.88739722,
+  "Lon": 2.33704444
+ },
+ {
+  "Of": "mill/montefiore-windmill",
+  "Name": "Montefiore Windmill",
+  "Lat": 31.771475,
+  "Lon": 35.224175
+ }
+]

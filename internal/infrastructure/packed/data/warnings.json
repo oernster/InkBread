@@ -1,0 +1,113 @@
+[
+ {
+  "ID": "raw-flour",
+  "Title": "Raw flour",
+  "Words": [
+   "Tasting or eating raw (unbaked) dough or batter can put you at risk for food poisoning.",
+   "Wash your hands, bowls, utensils, and countertops after handling raw flour, eggs, or dough."
+  ],
+  "From": {
+   "Name": "US Centers for Disease Control and Prevention: Raw Flour and Dough",
+   "Address": "https://www.cdc.gov/food-safety/foods/no-raw-dough.html",
+   "Licence": "US federal work, public domain"
+  }
+ },
+ {
+  "ID": "raw-taste",
+  "Title": "Never taste raw dough",
+  "Words": [
+   "To stay safe, don’t eat or taste raw (uncooked) flour, dough or batter.",
+   "Also, don’t let children use raw dough for crafts or “play clay.”"
+  ],
+  "From": {
+   "Name": "US Food and Drug Administration: Flour Is a Raw Food and Other Safety Facts",
+   "Address": "https://www.fda.gov/consumers/consumer-updates/flour-raw-food-and-other-safety-facts",
+   "Licence": "US federal work, public domain"
+  }
+ },
+ {
+  "ID": "raw-why",
+  "Title": "Why raw flour is a risk",
+  "Words": [
+   "You should not eat flour or flour products such as pastry and doughs that have not been cooked thoroughly or are not sold as ready to eat.",
+   "This is because flour is not usually treated during processing to kill any food poisoning bacteria that may be present.",
+   "Thorough cooking makes uncooked flour safe to eat."
+  ],
+  "From": {
+   "Name": "Food Standards Agency: Handling flour and flour products safely",
+   "Address": "https://www.gov.uk/government/publications/handling-flour-and-flour-products-safely/handling-flour-and-flour-products-safely",
+   "Licence": "Open Government Licence v3.0"
+  },
+  "Must": "Contains public sector information licensed under the Open Government Licence v3.0."
+ },
+ {
+  "ID": "heat-treating",
+  "Title": "Heating flour at home",
+  "Words": [
+   "However, while heat treatments applied in the home may reduce the risk, we can’t be certain that they will kill any harmful bacteria that might be present and eliminate the risk completely."
+  ],
+  "From": {
+   "Name": "Food Standards Agency: Handling flour and flour products safely",
+   "Address": "https://www.gov.uk/government/publications/handling-flour-and-flour-products-safely/handling-flour-and-flour-products-safely",
+   "Licence": "Open Government Licence v3.0"
+  },
+  "Must": "Contains public sector information licensed under the Open Government Licence v3.0."
+ },
+ {
+  "ID": "mould",
+  "Title": "Mould",
+  "Words": [
+   "Food that is obviously rotten or containing mould should not be eaten.",
+   "This is due to potential risks from the mould.",
+   "While it is possible that removing the mould and a significant amount of the surrounding product could remove any unseen toxins that are present, there is no guarantee that doing so would remove them all."
+  ],
+  "From": {
+   "Name": "Food Standards Agency: Home food fact checker",
+   "Address": "https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker",
+   "Licence": "Open Government Licence v3.0"
+  },
+  "Must": "Contains public sector information licensed under the Open Government Licence v3.0."
+ },
+ {
+  "ID": "acrylamide",
+  "Title": "Acrylamide",
+  "Words": [
+   "Acrylamide is a chemical substance formed when starchy foods, such as potatoes and bread, are cooked at high temperatures (above 120°C).",
+   "To reduce your consumption of acrylamide when preparing food at home, we advise you should: aim for a golden yellow colour or lighter when frying, baking, toasting or roasting starchy foods"
+  ],
+  "From": {
+   "Name": "Food Standards Agency: Acrylamide",
+   "Address": "https://www.gov.uk/government/publications/acrylamide/acrylamide",
+   "Licence": "Open Government Licence v3.0"
+  },
+  "Must": "Contains public sector information licensed under the Open Government Licence v3.0."
+ },
+ {
+  "ID": "allergens",
+  "Title": "Gluten and allergens",
+  "Words": [
+   "Food businesses need to tell customers if any food they provide contain any of the listed allergens as an ingredient."
+  ],
+  "Seen": "the list names cereals containing gluten (such as wheat, rye, barley and oats)",
+  "From": {
+   "Name": "Food Standards Agency: Allergen guidance for food businesses",
+   "Address": "https://www.gov.uk/government/publications/allergen-guidance-for-food-businesses/allergen-guidance-for-food-businesses",
+   "Licence": "Open Government Licence v3.0"
+  },
+  "Must": "Contains public sector information licensed under the Open Government Licence v3.0."
+ },
+ {
+  "ID": "flour-dust",
+  "Title": "Flour dust and asthma",
+  "Words": [
+   "Flour dust and enzymes containing additives such as amylase are the second most common cause of occupational asthma.",
+   "It can affect workers in bakeries, flour mills and kitchens."
+  ],
+  "From": {
+   "Name": "Health and Safety Executive: Baker",
+   "Address": "https://www.hse.gov.uk/asthma/bakers.htm",
+   "Licence": "Open Government Licence v3.0"
+  },
+  "Must": "Contains public sector information licensed under the Open Government Licence v3.0."
+ }
+]

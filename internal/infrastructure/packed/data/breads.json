@@ -1,0 +1,5364 @@
+[
+ {
+  "ID": "allerheiligenstriezel",
+  "Name": "Allerheiligenstriezel",
+  "Kind": "enriched or festive bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "yeast"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "AT",
+   "DE"
+  ],
+  "Grains": [
+   "common-wheat"
+  ],
+  "Shape": "Plait"
+ },
+ {
+  "ID": "amish-friendship-bread",
+  "Name": "Amish friendship bread",
+  "Kind": "enriched or festive bread",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "baked"
+  ]
+ },
+ {
+  "ID": "anadama-bread",
+  "Name": "Anadama bread",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat",
+   "maize"
+  ],
+  "Lands": [
+   "US"
+  ],
+  "Grains": [
+   "common-wheat",
+   "maize"
+  ]
+ },
+ {
+  "ID": "anpan",
+  "Name": "Anpan",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "JP"
+  ]
+ },
+ {
+  "ID": "appam",
+  "Name": "Appam",
+  "Kind": "batter bread or pancake",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "rice"
+  ],
+  "Lands": [
+   "IN",
+   "LK"
+  ],
+  "Grains": [
+   "rice"
+  ]
+ },
+ {
+  "ID": "arepa",
+  "Name": "Arepa",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "maize"
+  ],
+  "Lands": [
+   "CO",
+   "VE"
+  ],
+  "Grains": [
+   "maize"
+  ]
+ },
+ {
+  "ID": "babka",
+  "Name": "Babka",
+  "Kind": "enriched or festive bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "PL",
+   "UA"
+  ],
+  "Shape": "Plait"
+ },
+ {
+  "ID": "bagel",
+  "Name": "Bagel",
+  "Kind": "ring or knot",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked",
+   "boiled"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "PL"
+  ],
+  "Grains": [
+   "common-wheat"
+  ],
+  "Shape": "Ring"
+ },
+ {
+  "ID": "baguette",
+  "Name": "Baguette",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "FR"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "balep-korkun",
+  "Name": "Balep korkun",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "baking soda or baking powder"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "barley"
+  ],
+  "Lands": [
+   "CN"
+  ],
+  "Grains": [
+   "barley"
+  ]
+ },
+ {
+  "ID": "bammy",
+  "Name": "Bammy",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "fried in fat"
+  ],
+  "Grain": [
+   "cassava"
+  ],
+  "Lands": [
+   "JM"
+  ],
+  "Grains": [
+   "cassava"
+  ]
+ },
+ {
+  "ID": "bannock-british-and-irish-food",
+  "Name": "Bannock",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened",
+   "baking soda or baking powder"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "barley",
+   "oat"
+  ],
+  "Lands": [
+   "GB"
+  ],
+  "Grains": [
+   "barley",
+   "oat"
+  ]
+ },
+ {
+  "ID": "baozi",
+  "Name": "Baozi",
+  "Kind": "steamed",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "steam"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "CN"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "barbari-bread",
+  "Name": "Barbari bread",
+  "Kind": "flatbread",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Lands": [
+   "IR"
+  ]
+ },
+ {
+  "ID": "barm-cake",
+  "Name": "Barm cake",
+  "Kind": "roll or bun",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Lands": [
+   "GB"
+  ]
+ },
+ {
+  "ID": "basler-brot",
+  "Name": "Basler Brot",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "CH"
+  ],
+  "Grains": [
+   "common-wheat"
+  ],
+  "Shape": "Loaf"
+ },
+ {
+  "ID": "bataw-bread",
+  "Name": "Bataw",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Grain": [
+   "maize",
+   "barley"
+  ],
+  "Lands": [
+   "EG"
+  ],
+  "Grains": [
+   "barley",
+   "maize"
+  ]
+ },
+ {
+  "ID": "bath-bun",
+  "Name": "Bath bun",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "GB"
+  ]
+ },
+ {
+  "ID": "bati-bread",
+  "Name": "Bati",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "IN"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "bazin-bread",
+  "Name": "Bazin",
+  "Kind": "next to bread",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "boiled",
+   "steam"
+  ],
+  "Grain": [
+   "barley",
+   "wheat"
+  ],
+  "Lands": [
+   "LY"
+  ],
+  "Grains": [
+   "barley",
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "bhakri",
+  "Name": "Bhakri",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "sorghum",
+   "millet"
+  ],
+  "Lands": [
+   "IN"
+  ],
+  "Grains": [
+   "sorghum"
+  ]
+ },
+ {
+  "ID": "bhatura",
+  "Name": "Bhatura",
+  "Kind": "fried",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "fried in fat"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "IN"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "bing-bread",
+  "Name": "Bing",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "CN"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "bisciola",
+  "Name": "Bisciola",
+  "Kind": "enriched or festive bread",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment",
+   "yeast"
+  ],
+  "Lands": [
+   "IT"
+  ]
+ },
+ {
+  "ID": "biscuit-bread",
+  "Name": "Biscuit",
+  "Kind": "quick bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "baking soda or baking powder"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "US"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "blaa",
+  "Name": "Blaa",
+  "Kind": "roll or bun",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "IE"
+  ],
+  "Grains": [
+   "common-wheat"
+  ],
+  "Protected": {
+   "Kind": "PGI",
+   "Since": "2012",
+   "Status": "registered"
+  }
+ },
+ {
+  "ID": "bolillo",
+  "Name": "Bolillo",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "MX"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "bollo",
+  "Name": "Bollo",
+  "Kind": "next to bread",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Cooked": [
+   "boiled"
+  ],
+  "Grain": [
+   "maize",
+   "cassava"
+  ],
+  "Lands": [
+   "CO",
+   "PA"
+  ],
+  "Grains": [
+   "cassava",
+   "maize"
+  ]
+ },
+ {
+  "ID": "bolo-do-caco",
+  "Name": "Bolo do caco",
+  "Kind": "flatbread",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Lands": [
+   "PT"
+  ]
+ },
+ {
+  "ID": "boortsog",
+  "Name": "Boortsog",
+  "Kind": "fried",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "fried in fat"
+  ],
+  "Lands": [
+   "KG",
+   "MN"
+  ]
+ },
+ {
+  "ID": "borodinsky-bread",
+  "Name": "Borodinsky bread",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Grain": [
+   "rye"
+  ],
+  "Lands": [
+   "RU"
+  ],
+  "Grains": [
+   "rye"
+  ]
+ },
+ {
+  "ID": "borona",
+  "Name": "Boroña",
+  "Kind": "loaf",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Grain": [
+   "maize"
+  ],
+  "Lands": [
+   "ES"
+  ],
+  "Grains": [
+   "maize"
+  ]
+ },
+ {
+  "ID": "bread-of-alfacar",
+  "Name": "Bread of Alfacar",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "ES"
+  ],
+  "Grains": [
+   "common-wheat"
+  ],
+  "Shape": "Loaf",
+  "Protected": {
+   "Kind": "PGI",
+   "Since": "2011",
+   "Status": "registered"
+  }
+ },
+ {
+  "ID": "breadstick",
+  "Name": "Breadstick",
+  "Kind": "crisp or twice baked",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "IT"
+  ]
+ },
+ {
+  "ID": "bremer-klaben",
+  "Name": "Bremer Klaben",
+  "Kind": "enriched or festive bread",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Lands": [
+   "DE"
+  ],
+  "Protected": {
+   "Kind": "PGI",
+   "Since": "2004",
+   "Status": "registered"
+  }
+ },
+ {
+  "ID": "brioche",
+  "Name": "Brioche",
+  "Kind": "enriched or festive bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "FR"
+  ]
+ },
+ {
+  "ID": "broa",
+  "Name": "Broa",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "maize",
+   "rye"
+  ],
+  "Lands": [
+   "PT"
+  ],
+  "Grains": [
+   "maize",
+   "rye"
+  ],
+  "Shape": "Loaf"
+ },
+ {
+  "ID": "bublik",
+  "Name": "Bublik",
+  "Kind": "ring or knot",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "boiled",
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "UA",
+   "RU"
+  ],
+  "Grains": [
+   "common-wheat"
+  ],
+  "Shape": "Ring"
+ },
+ {
+  "ID": "buchteln",
+  "Name": "Buchteln",
+  "Kind": "enriched or festive bread",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Lands": [
+   "CZ",
+   "AT"
+  ]
+ },
+ {
+  "ID": "bush-bread",
+  "Name": "Bush bread",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "embers, ashes or open fire"
+  ],
+  "Grain": [
+   "millet"
+  ],
+  "Lands": [
+   "AU"
+  ]
+ },
+ {
+  "ID": "banh-mi",
+  "Name": "Bánh mì",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat",
+   "rice"
+  ],
+  "Lands": [
+   "VN"
+  ],
+  "Grains": [
+   "common-wheat",
+   "rice"
+  ]
+ },
+ {
+  "ID": "candeal-bread",
+  "Name": "Candeal bread",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "ES",
+   "PT"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "casabe",
+  "Name": "Casabe",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "cassava"
+  ],
+  "Lands": [
+   "CU",
+   "DO",
+   "VE"
+  ],
+  "Grains": [
+   "cassava"
+  ]
+ },
+ {
+  "ID": "casatiello",
+  "Name": "Casatiello",
+  "Kind": "filled or topped",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "IT"
+  ]
+ },
+ {
+  "ID": "cesnica",
+  "Name": "Česnica",
+  "Kind": "enriched or festive bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "RS"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "cha-siu-bao",
+  "Name": "Cha siu bao",
+  "Kind": "steamed",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "steam"
+  ],
+  "Lands": [
+   "CN",
+   "HK"
+  ]
+ },
+ {
+  "ID": "challah",
+  "Name": "Challah",
+  "Kind": "enriched or festive bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "IL"
+  ],
+  "Grains": [
+   "common-wheat"
+  ],
+  "Shape": "Plait"
+ },
+ {
+  "ID": "chapati",
+  "Name": "Chapati",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "IN",
+   "PK",
+   "BD"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "chelsea-bun",
+  "Name": "Chelsea bun",
+  "Kind": "roll or bun",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "yeast"
+  ],
+  "Lands": [
+   "GB"
+  ]
+ },
+ {
+  "ID": "chikwangue",
+  "Name": "Chikwangue",
+  "Kind": "next to bread",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "steam"
+  ],
+  "Grain": [
+   "cassava"
+  ],
+  "Lands": [
+   "CD",
+   "CG",
+   "CM"
+  ],
+  "Grains": [
+   "cassava"
+  ]
+ },
+ {
+  "ID": "chipa",
+  "Name": "Chipa",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "cassava"
+  ],
+  "Lands": [
+   "PY",
+   "AR"
+  ],
+  "Grains": [
+   "cassava"
+  ]
+ },
+ {
+  "ID": "ciabatta",
+  "Name": "Ciabatta",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "IT"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "cinnamon-roll",
+  "Name": "Cinnamon roll",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "SE",
+   "US"
+  ]
+ },
+ {
+  "ID": "coca-pastry",
+  "Name": "Coca",
+  "Kind": "filled or topped",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "ES"
+  ]
+ },
+ {
+  "ID": "coco-bread",
+  "Name": "Coco bread",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "JM"
+  ]
+ },
+ {
+  "ID": "cong-you-bing",
+  "Name": "Cong you bing",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "CN"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "coppia-ferrarese",
+  "Name": "Coppia ferrarese",
+  "Kind": "loaf",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Lands": [
+   "IT"
+  ],
+  "Shape": "Plait",
+  "Protected": {
+   "Kind": "PGI",
+   "Since": "2000",
+   "Status": "registered"
+  }
+ },
+ {
+  "ID": "corn-tortilla",
+  "Name": "Corn tortilla",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "maize"
+  ],
+  "Lands": [
+   "MX"
+  ],
+  "Grains": [
+   "maize"
+  ],
+  "Shape": "Sheet"
+ },
+ {
+  "ID": "cornbread",
+  "Name": "Cornbread",
+  "Kind": "quick bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "baking soda or baking powder"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "maize"
+  ],
+  "Lands": [
+   "US"
+  ],
+  "Grains": [
+   "maize"
+  ]
+ },
+ {
+  "ID": "cougnou",
+  "Name": "Cougnou",
+  "Kind": "enriched or festive bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "BE"
+  ]
+ },
+ {
+  "ID": "cozonac",
+  "Name": "Cozonac",
+  "Kind": "enriched or festive bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "RO",
+   "BG"
+  ]
+ },
+ {
+  "ID": "crescia",
+  "Name": "Crescia",
+  "Kind": "flatbread",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Lands": [
+   "IT"
+  ]
+ },
+ {
+  "ID": "crispbread",
+  "Name": "Crispbread",
+  "Kind": "crisp or twice baked",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast",
+   "unleavened"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "rye"
+  ],
+  "Lands": [
+   "SE"
+  ],
+  "Grains": [
+   "rye"
+  ]
+ },
+ {
+  "ID": "croissant",
+  "Name": "Croissant",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "FR"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "crumpet",
+  "Name": "Crumpet",
+  "Kind": "batter bread or pancake",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": true,
+  "Leaven": [
+   "yeast",
+   "baking soda or baking powder"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Lands": [
+   "GB"
+  ]
+ },
+ {
+  "ID": "dakos",
+  "Name": "Dakos",
+  "Kind": "next to bread",
+  "Full": false,
+  "Beside": true,
+  "Unsettled": false,
+  "Grain": [
+   "barley"
+  ],
+  "Lands": [
+   "GR"
+  ],
+  "Grains": [
+   "barley"
+  ]
+ },
+ {
+  "ID": "dalieba",
+  "Name": "Dalieba",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "CN"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "damper-food",
+  "Name": "Damper",
+  "Kind": "quick bread",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "embers, ashes or open fire"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "AU"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "dampfnudel",
+  "Name": "Dampfnudel",
+  "Kind": "steamed",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "steam"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "DE"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "dosa-food",
+  "Name": "Dosa",
+  "Kind": "batter bread or pancake",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": true,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "rice",
+   "pulse flour"
+  ],
+  "Lands": [
+   "IN"
+  ],
+  "Grains": [
+   "chickpea",
+   "rice"
+  ]
+ },
+ {
+  "ID": "eish-baladi",
+  "Name": "Eish baladi",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment",
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "EG"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "eish-merahrah",
+  "Name": "Eish merahrah",
+  "Kind": "flatbread",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Grain": [
+   "maize"
+  ],
+  "Lands": [
+   "EG"
+  ],
+  "Grains": [
+   "maize"
+  ]
+ },
+ {
+  "ID": "eish-shamsi",
+  "Name": "Eish shamsi",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "EG"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "english-muffin",
+  "Name": "English muffin",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast",
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Lands": [
+   "GB"
+  ]
+ },
+ {
+  "ID": "faraoa-ipo",
+  "Name": "Faraoa 'ipo",
+  "Kind": "next to bread",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "boiled"
+  ],
+  "Lands": [
+   "PF"
+  ]
+ },
+ {
+  "ID": "farinata",
+  "Name": "Farinata",
+  "Kind": "batter bread or pancake",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": true,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "pulse flour"
+  ],
+  "Lands": [
+   "IT",
+   "FR"
+  ],
+  "Grains": [
+   "chickpea"
+  ]
+ },
+ {
+  "ID": "fatayer",
+  "Name": "Fatayer",
+  "Kind": "filled or topped",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "LB",
+   "SY"
+  ]
+ },
+ {
+  "ID": "festival-food",
+  "Name": "Festival",
+  "Kind": "fried",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": true,
+  "Cooked": [
+   "fried in fat"
+  ],
+  "Grain": [
+   "wheat",
+   "maize"
+  ],
+  "Lands": [
+   "JM"
+  ],
+  "Grains": [
+   "common-wheat",
+   "maize"
+  ]
+ },
+ {
+  "ID": "flatbrod",
+  "Name": "Flatbrød",
+  "Kind": "crisp or twice baked",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "barley"
+  ],
+  "Lands": [
+   "NO"
+  ],
+  "Grains": [
+   "barley"
+  ]
+ },
+ {
+  "ID": "flatkaka",
+  "Name": "Flatkaka",
+  "Kind": "flatbread",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "griddle or pan",
+   "embers, ashes or open fire"
+  ],
+  "Grain": [
+   "rye"
+  ],
+  "Lands": [
+   "IS"
+  ],
+  "Grains": [
+   "rye"
+  ]
+ },
+ {
+  "ID": "flour-tortilla",
+  "Name": "Flour tortilla",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "MX"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "focaccia",
+  "Name": "Focaccia",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "IT"
+  ]
+ },
+ {
+  "ID": "fougasse-bread",
+  "Name": "Fougasse",
+  "Kind": "flatbread",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "FR"
+  ]
+ },
+ {
+  "ID": "frybread",
+  "Name": "Frybread",
+  "Kind": "fried",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Cooked": [
+   "fried in fat"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "US"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "ftira",
+  "Name": "Ftira",
+  "Kind": "ring or knot",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast",
+   "sourdough or another ferment"
+  ],
+  "Lands": [
+   "MT"
+  ]
+ },
+ {
+  "ID": "galette",
+  "Name": "Galette",
+  "Kind": "batter bread or pancake",
+  "Full": false,
+  "Beside": true,
+  "Unsettled": false,
+  "Grain": [
+   "buckwheat"
+  ],
+  "Lands": [
+   "FR"
+  ],
+  "Grains": [
+   "buckwheat"
+  ]
+ },
+ {
+  "ID": "galician-bread",
+  "Name": "Galician bread",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "ES"
+  ],
+  "Grains": [
+   "common-wheat"
+  ],
+  "Protected": {
+   "Kind": "PGI",
+   "Since": "2017",
+   "Status": "registered"
+  }
+ },
+ {
+  "ID": "gordita",
+  "Name": "Gordita",
+  "Kind": "filled or topped",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "griddle or pan",
+   "fried in fat"
+  ],
+  "Grain": [
+   "maize"
+  ],
+  "Lands": [
+   "MX"
+  ],
+  "Grains": [
+   "maize"
+  ]
+ },
+ {
+  "ID": "gua-bao",
+  "Name": "Gua bao",
+  "Kind": "next to bread",
+  "Full": false,
+  "Beside": true,
+  "Unsettled": false,
+  "Cooked": [
+   "steam"
+  ],
+  "Lands": [
+   "CN",
+   "TW"
+  ]
+ },
+ {
+  "ID": "gugelhupf",
+  "Name": "Gugelhupf",
+  "Kind": "enriched or festive bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "AT",
+   "DE"
+  ]
+ },
+ {
+  "ID": "guokui",
+  "Name": "Guokui",
+  "Kind": "flatbread",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Lands": [
+   "CN"
+  ]
+ },
+ {
+  "ID": "gozleme",
+  "Name": "Gözleme",
+  "Kind": "filled or topped",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Lands": [
+   "TR"
+  ]
+ },
+ {
+  "ID": "handesh",
+  "Name": "Handesh",
+  "Kind": "fried",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Cooked": [
+   "fried in fat"
+  ],
+  "Grain": [
+   "rice"
+  ],
+  "Lands": [
+   "BD"
+  ],
+  "Grains": [
+   "rice"
+  ]
+ },
+ {
+  "ID": "harcha",
+  "Name": "Harcha",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "durum wheat"
+  ],
+  "Lands": [
+   "MA",
+   "DZ"
+  ],
+  "Grains": [
+   "durum-wheat"
+  ]
+ },
+ {
+  "ID": "hefekranz",
+  "Name": "Hefekranz",
+  "Kind": "enriched or festive bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "Shape": "Plait"
+ },
+ {
+  "ID": "hornazo",
+  "Name": "Hornazo",
+  "Kind": "filled or topped",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "yeast"
+  ],
+  "Lands": [
+   "ES"
+  ]
+ },
+ {
+  "ID": "hotteok",
+  "Name": "Hotteok",
+  "Kind": "filled or topped",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "KR"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "houska",
+  "Name": "Houska",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "CZ"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "huajuan",
+  "Name": "Huajuan",
+  "Kind": "steamed",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "steam"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "CN"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "hujiao-bing",
+  "Name": "Hujiao bing",
+  "Kind": "filled or topped",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "clay oven of the tandoor kind"
+  ],
+  "Lands": [
+   "TW",
+   "CN"
+  ]
+ },
+ {
+  "ID": "hushpuppy",
+  "Name": "Hushpuppy",
+  "Kind": "fried",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": true,
+  "Cooked": [
+   "fried in fat"
+  ],
+  "Grain": [
+   "maize"
+  ],
+  "Lands": [
+   "US"
+  ],
+  "Grains": [
+   "maize"
+  ]
+ },
+ {
+  "ID": "honokaka",
+  "Name": "Hönökaka",
+  "Kind": "flatbread",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "SE"
+  ]
+ },
+ {
+  "ID": "injera",
+  "Name": "Injera",
+  "Kind": "batter bread or pancake",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "teff"
+  ],
+  "Lands": [
+   "ET",
+   "ER"
+  ],
+  "Grains": [
+   "teff"
+  ],
+  "Shape": "Sheet"
+ },
+ {
+  "ID": "japanese-milk-bread",
+  "Name": "Japanese milk bread",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "JP"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "jerusalem-ka-ak",
+  "Name": "Jerusalem ka'ak",
+  "Kind": "ring or knot",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "PS",
+   "IL"
+  ],
+  "Grains": [
+   "common-wheat"
+  ],
+  "Shape": "Ring"
+ },
+ {
+  "ID": "jianbing",
+  "Name": "Jianbing",
+  "Kind": "batter bread or pancake",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "CN"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "jjinppang",
+  "Name": "Jjinppang",
+  "Kind": "steamed",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast",
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "steam"
+  ],
+  "Lands": [
+   "KR"
+  ]
+ },
+ {
+  "ID": "johnnycake",
+  "Name": "Johnnycake",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "maize"
+  ],
+  "Lands": [
+   "US"
+  ],
+  "Grains": [
+   "maize"
+  ]
+ },
+ {
+  "ID": "ka-ak",
+  "Name": "Ka'ak",
+  "Kind": "ring or knot",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "LB",
+   "SY",
+   "PS"
+  ],
+  "Shape": "Ring"
+ },
+ {
+  "ID": "kaiser-roll",
+  "Name": "Kaiser roll",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "yeast"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "AT"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "kalakukko",
+  "Name": "Kalakukko",
+  "Kind": "filled or topped",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "rye"
+  ],
+  "Lands": [
+   "FI"
+  ],
+  "Grains": [
+   "rye"
+  ]
+ },
+ {
+  "ID": "karelian-pasty",
+  "Name": "Karelian pasty",
+  "Kind": "filled or topped",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Grain": [
+   "rye"
+  ],
+  "Lands": [
+   "FI",
+   "RU"
+  ],
+  "Grains": [
+   "rye"
+  ]
+ },
+ {
+  "ID": "kesra-bread",
+  "Name": "Kesra",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "durum wheat",
+   "barley"
+  ],
+  "Lands": [
+   "DZ"
+  ],
+  "Grains": [
+   "barley",
+   "durum-wheat"
+  ]
+ },
+ {
+  "ID": "khachapuri",
+  "Name": "Khachapuri",
+  "Kind": "filled or topped",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Lands": [
+   "GE"
+  ]
+ },
+ {
+  "ID": "khobz-el-dar",
+  "Name": "Khobz el-dâr",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "DZ",
+   "MA"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "kifli",
+  "Name": "Kifli",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "yeast"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "AT",
+   "HU"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "king-cake",
+  "Name": "King cake",
+  "Kind": "enriched or festive bread",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "FR",
+   "US",
+   "ES"
+  ],
+  "Shape": "Ring"
+ },
+ {
+  "ID": "kisra",
+  "Name": "Kisra",
+  "Kind": "batter bread or pancake",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "sorghum",
+   "wheat"
+  ],
+  "Lands": [
+   "SD"
+  ],
+  "Grains": [
+   "common-wheat",
+   "sorghum"
+  ]
+ },
+ {
+  "ID": "kitcha",
+  "Name": "Kitcha",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "ET",
+   "ER"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "kolach-bread",
+  "Name": "Kolach",
+  "Kind": "ring or knot",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "UA",
+   "PL"
+  ],
+  "Grains": [
+   "common-wheat"
+  ],
+  "Shape": "Ring"
+ },
+ {
+  "ID": "kolach-cake",
+  "Name": "Kolach",
+  "Kind": "filled or topped",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Lands": [
+   "CZ",
+   "SK"
+  ]
+ },
+ {
+  "ID": "kommissbrot",
+  "Name": "Kommissbrot",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Grain": [
+   "rye",
+   "wheat"
+  ],
+  "Lands": [
+   "DE"
+  ],
+  "Grains": [
+   "common-wheat",
+   "rye"
+  ]
+ },
+ {
+  "ID": "korovai",
+  "Name": "Korovai",
+  "Kind": "enriched or festive bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "UA",
+   "BY",
+   "RU"
+  ],
+  "Grains": [
+   "common-wheat"
+  ],
+  "Shape": "Plait"
+ },
+ {
+  "ID": "krotekake",
+  "Name": "Krotekake",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "NO"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "kubaneh",
+  "Name": "Kubaneh",
+  "Kind": "enriched or festive bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "YE",
+   "IL"
+  ]
+ },
+ {
+  "ID": "kulcha",
+  "Name": "Kulcha",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "clay oven of the tandoor kind"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "IN"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "kurtoskalacs",
+  "Name": "Kürtőskalács",
+  "Kind": "enriched or festive bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "embers, ashes or open fire"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "HU",
+   "RO"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "laffa",
+  "Name": "Laffa",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "clay oven of the tandoor kind"
+  ],
+  "Lands": [
+   "IQ",
+   "IL"
+  ]
+ },
+ {
+  "ID": "lagana-bread",
+  "Name": "Lagana",
+  "Kind": "flatbread",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast",
+   "unleavened"
+  ],
+  "Lands": [
+   "GR"
+  ]
+ },
+ {
+  "ID": "lahoh",
+  "Name": "Lahoh",
+  "Kind": "batter bread or pancake",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment",
+   "yeast"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "sorghum"
+  ],
+  "Lands": [
+   "SO",
+   "YE",
+   "DJ"
+  ],
+  "Grains": [
+   "sorghum"
+  ]
+ },
+ {
+  "ID": "laobing",
+  "Name": "Laobing",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Lands": [
+   "CN"
+  ]
+ },
+ {
+  "ID": "lardy-cake",
+  "Name": "Lardy cake",
+  "Kind": "enriched or festive bread",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "GB"
+  ]
+ },
+ {
+  "ID": "lavash",
+  "Name": "Lavash",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast",
+   "unleavened",
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "clay oven of the tandoor kind"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "AM",
+   "IR",
+   "TR",
+   "AZ"
+  ],
+  "Grains": [
+   "common-wheat"
+  ],
+  "Shape": "Sheet"
+ },
+ {
+  "ID": "lefse",
+  "Name": "Lefse",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "potato",
+   "wheat"
+  ],
+  "Lands": [
+   "NO"
+  ],
+  "Grains": [
+   "common-wheat",
+   "potato"
+  ]
+ },
+ {
+  "ID": "limpa",
+  "Name": "Limpa",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "rye"
+  ],
+  "Lands": [
+   "SE"
+  ],
+  "Grains": [
+   "rye"
+  ]
+ },
+ {
+  "ID": "litti-dish",
+  "Name": "Litti",
+  "Kind": "filled or topped",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "embers, ashes or open fire"
+  ],
+  "Grain": [
+   "wheat",
+   "pulse flour"
+  ],
+  "Lands": [
+   "IN"
+  ],
+  "Grains": [
+   "chickpea",
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "luchi",
+  "Name": "Luchi",
+  "Kind": "fried",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": true,
+  "Cooked": [
+   "fried in fat"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "IN",
+   "BD"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "langos",
+  "Name": "Lángos",
+  "Kind": "fried",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "fried in fat"
+  ],
+  "Lands": [
+   "HU"
+  ]
+ },
+ {
+  "ID": "makki-ki-roti",
+  "Name": "Makki ki roti",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "maize"
+  ],
+  "Lands": [
+   "IN",
+   "PK"
+  ],
+  "Grains": [
+   "maize"
+  ]
+ },
+ {
+  "ID": "maltese-bread",
+  "Name": "Maltese bread",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "MT"
+  ]
+ },
+ {
+  "ID": "maltout",
+  "Name": "Maltout",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked",
+   "clay oven of the tandoor kind"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "PS"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "manakish",
+  "Name": "Manakish",
+  "Kind": "filled or topped",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "LB",
+   "SY",
+   "PS"
+  ]
+ },
+ {
+  "ID": "mandazi",
+  "Name": "Mandazi",
+  "Kind": "fried",
+  "Full": false,
+  "Beside": true,
+  "Unsettled": false,
+  "Cooked": [
+   "fried in fat"
+  ],
+  "Lands": [
+   "KE",
+   "TZ"
+  ]
+ },
+ {
+  "ID": "mandoca",
+  "Name": "Mandoca",
+  "Kind": "fried",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Cooked": [
+   "fried in fat"
+  ],
+  "Grain": [
+   "maize"
+  ],
+  "Lands": [
+   "VE"
+  ],
+  "Grains": [
+   "maize"
+  ]
+ },
+ {
+  "ID": "mantou",
+  "Name": "Mantou",
+  "Kind": "steamed",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "steam"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "CN"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "marraqueta",
+  "Name": "Marraqueta",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "CL",
+   "BO"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "matloue",
+  "Name": "Matloue",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "durum wheat",
+   "barley"
+  ],
+  "Lands": [
+   "DZ"
+  ],
+  "Grains": [
+   "barley",
+   "durum-wheat"
+  ]
+ },
+ {
+  "ID": "matnakash",
+  "Name": "Matnakash",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast",
+   "sourdough or another ferment"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "AM"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "matzah",
+  "Name": "Matzah",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat",
+   "spelt, emmer or einkorn"
+  ],
+  "Lands": [
+   "IL"
+  ],
+  "Grains": [
+   "common-wheat",
+   "spelt",
+   "emmer",
+   "einkorn"
+  ]
+ },
+ {
+  "ID": "mchadi",
+  "Name": "Mchadi",
+  "Kind": "quick bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "fried in fat"
+  ],
+  "Grain": [
+   "maize"
+  ],
+  "Lands": [
+   "GE"
+  ],
+  "Grains": [
+   "maize"
+  ]
+ },
+ {
+  "ID": "mealie-bread",
+  "Name": "Mealie bread",
+  "Kind": "quick bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "maize"
+  ],
+  "Lands": [
+   "ZA"
+  ],
+  "Grains": [
+   "maize"
+  ]
+ },
+ {
+  "ID": "medfouna",
+  "Name": "Medfouna",
+  "Kind": "filled or topped",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "MA"
+  ]
+ },
+ {
+  "ID": "mekitsa",
+  "Name": "Mekitsa",
+  "Kind": "fried",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast",
+   "baking soda or baking powder"
+  ],
+  "Cooked": [
+   "fried in fat"
+  ],
+  "Lands": [
+   "BG"
+  ]
+ },
+ {
+  "ID": "mischbrot",
+  "Name": "Mischbrot",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Grain": [
+   "wheat",
+   "rye"
+  ],
+  "Lands": [
+   "DE"
+  ],
+  "Grains": [
+   "common-wheat",
+   "rye"
+  ],
+  "Shape": "Loaf"
+ },
+ {
+  "ID": "mollete-de-antequera",
+  "Name": "Mollete de Antequera",
+  "Kind": "roll or bun",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "ES"
+  ],
+  "Grains": [
+   "common-wheat"
+  ],
+  "Protected": {
+   "Kind": "PGI",
+   "Since": "2018",
+   "Status": "registered"
+  }
+ },
+ {
+  "ID": "monay-bread",
+  "Name": "Monay",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "PH"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "monkey-bread",
+  "Name": "Monkey bread",
+  "Kind": "enriched or festive bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "US"
+  ]
+ },
+ {
+  "ID": "montreal-style-bagel",
+  "Name": "Montreal-style bagel",
+  "Kind": "ring or knot",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked",
+   "boiled"
+  ],
+  "Lands": [
+   "CA"
+  ],
+  "Shape": "Ring"
+ },
+ {
+  "ID": "mosbolletjies",
+  "Name": "Mosbolletjies",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "ZA"
+  ]
+ },
+ {
+  "ID": "msemmen",
+  "Name": "Msemmen",
+  "Kind": "flatbread",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Lands": [
+   "MA",
+   "DZ"
+  ],
+  "Shape": "Sheet"
+ },
+ {
+  "ID": "mughlai-paratha",
+  "Name": "Mughlai paratha",
+  "Kind": "filled or topped",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "BD"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "naan",
+  "Name": "Naan",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "clay oven of the tandoor kind"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "IN",
+   "PK",
+   "IR"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "oatcake",
+  "Name": "Oatcake",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked",
+   "griddle or pan"
+  ],
+  "Grain": [
+   "oat"
+  ],
+  "Lands": [
+   "GB"
+  ],
+  "Grains": [
+   "oat"
+  ]
+ },
+ {
+  "ID": "obwarzanek-krakowski",
+  "Name": "Obwarzanek krakowski",
+  "Kind": "ring or knot",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked",
+   "boiled"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "PL"
+  ],
+  "Grains": [
+   "common-wheat"
+  ],
+  "Shape": "Ring",
+  "Protected": {
+   "Kind": "PGI",
+   "Since": "2008",
+   "Status": "registered"
+  }
+ },
+ {
+  "ID": "pa-de-pages",
+  "Name": "Pa de pagès",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "ES"
+  ],
+  "Protected": {
+   "Kind": "PGI",
+   "Since": "2011",
+   "Status": "registered"
+  }
+ },
+ {
+  "ID": "pain-brie",
+  "Name": "Pain brié",
+  "Kind": "loaf",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Lands": [
+   "FR"
+  ]
+ },
+ {
+  "ID": "pain-d-epices",
+  "Name": "Pain d'épices",
+  "Kind": "quick bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "rye"
+  ],
+  "Lands": [
+   "FR"
+  ],
+  "Grains": [
+   "rye"
+  ]
+ },
+ {
+  "ID": "pain-de-campagne",
+  "Name": "Pain de campagne",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat",
+   "rye"
+  ],
+  "Lands": [
+   "FR"
+  ],
+  "Grains": [
+   "common-wheat",
+   "rye"
+  ],
+  "Shape": "Loaf"
+ },
+ {
+  "ID": "pain-de-seigle-valaisan",
+  "Name": "Pain de seigle valaisan",
+  "Kind": "loaf",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Grain": [
+   "rye"
+  ],
+  "Lands": [
+   "CH"
+  ],
+  "Grains": [
+   "rye"
+  ]
+ },
+ {
+  "ID": "palianytsia",
+  "Name": "Palianytsia",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast",
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "UA"
+  ],
+  "Grains": [
+   "common-wheat"
+  ],
+  "Shape": "Loaf"
+ },
+ {
+  "ID": "pampushka",
+  "Name": "Pampushka",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked",
+   "fried in fat"
+  ],
+  "Grain": [
+   "wheat",
+   "rye"
+  ],
+  "Lands": [
+   "UA"
+  ],
+  "Grains": [
+   "common-wheat",
+   "rye"
+  ]
+ },
+ {
+  "ID": "pan-de-muerto",
+  "Name": "Pan de muerto",
+  "Kind": "enriched or festive bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "MX"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "pan-de-siosa",
+  "Name": "Pan de siosa",
+  "Kind": "roll or bun",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "PH"
+  ]
+ },
+ {
+  "ID": "pandesal",
+  "Name": "Pandesal",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "PH"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "pane-carasau",
+  "Name": "Pane carasau",
+  "Kind": "crisp or twice baked",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "durum wheat"
+  ],
+  "Lands": [
+   "IT"
+  ],
+  "Grains": [
+   "durum-wheat"
+  ],
+  "Shape": "Sheet"
+ },
+ {
+  "ID": "pane-di-altamura",
+  "Name": "Pane di Altamura",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "durum wheat"
+  ],
+  "Lands": [
+   "IT"
+  ],
+  "Grains": [
+   "durum-wheat"
+  ],
+  "Protected": {
+   "Kind": "PDO",
+   "Since": "2001",
+   "Status": "registered"
+  }
+ },
+ {
+  "ID": "pane-di-laterza",
+  "Name": "Pane di Laterza",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "durum wheat"
+  ],
+  "Lands": [
+   "IT"
+  ],
+  "Grains": [
+   "durum-wheat"
+  ]
+ },
+ {
+  "ID": "pane-ticinese",
+  "Name": "Pane ticinese",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "CH"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "panettone",
+  "Name": "Panettone",
+  "Kind": "enriched or festive bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "IT"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "paratha",
+  "Name": "Paratha",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "IN",
+   "PK"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "paximathia",
+  "Name": "Paximathia",
+  "Kind": "crisp or twice baked",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "barley",
+   "wheat"
+  ],
+  "Lands": [
+   "GR"
+  ],
+  "Grains": [
+   "barley",
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "piadina-romagnola",
+  "Name": "Piadina romagnola",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "IT"
+  ],
+  "Grains": [
+   "common-wheat"
+  ],
+  "Protected": {
+   "Kind": "PGI",
+   "Since": "2012",
+   "Status": "registered"
+  }
+ },
+ {
+  "ID": "pinca",
+  "Name": "Pinca",
+  "Kind": "enriched or festive bread",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "HR",
+   "IT"
+  ]
+ },
+ {
+  "ID": "pineapple-bun",
+  "Name": "Pineapple bun",
+  "Kind": "roll or bun",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": true,
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "HK"
+  ]
+ },
+ {
+  "ID": "pinsa-bread",
+  "Name": "Pinsa",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast",
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat",
+   "rice"
+  ],
+  "Lands": [
+   "IT"
+  ],
+  "Grains": [
+   "common-wheat",
+   "rice"
+  ]
+ },
+ {
+  "ID": "pita",
+  "Name": "Pita",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "GR"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "pizza",
+  "Name": "Pizza",
+  "Kind": "filled or topped",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "IT"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "podplomyk",
+  "Name": "Podpłomyk",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "PL"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "poee",
+  "Name": "Poee",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast",
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "IN"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "pogaca",
+  "Name": "Pogača",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast",
+   "unleavened"
+  ],
+  "Cooked": [
+   "embers, ashes or open fire",
+   "baked"
+  ],
+  "Grain": [
+   "wheat",
+   "barley"
+  ],
+  "Lands": [
+   "TR",
+   "HU",
+   "RS"
+  ],
+  "Grains": [
+   "barley",
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "pone-food",
+  "Name": "Pone",
+  "Kind": "quick bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked",
+   "griddle or pan"
+  ],
+  "Grain": [
+   "maize"
+  ],
+  "Lands": [
+   "US"
+  ],
+  "Grains": [
+   "maize"
+  ]
+ },
+ {
+  "ID": "potbrood",
+  "Name": "Potbrood",
+  "Kind": "loaf",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "embers, ashes or open fire"
+  ],
+  "Lands": [
+   "ZA"
+  ]
+ },
+ {
+  "ID": "pretzel",
+  "Name": "Pretzel",
+  "Kind": "ring or knot",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked",
+   "boiled"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "DE"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "pullman-loaf",
+  "Name": "Pullman loaf",
+  "Kind": "loaf",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "pumpernickel",
+  "Name": "Pumpernickel",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "baked",
+   "steam"
+  ],
+  "Grain": [
+   "rye"
+  ],
+  "Lands": [
+   "DE"
+  ],
+  "Grains": [
+   "rye"
+  ],
+  "Protected": {
+   "Kind": "PGI",
+   "Since": "2013",
+   "Status": "registered"
+  }
+ },
+ {
+  "ID": "pupusa",
+  "Name": "Pupusa",
+  "Kind": "filled or topped",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "maize",
+   "rice"
+  ],
+  "Lands": [
+   "SV",
+   "HN"
+  ],
+  "Grains": [
+   "maize",
+   "rice"
+  ]
+ },
+ {
+  "ID": "puri-food",
+  "Name": "Puri",
+  "Kind": "fried",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "fried in fat"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "IN",
+   "PK"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "pao-alentejano",
+  "Name": "Pão Alentejano",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "PT"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "pao-de-mafra",
+  "Name": "Pão de Mafra",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast",
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "PT"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "pao-de-queijo",
+  "Name": "Pão de queijo",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "cassava"
+  ],
+  "Lands": [
+   "BR"
+  ],
+  "Grains": [
+   "cassava"
+  ]
+ },
+ {
+  "ID": "qrashel",
+  "Name": "Qrashel",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "MA"
+  ]
+ },
+ {
+  "ID": "ramazan-pidesi",
+  "Name": "Ramazan pidesi",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "TR"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "roti",
+  "Name": "Roti",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "IN",
+   "PK"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "roti-canai",
+  "Name": "Roti canai",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Lands": [
+   "MY",
+   "SG"
+  ]
+ },
+ {
+  "ID": "roti-jala",
+  "Name": "Roti jala",
+  "Kind": "batter bread or pancake",
+  "Full": false,
+  "Beside": true,
+  "Unsettled": false,
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "MY",
+   "ID"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "rugbrod",
+  "Name": "Rugbrød",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "rye"
+  ],
+  "Lands": [
+   "DK"
+  ],
+  "Grains": [
+   "rye"
+  ],
+  "Shape": "Loaf"
+ },
+ {
+  "ID": "ruisleipa",
+  "Name": "Ruisleipä",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Grain": [
+   "rye"
+  ],
+  "Lands": [
+   "FI"
+  ],
+  "Grains": [
+   "rye"
+  ]
+ },
+ {
+  "ID": "ruisreikaleipa",
+  "Name": "Ruisreikäleipä",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "rye"
+  ],
+  "Lands": [
+   "FI"
+  ],
+  "Grains": [
+   "rye"
+  ],
+  "Shape": "Ring"
+ },
+ {
+  "ID": "russian-mennonite-zwieback",
+  "Name": "Russian Mennonite zwieback",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "UA"
+  ]
+ },
+ {
+  "ID": "roggelchen",
+  "Name": "Röggelchen",
+  "Kind": "roll or bun",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Grain": [
+   "rye"
+  ],
+  "Lands": [
+   "DE"
+  ],
+  "Grains": [
+   "rye"
+  ]
+ },
+ {
+  "ID": "rugbraud",
+  "Name": "Rúgbrauð",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked",
+   "steam"
+  ],
+  "Grain": [
+   "rye"
+  ],
+  "Lands": [
+   "IS"
+  ],
+  "Grains": [
+   "rye"
+  ]
+ },
+ {
+  "ID": "rewena-bread",
+  "Name": "Rēwena bread",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "potato"
+  ],
+  "Lands": [
+   "NZ"
+  ],
+  "Grains": [
+   "potato"
+  ]
+ },
+ {
+  "ID": "saffron-bun",
+  "Name": "Saffron bun",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "GB"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "saj-bread",
+  "Name": "Saj bread",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Lands": [
+   "PS",
+   "JO"
+  ]
+ },
+ {
+  "ID": "sally-lunn-bun",
+  "Name": "Sally Lunn bun",
+  "Kind": "roll or bun",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Lands": [
+   "GB"
+  ]
+ },
+ {
+  "ID": "samoon",
+  "Name": "Samoon",
+  "Kind": "roll or bun",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "IQ"
+  ]
+ },
+ {
+  "ID": "sangak",
+  "Name": "Sangak",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "IR"
+  ],
+  "Grains": [
+   "common-wheat"
+  ],
+  "Shape": "Sheet"
+ },
+ {
+  "ID": "scone",
+  "Name": "Scone",
+  "Kind": "quick bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "baking soda or baking powder"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat",
+   "oat"
+  ],
+  "Lands": [
+   "GB",
+   "IE"
+  ],
+  "Grains": [
+   "common-wheat",
+   "oat"
+  ]
+ },
+ {
+  "ID": "sel-roti",
+  "Name": "Sel roti",
+  "Kind": "ring or knot",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "fried in fat"
+  ],
+  "Grain": [
+   "rice"
+  ],
+  "Lands": [
+   "NP"
+  ],
+  "Grains": [
+   "rice"
+  ],
+  "Shape": "Ring"
+ },
+ {
+  "ID": "sevillian-bollo",
+  "Name": "Sevillian bollo",
+  "Kind": "roll or bun",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "ES"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "sfiha",
+  "Name": "Sfiha",
+  "Kind": "filled or topped",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": true,
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "LB",
+   "SY"
+  ]
+ },
+ {
+  "ID": "shaobing",
+  "Name": "Shaobing",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "CN"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "shengjian-mantou",
+  "Name": "Shengjian mantou",
+  "Kind": "filled or topped",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "griddle or pan",
+   "steam"
+  ],
+  "Lands": [
+   "CN"
+  ]
+ },
+ {
+  "ID": "shoti",
+  "Name": "Shoti",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "clay oven of the tandoor kind"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "GE"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "simit",
+  "Name": "Simit",
+  "Kind": "ring or knot",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "TR",
+   "GR"
+  ],
+  "Grains": [
+   "common-wheat"
+  ],
+  "Shape": "Ring"
+ },
+ {
+  "ID": "socca-food",
+  "Name": "Socca",
+  "Kind": "batter bread or pancake",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "pulse flour"
+  ],
+  "Lands": [
+   "FR"
+  ],
+  "Grains": [
+   "chickpea"
+  ]
+ },
+ {
+  "ID": "soda-bread",
+  "Name": "Soda bread",
+  "Kind": "quick bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "baking soda or baking powder"
+  ],
+  "Cooked": [
+   "baked",
+   "griddle or pan"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "IE"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "sopa-paraguaya",
+  "Name": "Sopa paraguaya",
+  "Kind": "quick bread",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Grain": [
+   "maize"
+  ],
+  "Lands": [
+   "PY"
+  ],
+  "Grains": [
+   "maize"
+  ]
+ },
+ {
+  "ID": "sopaipilla",
+  "Name": "Sopaipilla",
+  "Kind": "fried",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Cooked": [
+   "fried in fat"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "CL",
+   "AR",
+   "US"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "sourdough",
+  "Name": "Sourdough",
+  "Kind": "loaf",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Shape": "Loaf"
+ },
+ {
+  "ID": "south-indian-parotta",
+  "Name": "South Indian parotta",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "IN",
+   "LK"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "spoonbread",
+  "Name": "Spoonbread",
+  "Kind": "batter bread or pancake",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "maize"
+  ],
+  "Lands": [
+   "US"
+  ],
+  "Grains": [
+   "maize"
+  ]
+ },
+ {
+  "ID": "staffordshire-oatcake",
+  "Name": "Staffordshire oatcake",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "oat"
+  ],
+  "Lands": [
+   "GB"
+  ],
+  "Grains": [
+   "oat"
+  ]
+ },
+ {
+  "ID": "stollen",
+  "Name": "Stollen",
+  "Kind": "enriched or festive bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "DE"
+  ],
+  "Grains": [
+   "common-wheat"
+  ],
+  "Protected": {
+   "Kind": "PGI",
+   "Since": "2008",
+   "Status": "registered"
+  }
+ },
+ {
+  "ID": "stottie-cake",
+  "Name": "Stottie cake",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "GB"
+  ]
+ },
+ {
+  "ID": "taguella",
+  "Name": "Taguella",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "embers, ashes or open fire"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "DZ",
+   "NE",
+   "ML"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "talo-food",
+  "Name": "Talo",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "maize"
+  ],
+  "Lands": [
+   "ES",
+   "FR"
+  ],
+  "Grains": [
+   "maize"
+  ]
+ },
+ {
+  "ID": "tandoor-bread",
+  "Name": "Tandoor bread",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast",
+   "unleavened"
+  ],
+  "Cooked": [
+   "clay oven of the tandoor kind"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "IN",
+   "PK"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "taralli",
+  "Name": "Taralli",
+  "Kind": "crisp or twice baked",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "IT"
+  ],
+  "Grains": [
+   "common-wheat"
+  ],
+  "Shape": "Ring"
+ },
+ {
+  "ID": "tattie-scone",
+  "Name": "Tattie scone",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "potato",
+   "wheat"
+  ],
+  "Lands": [
+   "GB"
+  ],
+  "Grains": [
+   "common-wheat",
+   "potato"
+  ]
+ },
+ {
+  "ID": "telera-spanish-bread",
+  "Name": "Telera",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment",
+   "yeast"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "ES"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "thepla",
+  "Name": "Thepla",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "wheat",
+   "pulse flour"
+  ],
+  "Lands": [
+   "IN"
+  ],
+  "Grains": [
+   "chickpea",
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "tingmo",
+  "Name": "Tingmo",
+  "Kind": "steamed",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "steam"
+  ],
+  "Lands": [
+   "CN"
+  ]
+ },
+ {
+  "ID": "tlacoyo",
+  "Name": "Tlacoyo",
+  "Kind": "filled or topped",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Grain": [
+   "maize"
+  ],
+  "Lands": [
+   "MX"
+  ],
+  "Grains": [
+   "maize"
+  ]
+ },
+ {
+  "ID": "tlayuda",
+  "Name": "Tlayuda",
+  "Kind": "flatbread",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Lands": [
+   "MX"
+  ]
+ },
+ {
+  "ID": "torta-de-gazpacho",
+  "Name": "Torta de gazpacho",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "ES"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "tortas-de-aceite",
+  "Name": "Tortas de aceite",
+  "Kind": "crisp or twice baked",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": true,
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "ES"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "tortilla",
+  "Name": "Tortilla",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Grain": [
+   "maize",
+   "wheat"
+  ],
+  "Lands": [
+   "MX"
+  ],
+  "Grains": [
+   "common-wheat",
+   "maize"
+  ]
+ },
+ {
+  "ID": "tortilla-de-rescoldo",
+  "Name": "Tortilla de rescoldo",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "embers, ashes or open fire"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "CL"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "totopo",
+  "Name": "Totopo",
+  "Kind": "crisp or twice baked",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "clay oven of the tandoor kind"
+  ],
+  "Grain": [
+   "maize"
+  ],
+  "Lands": [
+   "MX"
+  ],
+  "Grains": [
+   "maize"
+  ]
+ },
+ {
+  "ID": "touton",
+  "Name": "Touton",
+  "Kind": "fried",
+  "Full": false,
+  "Beside": true,
+  "Unsettled": false,
+  "Cooked": [
+   "fried in fat"
+  ],
+  "Lands": [
+   "CA"
+  ]
+ },
+ {
+  "ID": "tunnbrod",
+  "Name": "Tunnbröd",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast",
+   "baking soda or baking powder"
+  ],
+  "Grain": [
+   "wheat",
+   "barley",
+   "rye"
+  ],
+  "Lands": [
+   "SE"
+  ],
+  "Grains": [
+   "barley",
+   "common-wheat",
+   "rye"
+  ],
+  "Shape": "Sheet"
+ },
+ {
+  "ID": "twist-bread",
+  "Name": "Twist bread",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "yeast",
+   "baking soda or baking powder"
+  ],
+  "Cooked": [
+   "embers, ashes or open fire"
+  ],
+  "Lands": [
+   "DK",
+   "DE"
+  ],
+  "Shape": "Plait"
+ },
+ {
+  "ID": "upplandskubb",
+  "Name": "Upplandskubb",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Grain": [
+   "wheat",
+   "rye"
+  ],
+  "Lands": [
+   "SE"
+  ],
+  "Grains": [
+   "common-wheat",
+   "rye"
+  ],
+  "Protected": {
+   "Kind": "PDO",
+   "Since": "2013",
+   "Status": "registered"
+  }
+ },
+ {
+  "ID": "uttapam",
+  "Name": "Uttapam",
+  "Kind": "batter bread or pancake",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Grain": [
+   "rice",
+   "pulse flour"
+  ],
+  "Lands": [
+   "IN"
+  ],
+  "Grains": [
+   "chickpea",
+   "rice"
+  ]
+ },
+ {
+  "ID": "vakfikebir-bread",
+  "Name": "Vakfıkebir bread",
+  "Kind": "loaf",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "sourdough or another ferment"
+  ],
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "TR"
+  ],
+  "Protected": {
+   "Kind": "PGI",
+   "Status": "applied"
+  }
+ },
+ {
+  "ID": "vanocka",
+  "Name": "Vánočka",
+  "Kind": "enriched or festive bread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "CZ",
+   "SK"
+  ],
+  "Grains": [
+   "common-wheat"
+  ],
+  "Shape": "Plait"
+ },
+ {
+  "ID": "wotou",
+  "Name": "Wotou",
+  "Kind": "steamed",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": true,
+  "Cooked": [
+   "steam"
+  ],
+  "Grain": [
+   "maize"
+  ],
+  "Lands": [
+   "CN"
+  ],
+  "Grains": [
+   "maize"
+  ]
+ },
+ {
+  "ID": "youtiao",
+  "Name": "Youtiao",
+  "Kind": "fried",
+  "Full": true,
+  "Beside": true,
+  "Unsettled": false,
+  "Cooked": [
+   "fried in fat"
+  ],
+  "Grain": [
+   "wheat"
+  ],
+  "Lands": [
+   "CN"
+  ],
+  "Grains": [
+   "common-wheat"
+  ]
+ },
+ {
+  "ID": "yufka",
+  "Name": "Yufka",
+  "Kind": "flatbread",
+  "Full": true,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Cooked": [
+   "griddle or pan"
+  ],
+  "Lands": [
+   "TR"
+  ],
+  "Shape": "Sheet"
+ },
+ {
+  "ID": "zhingyalov-hats",
+  "Name": "Zhingyalov hats",
+  "Kind": "filled or topped",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Leaven": [
+   "unleavened"
+  ],
+  "Lands": [
+   "AM"
+  ]
+ },
+ {
+  "ID": "zwieback",
+  "Name": "Zwieback",
+  "Kind": "crisp or twice baked",
+  "Full": false,
+  "Beside": false,
+  "Unsettled": false,
+  "Cooked": [
+   "baked"
+  ],
+  "Lands": [
+   "DE"
+  ]
+ }
+]

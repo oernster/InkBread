@@ -1,0 +1,8 @@
+{
+  "id": "inkbread",
+  "name": "InkBread",
+  "description": "Bread from grain to crust: 262 breads of the world, their countries and customs, grains, flours, mills and ovens, dough and what the heat does to it, recipes, steps, faults and their causes, history and a small laboratory.",
+  "application": "inkbread",
+  "qtfb": true,
+  "supportsRotation": true
+}

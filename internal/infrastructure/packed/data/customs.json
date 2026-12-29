@@ -1,0 +1,487 @@
+[
+ {
+  "ID": "hot-cross-bun",
+  "Class": "feast",
+  "Occasion": "Good Friday",
+  "Day": 410,
+  "Lands": [
+   "United Kingdom"
+  ]
+ },
+ {
+  "ID": "pan-de-muerto",
+  "Class": "feast",
+  "Occasion": "Day of the Dead",
+  "Day": 1101,
+  "Lands": [
+   "Mexico"
+  ],
+  "Own": "pan de muerto",
+  "Tongue": "Spanish"
+ },
+ {
+  "ID": "tanta-wawa",
+  "Class": "feast",
+  "Occasion": "All Souls' Day",
+  "Day": 1102,
+  "Lands": [
+   "Bolivia",
+   "Ecuador",
+   "Peru",
+   "Colombia",
+   "Argentina"
+  ],
+  "Own": "t'anta wawa",
+  "Tongue": "Aymara and Quechua"
+ },
+ {
+  "ID": "tsoureki",
+  "Class": "feast",
+  "Occasion": "Easter",
+  "Day": 412,
+  "Lands": [
+   "Greece"
+  ],
+  "Own": "tsoureki",
+  "Tongue": "Greek"
+ },
+ {
+  "ID": "paska",
+  "Class": "feast",
+  "Occasion": "Easter",
+  "Day": 412,
+  "Lands": [
+   "Ukraine"
+  ],
+  "Own": "paska",
+  "Tongue": "Ukrainian"
+ },
+ {
+  "ID": "kulich",
+  "Class": "feast",
+  "Occasion": "Easter",
+  "Day": 412,
+  "Lands": [
+   "Russia"
+  ],
+  "Own": "kulich",
+  "Tongue": "Russian"
+ },
+ {
+  "ID": "cozonac",
+  "Class": "feast",
+  "Occasion": "Easter and Christmas",
+  "Day": 412,
+  "Lands": [
+   "Romania",
+   "Bulgaria"
+  ],
+  "Own": "cozonac, kozunak",
+  "Tongue": "Romanian and Bulgarian"
+ },
+ {
+  "ID": "colomba",
+  "Class": "feast",
+  "Occasion": "Easter",
+  "Day": 412,
+  "Lands": [
+   "Italy"
+  ],
+  "Own": "colomba pasquale",
+  "Tongue": "Italian"
+ },
+ {
+  "ID": "cesnica",
+  "Class": "feast",
+  "Occasion": "Christmas",
+  "Day": 1225,
+  "Lands": [
+   "Serbia"
+  ],
+  "Own": "česnica",
+  "Tongue": "Serbian"
+ },
+ {
+  "ID": "slava",
+  "Class": "feast",
+  "Occasion": "Slava",
+  "Day": 0,
+  "Lands": [
+   "Serbia"
+  ],
+  "Own": "slavski kolač",
+  "Tongue": "Serbian"
+ },
+ {
+  "ID": "vasilopita",
+  "Class": "feast",
+  "Occasion": "New Year's Day",
+  "Day": 101,
+  "Lands": [
+   "Greece"
+  ],
+  "Own": "vasilopita",
+  "Tongue": "Greek"
+ },
+ {
+  "ID": "lussekatt",
+  "Class": "feast",
+  "Occasion": "Saint Lucy's Day, 13 December",
+  "Day": 1213,
+  "Lands": [
+   "Sweden"
+  ],
+  "Own": "lussekatt",
+  "Tongue": "Swedish"
+ },
+ {
+  "ID": "semla",
+  "Class": "feast",
+  "Occasion": "Shrove Tuesday",
+  "Day": 220,
+  "Lands": [
+   "Sweden",
+   "Finland"
+  ],
+  "Own": "semla",
+  "Tongue": "Swedish"
+ },
+ {
+  "ID": "stollen",
+  "Class": "feast",
+  "Occasion": "Christmas",
+  "Day": 1225,
+  "Lands": [
+   "Germany"
+  ],
+  "Own": "Stollen",
+  "Tongue": "German"
+ },
+ {
+  "ID": "king-cake",
+  "Class": "feast",
+  "Occasion": "Epiphany",
+  "Day": 106,
+  "Lands": [
+   "France",
+   "Spain",
+   "United States"
+  ]
+ },
+ {
+  "ID": "barmbrack",
+  "Class": "feast",
+  "Occasion": "Halloween",
+  "Day": 1031,
+  "Lands": [
+   "Ireland"
+  ],
+  "Own": "bairín breac",
+  "Tongue": "Irish"
+ },
+ {
+  "ID": "lagana",
+  "Class": "feast",
+  "Occasion": "Clean Monday",
+  "Day": 301,
+  "Lands": [
+   "Greece"
+  ],
+  "Own": "lagana",
+  "Tongue": "Greek"
+ },
+ {
+  "ID": "pan-de-jamon",
+  "Class": "feast",
+  "Occasion": "Christmas",
+  "Day": 1225,
+  "Lands": [
+   "Venezuela"
+  ],
+  "Own": "pan de jamón",
+  "Tongue": "Spanish"
+ },
+ {
+  "ID": "himbasha",
+  "Class": "feast",
+  "Occasion": "special occasions",
+  "Day": 0,
+  "Lands": [
+   "Ethiopia",
+   "Eritrea"
+  ],
+  "Own": "himbasha",
+  "Tongue": "Tigrinya"
+ },
+ {
+  "ID": "longevity-peach",
+  "Class": "feast",
+  "Day": 0,
+  "Lands": [
+   "China"
+  ],
+  "Own": "shòutáo",
+  "Tongue": "Chinese"
+ },
+ {
+  "ID": "huamo",
+  "Class": "feast",
+  "Occasion": "Qingming and other festivals",
+  "Day": 405,
+  "Lands": [
+   "China"
+  ],
+  "Own": "huāmó",
+  "Tongue": "Chinese"
+ },
+ {
+  "ID": "korovai",
+  "Class": "wedding",
+  "Occasion": "weddings",
+  "Day": 0,
+  "Lands": [
+   "Ukraine",
+   "Belarus",
+   "Russia"
+  ],
+  "Own": "korovai, karavai",
+  "Tongue": "Ukrainian, Belarusian, Russian"
+ },
+ {
+  "ID": "roti-buaya",
+  "Class": "wedding",
+  "Occasion": "weddings",
+  "Day": 0,
+  "Lands": [
+   "Indonesia"
+  ],
+  "Own": "roti buaya",
+  "Tongue": "Betawi"
+ },
+ {
+  "ID": "kolach",
+  "Class": "feast",
+  "Occasion": "weddings, Christmas, Easter",
+  "Day": 0,
+  "Lands": [
+   "Ukraine",
+   "Poland",
+   "Romania"
+  ],
+  "Own": "kolach, kalach, colac",
+  "Tongue": "Slavic languages, Romanian"
+ },
+ {
+  "ID": "bread-and-salt",
+  "Class": "welcome",
+  "Occasion": "welcome of guests",
+  "Day": 0,
+  "Lands": [
+   "Ukraine",
+   "Russia",
+   "Poland",
+   "Romania",
+   "Finland"
+  ],
+  "Own": "khlib i sil and other names",
+  "Tongue": "several"
+ },
+ {
+  "ID": "bread-and-salt-space",
+  "Class": "welcome",
+  "Occasion": "arrival on a space station",
+  "Day": 0
+ },
+ {
+  "ID": "challah",
+  "Class": "worship",
+  "Occasion": "Shabbat",
+  "Day": 0,
+  "Own": "challah",
+  "Tongue": "Hebrew"
+ },
+ {
+  "ID": "matzah",
+  "Class": "worship",
+  "Occasion": "Passover",
+  "Day": 409,
+  "Own": "matzah",
+  "Tongue": "Hebrew"
+ },
+ {
+  "ID": "showbread",
+  "Class": "worship",
+  "Occasion": "ancient Temple",
+  "Day": 0,
+  "Own": "lechem haPanim",
+  "Tongue": "Hebrew"
+ },
+ {
+  "ID": "host",
+  "Class": "worship",
+  "Occasion": "Christian worship",
+  "Day": 0
+ },
+ {
+  "ID": "prosphora",
+  "Class": "worship",
+  "Occasion": "Orthodox worship",
+  "Day": 0,
+  "Lands": [
+   "Greece",
+   "Ukraine",
+   "Russia",
+   "Serbia"
+  ],
+  "Own": "prosphora",
+  "Tongue": "Greek"
+ },
+ {
+  "ID": "artos",
+  "Class": "worship",
+  "Occasion": "Easter",
+  "Day": 412,
+  "Own": "artos",
+  "Tongue": "Greek"
+ },
+ {
+  "ID": "langar",
+  "Class": "worship",
+  "Occasion": "every day",
+  "Day": 0,
+  "Lands": [
+   "India"
+  ],
+  "Own": "langar",
+  "Tongue": "Punjabi"
+ },
+ {
+  "ID": "lammas",
+  "Class": "harvest",
+  "Occasion": "1 August",
+  "Day": 801,
+  "Lands": [
+   "United Kingdom"
+  ],
+  "Own": "hlāfmæsse",
+  "Tongue": "Old English"
+ },
+ {
+  "ID": "corn-dolly",
+  "Class": "harvest",
+  "Occasion": "harvest",
+  "Day": 901,
+  "Lands": [
+   "United Kingdom"
+  ]
+ },
+ {
+  "ID": "mola-salsa",
+  "Class": "worship",
+  "Occasion": "ancient Rome",
+  "Day": 0,
+  "Lands": [
+   "Italy"
+  ],
+  "Own": "mola salsa",
+  "Tongue": "Latin"
+ },
+ {
+  "ID": "damper",
+  "Class": "daily life",
+  "Occasion": "camp",
+  "Day": 0,
+  "Lands": [
+   "Australia"
+  ]
+ },
+ {
+  "ID": "rewena",
+  "Class": "daily life",
+  "Occasion": "daily and funerals",
+  "Day": 0,
+  "Lands": [
+   "New Zealand"
+  ],
+  "Own": "parāoa rēwena",
+  "Tongue": "Māori"
+ },
+ {
+  "ID": "bannock",
+  "Class": "daily life",
+  "Occasion": "daily life",
+  "Day": 0,
+  "Lands": [
+   "Canada",
+   "United States"
+  ],
+  "Own": "alatiq and other names",
+  "Tongue": "several"
+ },
+ {
+  "ID": "ruisreikaleipa",
+  "Class": "daily life",
+  "Occasion": "winter store",
+  "Day": 0,
+  "Lands": [
+   "Finland"
+  ],
+  "Own": "ruisreikäleipä",
+  "Tongue": "Finnish"
+ },
+ {
+  "ID": "altamura",
+  "Class": "daily life",
+  "Occasion": "daily life",
+  "Day": 0,
+  "Lands": [
+   "Italy"
+  ],
+  "Own": "pane di Altamura",
+  "Tongue": "Italian"
+ },
+ {
+  "ID": "injera-meal",
+  "Class": "daily life",
+  "Occasion": "daily meals",
+  "Day": 0,
+  "Lands": [
+   "Ethiopia",
+   "Eritrea"
+  ],
+  "Own": "injera",
+  "Tongue": "Amharic"
+ },
+ {
+  "ID": "trencher",
+  "Class": "daily life",
+  "Occasion": "medieval table",
+  "Day": 0,
+  "Lands": [
+   "England",
+   "France"
+  ],
+  "Own": "trancher",
+  "Tongue": "Old French"
+ },
+ {
+  "ID": "bakers-dozen",
+  "Class": "daily life",
+  "Occasion": "trade",
+  "Day": 0,
+  "Lands": [
+   "United Kingdom"
+  ]
+ },
+ {
+  "ID": "zopf",
+  "Class": "daily life",
+  "Occasion": "Sunday morning",
+  "Day": 0,
+  "Lands": [
+   "Switzerland"
+  ],
+  "Own": "Zopf",
+  "Tongue": "German"
+ }
+]

@@ -1,0 +1,7076 @@
+[
+ {
+  "ID": "wheat",
+  "Name": "Wheat",
+  "Item": "Wheat",
+  "Grain": "wheat",
+  "World": {
+   "Years": [
+    1961,
+    1962,
+    1963,
+    1964,
+    1965,
+    1966,
+    1967,
+    1968,
+    1969,
+    1970,
+    1971,
+    1972,
+    1973,
+    1974,
+    1975,
+    1976,
+    1977,
+    1978,
+    1979,
+    1980,
+    1981,
+    1982,
+    1983,
+    1984,
+    1985,
+    1986,
+    1987,
+    1988,
+    1989,
+    1990,
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "Values": [
+    222357231,
+    250319146,
+    233339473,
+    268791657,
+    263645963,
+    303785460,
+    294295876,
+    326843941,
+    308640283,
+    310740954,
+    347525581,
+    343001429,
+    369334126,
+    358825442,
+    355806146,
+    419868031,
+    382276677,
+    443844880,
+    422999301,
+    440187901,
+    449633986,
+    476768609,
+    489555281,
+    512330225,
+    499527392,
+    528685222,
+    505075847,
+    500656538,
+    538206114,
+    591330111,
+    546668131,
+    564987847,
+    564402165,
+    527005033,
+    542396087,
+    584210418,
+    613345310,
+    592888795,
+    587465398,
+    585479852,
+    589579961,
+    574751497,
+    568138334,
+    631654103,
+    626720292,
+    601878914,
+    611107130,
+    680105121,
+    684659724,
+    653707911,
+    698000562,
+    660022512,
+    713672298,
+    731940921,
+    737763843,
+    765075377,
+    762082347,
+    730694073,
+    760643589,
+    775796489,
+    783124200,
+    807987812,
+    794567417,
+    798481711
+   ],
+   "Flags": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  },
+  "Lands": [
+   {
+    "Code": "CN",
+    "Name": "China",
+    "Value": 140100000,
+    "Flag": "A"
+   },
+   {
+    "Code": "IN",
+    "Name": "India",
+    "Value": 113292368,
+    "Flag": "A"
+   },
+   {
+    "Code": "RU",
+    "Name": "Russia",
+    "Value": 82588000,
+    "Flag": "X"
+   },
+   {
+    "Code": "US",
+    "Name": "United States",
+    "Value": 53650020,
+    "Flag": "A"
+   },
+   {
+    "Code": "CA",
+    "Name": "Canada",
+    "Value": 35938839,
+    "Flag": "A"
+   },
+   {
+    "Code": "AU",
+    "Name": "Australia",
+    "Value": 34110000,
+    "Flag": "A"
+   },
+   {
+    "Code": "PK",
+    "Name": "Pakistan",
+    "Value": 31814444,
+    "Flag": "A"
+   },
+   {
+    "Code": "FR",
+    "Name": "France",
+    "Value": 26606940,
+    "Flag": "A"
+   },
+   {
+    "Code": "UA",
+    "Name": "Ukraine",
+    "Value": 22441110,
+    "Flag": "A"
+   },
+   {
+    "Code": "TR",
+    "Name": "Turkey",
+    "Value": 20800000,
+    "Flag": "A"
+   },
+   {
+    "Code": "KZ",
+    "Name": "Kazakhstan",
+    "Value": 18576694,
+    "Flag": "A"
+   },
+   {
+    "Code": "DE",
+    "Name": "Germany",
+    "Value": 18526700,
+    "Flag": "A"
+   },
+   {
+    "Code": "AR",
+    "Name": "Argentina",
+    "Value": 18510280,
+    "Flag": "A"
+   },
+   {
+    "Code": "IR",
+    "Name": "Iran",
+    "Value": 16750000,
+    "Flag": "X"
+   },
+   {
+    "Code": "PL",
+    "Name": "Poland",
+    "Value": 12183620,
+    "Flag": "A"
+   },
+   {
+    "Code": "GB",
+    "Name": "United Kingdom",
+    "Value": 11146000,
+    "Flag": "A"
+   },
+   {
+    "Code": "EG",
+    "Name": "Egypt",
+    "Value": 9400000,
+    "Flag": "X"
+   },
+   {
+    "Code": "RO",
+    "Name": "Romania",
+    "Value": 9290880,
+    "Flag": "A"
+   },
+   {
+    "Code": "BR",
+    "Name": "Brazil",
+    "Value": 7633178,
+    "Flag": "A"
+   },
+   {
+    "Code": "ES",
+    "Name": "Spain",
+    "Value": 7147930,
+    "Flag": "A"
+   },
+   {
+    "Code": "BG",
+    "Name": "Bulgaria",
+    "Value": 7085140,
+    "Flag": "A"
+   },
+   {
+    "Code": "UZ",
+    "Name": "Uzbekistan",
+    "Value": 6729357,
+    "Flag": "A"
+   },
+   {
+    "Code": "IT",
+    "Name": "Italy",
+    "Value": 6213210,
+    "Flag": "A"
+   },
+   {
+    "Code": "ET",
+    "Name": "Ethiopia",
+    "Value": 6185341,
+    "Flag": "E"
+   },
+   {
+    "Code": "HU",
+    "Name": "Hungary",
+    "Value": 5272960,
+    "Flag": "A"
+   },
+   {
+    "Code": "IQ",
+    "Name": "Iraq",
+    "Value": 5234171,
+    "Flag": "A"
+   },
+   {
+    "Code": "AF",
+    "Name": "Afghanistan",
+    "Value": 5200000,
+    "Flag": "X"
+   },
+   {
+    "Code": "CZ",
+    "Name": "Czechia",
+    "Value": 4625370,
+    "Flag": "A"
+   },
+   {
+    "Code": "LT",
+    "Name": "Lithuania",
+    "Value": 4219300,
+    "Flag": "A"
+   },
+   {
+    "Code": "DK",
+    "Name": "Denmark",
+    "Value": 3348010,
+    "Flag": "A"
+   },
+   {
+    "Code": "DZ",
+    "Name": "Algeria",
+    "Value": 3000000,
+    "Flag": "X"
+   },
+   {
+    "Code": "SE",
+    "Name": "Sweden",
+    "Value": 2930600,
+    "Flag": "A"
+   },
+   {
+    "Code": "RS",
+    "Name": "Serbia",
+    "Value": 2900536,
+    "Flag": "A"
+   },
+   {
+    "Code": "BY",
+    "Name": "Belarus",
+    "Value": 2750000,
+    "Flag": "X"
+   },
+   {
+    "Code": "MX",
+    "Name": "Mexico",
+    "Value": 2648378,
+    "Flag": "A"
+   },
+   {
+    "Code": "LV",
+    "Name": "Latvia",
+    "Value": 2465900,
+    "Flag": "A"
+   },
+   {
+    "Code": "MA",
+    "Name": "Morocco",
+    "Value": 2441670,
+    "Flag": "A"
+   },
+   {
+    "Code": "SY",
+    "Name": "Syria",
+    "Value": 2431225,
+    "Flag": "A"
+   },
+   {
+    "Code": "NP",
+    "Name": "Nepal",
+    "Value": 2035559,
+    "Flag": "A"
+   },
+   {
+    "Code": "ZA",
+    "Name": "South Africa",
+    "Value": 1924890,
+    "Flag": "A"
+   },
+   {
+    "Code": "SK",
+    "Name": "Slovakia",
+    "Value": 1907940,
+    "Flag": "A"
+   },
+   {
+    "Code": "AZ",
+    "Name": "Azerbaijan",
+    "Value": 1901046,
+    "Flag": "I"
+   },
+   {
+    "Code": "AT",
+    "Name": "Austria",
+    "Value": 1576010,
+    "Flag": "A"
+   },
+   {
+    "Code": "TM",
+    "Name": "Turkmenistan",
+    "Value": 1330000,
+    "Flag": "E"
+   },
+   {
+    "Code": "UY",
+    "Name": "Uruguay",
+    "Value": 1295415,
+    "Flag": "I"
+   },
+   {
+    "Code": "GR",
+    "Name": "Greece",
+    "Value": 1209310,
+    "Flag": "A"
+   },
+   {
+    "Code": "MD",
+    "Name": "Moldova",
+    "Value": 1194779,
+    "Flag": "A"
+   },
+   {
+    "Code": "CL",
+    "Name": "Chile",
+    "Value": 1188785,
+    "Flag": "A"
+   },
+   {
+    "Code": "BD",
+    "Name": "Bangladesh",
+    "Value": 1172242,
+    "Flag": "A"
+   },
+   {
+    "Code": "TN",
+    "Name": "Tunisia",
+    "Value": 1150000,
+    "Flag": "X"
+   },
+   {
+    "Code": "BE",
+    "Name": "Belgium",
+    "Value": 1090040,
+    "Flag": "A"
+   },
+   {
+    "Code": "JP",
+    "Name": "Japan",
+    "Value": 1029000,
+    "Flag": "A"
+   },
+   {
+    "Code": "TJ",
+    "Name": "Tajikistan",
+    "Value": 880734,
+    "Flag": "A"
+   },
+   {
+    "Code": "HR",
+    "Name": "Croatia",
+    "Value": 828200,
+    "Flag": "A"
+   },
+   {
+    "Code": "SA",
+    "Name": "Saudi Arabia",
+    "Value": 820393,
+    "Flag": "E"
+   },
+   {
+    "Code": "PY",
+    "Name": "Paraguay",
+    "Value": 767700,
+    "Flag": "A"
+   },
+   {
+    "Code": "FI",
+    "Name": "Finland",
+    "Value": 759380,
+    "Flag": "A"
+   },
+   {
+    "Code": "EE",
+    "Name": "Estonia",
+    "Value": 744750,
+    "Flag": "A"
+   },
+   {
+    "Code": "NL",
+    "Name": "Netherlands",
+    "Value": 668170,
+    "Flag": "A"
+   },
+   {
+    "Code": "KG",
+    "Name": "Kyrgyzstan",
+    "Value": 664830,
+    "Flag": "A"
+   },
+   {
+    "Code": "ZW",
+    "Name": "Zimbabwe",
+    "Value": 540000,
+    "Flag": "X"
+   },
+   {
+    "Code": "SD",
+    "Name": "Sudan",
+    "Value": 490320,
+    "Flag": "X"
+   },
+   {
+    "Code": "NZ",
+    "Name": "New Zealand",
+    "Value": 464602,
+    "Flag": "A"
+   },
+   {
+    "Code": "MN",
+    "Name": "Mongolia",
+    "Value": 397258,
+    "Flag": "A"
+   },
+   {
+    "Code": "IE",
+    "Name": "Ireland",
+    "Value": 388510,
+    "Flag": "A"
+   },
+   {
+    "Code": "KE",
+    "Name": "Kenya",
+    "Value": 312200,
+    "Flag": "A"
+   },
+   {
+    "Code": "CH",
+    "Name": "Switzerland",
+    "Value": 311807,
+    "Flag": "A"
+   },
+   {
+    "Code": "BO",
+    "Name": "Bolivia",
+    "Value": 292710,
+    "Flag": "A"
+   },
+   {
+    "Code": "BA",
+    "Name": "Bosnia and Herzegovina",
+    "Value": 279273,
+    "Flag": "A"
+   },
+   {
+    "Code": "NO",
+    "Name": "Norway",
+    "Value": 230000,
+    "Flag": "A"
+   },
+   {
+    "Code": "MK",
+    "Name": "North Macedonia",
+    "Value": 229309,
+    "Flag": "A"
+   },
+   {
+    "Code": "PE",
+    "Name": "Peru",
+    "Value": 203522,
+    "Flag": "A"
+   },
+   {
+    "Code": "ZM",
+    "Name": "Zambia",
+    "Value": 198886,
+    "Flag": "A"
+   },
+   {
+    "Code": "AL",
+    "Name": "Albania",
+    "Value": 180812,
+    "Flag": "A"
+   },
+   {
+    "Code": "SI",
+    "Name": "Slovenia",
+    "Value": 153390,
+    "Flag": "A"
+   },
+   {
+    "Code": "GE",
+    "Name": "Georgia",
+    "Value": 149100,
+    "Flag": "A"
+   },
+   {
+    "Code": "AM",
+    "Name": "Armenia",
+    "Value": 120277,
+    "Flag": "A"
+   },
+   {
+    "Code": "TZ",
+    "Name": "Tanzania",
+    "Value": 119000,
+    "Flag": "A"
+   },
+   {
+    "Code": "YE",
+    "Name": "Yemen",
+    "Value": 98000,
+    "Flag": "X"
+   },
+   {
+    "Code": "LB",
+    "Name": "Lebanon",
+    "Value": 94000,
+    "Flag": "X"
+   },
+   {
+    "Code": "IL",
+    "Name": "Israel",
+    "Value": 90350,
+    "Flag": "A"
+   },
+   {
+    "Code": "KP",
+    "Name": "North Korea",
+    "Value": 90073,
+    "Flag": "I"
+   },
+   {
+    "Code": "LY",
+    "Name": "Libya",
+    "Value": 90000,
+    "Flag": "X"
+   },
+   {
+    "Code": "PT",
+    "Name": "Portugal",
+    "Value": 81350,
+    "Flag": "A"
+   },
+   {
+    "Code": "MM",
+    "Name": "Myanmar",
+    "Value": 80000,
+    "Flag": "X"
+   },
+   {
+    "Code": "LU",
+    "Name": "Luxembourg",
+    "Value": 65860,
+    "Flag": "A"
+   },
+   {
+    "Code": "NG",
+    "Name": "Nigeria",
+    "Value": 43927,
+    "Flag": "I"
+   },
+   {
+    "Code": "ML",
+    "Name": "Mali",
+    "Value": 40788,
+    "Flag": "A"
+   },
+   {
+    "Code": "KR",
+    "Name": "South Korea",
+    "Value": 37376,
+    "Flag": "A"
+   },
+   {
+    "Code": "AO",
+    "Name": "Angola",
+    "Value": 37301,
+    "Flag": "A"
+   },
+   {
+    "Code": "JO",
+    "Name": "Jordan",
+    "Value": 34429,
+    "Flag": "A"
+   },
+   {
+    "Code": "ER",
+    "Name": "Eritrea",
+    "Value": 25000,
+    "Flag": "X"
+   },
+   {
+    "Code": "UG",
+    "Name": "Uganda",
+    "Value": 25000,
+    "Flag": "X"
+   },
+   {
+    "Code": "CY",
+    "Name": "Cyprus",
+    "Value": 21050,
+    "Flag": "A"
+   },
+   {
+    "Code": "NA",
+    "Name": "Namibia",
+    "Value": 18328,
+    "Flag": "A"
+   },
+   {
+    "Code": "RW",
+    "Name": "Rwanda",
+    "Value": 16417,
+    "Flag": "A"
+   },
+   {
+    "Code": "OM",
+    "Name": "Oman",
+    "Value": 11740,
+    "Flag": "A"
+   },
+   {
+    "Code": "CD",
+    "Name": "DR Congo",
+    "Value": 9000,
+    "Flag": "X"
+   },
+   {
+    "Code": "BI",
+    "Name": "Burundi",
+    "Value": 8365,
+    "Flag": "I"
+   },
+   {
+    "Code": "EC",
+    "Name": "Ecuador",
+    "Value": 7323,
+    "Flag": "A"
+   },
+   {
+    "Code": "NE",
+    "Name": "Niger",
+    "Value": 6803,
+    "Flag": "A"
+   },
+   {
+    "Code": "TW",
+    "Name": "Taiwan",
+    "Value": 5000,
+    "Flag": "X"
+   },
+   {
+    "Code": "MZ",
+    "Name": "Mozambique",
+    "Value": 5000,
+    "Flag": "X"
+   },
+   {
+    "Code": "CO",
+    "Name": "Colombia",
+    "Value": 4636,
+    "Flag": "A"
+   },
+   {
+    "Code": "LS",
+    "Name": "Lesotho",
+    "Value": 4183,
+    "Flag": "A"
+   },
+   {
+    "Code": "MR",
+    "Name": "Mauritania",
+    "Value": 2051,
+    "Flag": "I"
+   },
+   {
+    "Code": "ME",
+    "Name": "Montenegro",
+    "Value": 1870,
+    "Flag": "A"
+   },
+   {
+    "Code": "TD",
+    "Name": "Chad",
+    "Value": 1353,
+    "Flag": "A"
+   },
+   {
+    "Code": "BW",
+    "Name": "Botswana",
+    "Value": 1328,
+    "Flag": "I"
+   },
+   {
+    "Code": "TH",
+    "Name": "Thailand",
+    "Value": 1320,
+    "Flag": "E"
+   },
+   {
+    "Code": "HN",
+    "Name": "Honduras",
+    "Value": 1281,
+    "Flag": "E"
+   },
+   {
+    "Code": "SO",
+    "Name": "Somalia",
+    "Value": 1063,
+    "Flag": "I"
+   },
+   {
+    "Code": "VE",
+    "Name": "Venezuela",
+    "Value": 1015,
+    "Flag": "I"
+   },
+   {
+    "Code": "MG",
+    "Name": "Madagascar",
+    "Value": 1000,
+    "Flag": "X"
+   },
+   {
+    "Code": "BT",
+    "Name": "Bhutan",
+    "Value": 838,
+    "Flag": "A"
+   },
+   {
+    "Code": "GT",
+    "Name": "Guatemala",
+    "Value": 762,
+    "Flag": "I"
+   },
+   {
+    "Code": "SZ",
+    "Name": "Eswatini",
+    "Value": 722,
+    "Flag": "E"
+   },
+   {
+    "Code": "CM",
+    "Name": "Cameroon",
+    "Value": 616,
+    "Flag": "E"
+   },
+   {
+    "Code": "MW",
+    "Name": "Malawi",
+    "Value": 321,
+    "Flag": "I"
+   },
+   {
+    "Code": "KW",
+    "Name": "Kuwait",
+    "Value": 55,
+    "Flag": "I"
+   },
+   {
+    "Code": "NC",
+    "Name": "New Caledonia",
+    "Value": 29,
+    "Flag": "I"
+   },
+   {
+    "Code": "QA",
+    "Name": "Qatar",
+    "Value": 21,
+    "Flag": "I"
+   }
+  ]
+ },
+ {
+  "ID": "maize",
+  "Name": "Maize",
+  "Item": "Maize (corn)",
+  "Grain": "maize",
+  "World": {
+   "Years": [
+    1961,
+    1962,
+    1963,
+    1964,
+    1965,
+    1966,
+    1967,
+    1968,
+    1969,
+    1970,
+    1971,
+    1972,
+    1973,
+    1974,
+    1975,
+    1976,
+    1977,
+    1978,
+    1979,
+    1980,
+    1981,
+    1982,
+    1983,
+    1984,
+    1985,
+    1986,
+    1987,
+    1988,
+    1989,
+    1990,
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "Values": [
+    205027236,
+    204876636,
+    220228115,
+    215172391,
+    226544121,
+    245599100,
+    272548408,
+    255670482,
+    269505982,
+    265831067,
+    313622542,
+    308826205,
+    318290384,
+    306427262,
+    341751886,
+    352395781,
+    371593270,
+    393600005,
+    418622905,
+    396623299,
+    446772427,
+    448932182,
+    347081960,
+    450449905,
+    485527217,
+    478176534,
+    453115706,
+    403050141,
+    476874410,
+    483387901,
+    494367007,
+    532691674,
+    477156263,
+    568446462,
+    517234690,
+    585681070,
+    584562152,
+    614801705,
+    607170918,
+    591934795,
+    614986879,
+    603501069,
+    644601935,
+    728982520,
+    714224246,
+    706821710,
+    793296449,
+    828108236,
+    822089490,
+    851980704,
+    886742985,
+    873744366,
+    1015521648,
+    1040230320,
+    1052811884,
+    1126408780,
+    1137672644,
+    1112875856,
+    1138850843,
+    1153946744,
+    1203326825,
+    1160145773,
+    1238582561,
+    1218205574
+   ],
+   "Flags": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  },
+  "Lands": [
+   {
+    "Code": "US",
+    "Name": "United States",
+    "Value": 377632690,
+    "Flag": "A"
+   },
+   {
+    "Code": "CN",
+    "Name": "China",
+    "Value": 294920000,
+    "Flag": "A"
+   },
+   {
+    "Code": "BR",
+    "Name": "Brazil",
+    "Value": 114953303,
+    "Flag": "A"
+   },
+   {
+    "Code": "AR",
+    "Name": "Argentina",
+    "Value": 57494500,
+    "Flag": "A"
+   },
+   {
+    "Code": "IN",
+    "Name": "India",
+    "Value": 40230573,
+    "Flag": "A"
+   },
+   {
+    "Code": "UA",
+    "Name": "Ukraine",
+    "Value": 26863740,
+    "Flag": "A"
+   },
+   {
+    "Code": "MX",
+    "Name": "Mexico",
+    "Value": 24326508,
+    "Flag": "A"
+   },
+   {
+    "Code": "CA",
+    "Name": "Canada",
+    "Value": 15344938,
+    "Flag": "A"
+   },
+   {
+    "Code": "ID",
+    "Name": "Indonesia",
+    "Value": 15138912,
+    "Flag": "A"
+   },
+   {
+    "Code": "FR",
+    "Name": "France",
+    "Value": 14670620,
+    "Flag": "A"
+   },
+   {
+    "Code": "RU",
+    "Name": "Russia",
+    "Value": 13954000,
+    "Flag": "X"
+   },
+   {
+    "Code": "ZA",
+    "Name": "South Africa",
+    "Value": 12850000,
+    "Flag": "A"
+   },
+   {
+    "Code": "ET",
+    "Name": "Ethiopia",
+    "Value": 11701131,
+    "Flag": "E"
+   },
+   {
+    "Code": "NG",
+    "Name": "Nigeria",
+    "Value": 11164000,
+    "Flag": "X"
+   },
+   {
+    "Code": "TZ",
+    "Name": "Tanzania",
+    "Value": 10084000,
+    "Flag": "A"
+   },
+   {
+    "Code": "PL",
+    "Name": "Poland",
+    "Value": 9223230,
+    "Flag": "A"
+   },
+   {
+    "Code": "PK",
+    "Name": "Pakistan",
+    "Value": 9200000,
+    "Flag": "X"
+   },
+   {
+    "Code": "PH",
+    "Name": "Philippines",
+    "Value": 8138178,
+    "Flag": "A"
+   },
+   {
+    "Code": "TR",
+    "Name": "Turkey",
+    "Value": 8100000,
+    "Flag": "A"
+   },
+   {
+    "Code": "EG",
+    "Name": "Egypt",
+    "Value": 7206000,
+    "Flag": "X"
+   },
+   {
+    "Code": "RO",
+    "Name": "Romania",
+    "Value": 5971850,
+    "Flag": "A"
+   },
+   {
+    "Code": "HU",
+    "Name": "Hungary",
+    "Value": 5297730,
+    "Flag": "A"
+   },
+   {
+    "Code": "RS",
+    "Name": "Serbia",
+    "Value": 5107309,
+    "Flag": "A"
+   },
+   {
+    "Code": "DE",
+    "Name": "Germany",
+    "Value": 5010500,
+    "Flag": "A"
+   },
+   {
+    "Code": "UG",
+    "Name": "Uganda",
+    "Value": 5000000,
+    "Flag": "X"
+   },
+   {
+    "Code": "IT",
+    "Name": "Italy",
+    "Value": 4940530,
+    "Flag": "A"
+   },
+   {
+    "Code": "BD",
+    "Name": "Bangladesh",
+    "Value": 4592508,
+    "Flag": "A"
+   },
+   {
+    "Code": "TH",
+    "Name": "Thailand",
+    "Value": 4558192,
+    "Flag": "A"
+   },
+   {
+    "Code": "VN",
+    "Name": "Vietnam",
+    "Value": 4402173,
+    "Flag": "A"
+   },
+   {
+    "Code": "KE",
+    "Name": "Kenya",
+    "Value": 4023000,
+    "Flag": "A"
+   },
+   {
+    "Code": "ML",
+    "Name": "Mali",
+    "Value": 3952763,
+    "Flag": "A"
+   },
+   {
+    "Code": "PY",
+    "Name": "Paraguay",
+    "Value": 3942500,
+    "Flag": "A"
+   },
+   {
+    "Code": "GH",
+    "Name": "Ghana",
+    "Value": 3794000,
+    "Flag": "X"
+   },
+   {
+    "Code": "ES",
+    "Name": "Spain",
+    "Value": 3500060,
+    "Flag": "A"
+   },
+   {
+    "Code": "AO",
+    "Name": "Angola",
+    "Value": 3352459,
+    "Flag": "A"
+   },
+   {
+    "Code": "NP",
+    "Name": "Nepal",
+    "Value": 3193869,
+    "Flag": "A"
+   },
+   {
+    "Code": "MW",
+    "Name": "Malawi",
+    "Value": 3000000,
+    "Flag": "X"
+   },
+   {
+    "Code": "VE",
+    "Name": "Venezuela",
+    "Value": 2832022,
+    "Flag": "I"
+   },
+   {
+    "Code": "CD",
+    "Name": "DR Congo",
+    "Value": 2387753,
+    "Flag": "A"
+   },
+   {
+    "Code": "MZ",
+    "Name": "Mozambique",
+    "Value": 2318945,
+    "Flag": "A"
+   },
+   {
+    "Code": "KP",
+    "Name": "North Korea",
+    "Value": 2300000,
+    "Flag": "X"
+   },
+   {
+    "Code": "GT",
+    "Name": "Guatemala",
+    "Value": 2261090,
+    "Flag": "A"
+   },
+   {
+    "Code": "CM",
+    "Name": "Cameroon",
+    "Value": 2200000,
+    "Flag": "X"
+   },
+   {
+    "Code": "BJ",
+    "Name": "Benin",
+    "Value": 2094824,
+    "Flag": "A"
+   },
+   {
+    "Code": "HR",
+    "Name": "Croatia",
+    "Value": 2067100,
+    "Flag": "A"
+   },
+   {
+    "Code": "AT",
+    "Name": "Austria",
+    "Value": 2059360,
+    "Flag": "A"
+   },
+   {
+    "Code": "MM",
+    "Name": "Myanmar",
+    "Value": 2050000,
+    "Flag": "X"
+   },
+   {
+    "Code": "BF",
+    "Name": "Burkina Faso",
+    "Value": 1850000,
+    "Flag": "X"
+   },
+   {
+    "Code": "BY",
+    "Name": "Belarus",
+    "Value": 1700000,
+    "Flag": "X"
+   },
+   {
+    "Code": "PE",
+    "Name": "Peru",
+    "Value": 1686077,
+    "Flag": "A"
+   },
+   {
+    "Code": "CI",
+    "Name": "Ivory Coast",
+    "Value": 1640661,
+    "Flag": "A"
+   },
+   {
+    "Code": "BG",
+    "Name": "Bulgaria",
+    "Value": 1635100,
+    "Flag": "A"
+   },
+   {
+    "Code": "ZM",
+    "Name": "Zambia",
+    "Value": 1511143,
+    "Flag": "A"
+   },
+   {
+    "Code": "CO",
+    "Name": "Colombia",
+    "Value": 1489582,
+    "Flag": "A"
+   },
+   {
+    "Code": "KH",
+    "Name": "Cambodia",
+    "Value": 1380000,
+    "Flag": "X"
+   },
+   {
+    "Code": "EC",
+    "Name": "Ecuador",
+    "Value": 1195203,
+    "Flag": "A"
+   },
+   {
+    "Code": "BO",
+    "Name": "Bolivia",
+    "Value": 1118419,
+    "Flag": "A"
+   },
+   {
+    "Code": "SK",
+    "Name": "Slovakia",
+    "Value": 1063820,
+    "Flag": "A"
+   },
+   {
+    "Code": "TG",
+    "Name": "Togo",
+    "Value": 1010000,
+    "Flag": "X"
+   },
+   {
+    "Code": "KZ",
+    "Name": "Kazakhstan",
+    "Value": 1005167,
+    "Flag": "A"
+   },
+   {
+    "Code": "GR",
+    "Name": "Greece",
+    "Value": 960030,
+    "Flag": "A"
+   },
+   {
+    "Code": "GN",
+    "Name": "Guinea",
+    "Value": 937000,
+    "Flag": "X"
+   },
+   {
+    "Code": "UZ",
+    "Name": "Uzbekistan",
+    "Value": 866836,
+    "Flag": "A"
+   },
+   {
+    "Code": "KG",
+    "Name": "Kyrgyzstan",
+    "Value": 805250,
+    "Flag": "A"
+   },
+   {
+    "Code": "SV",
+    "Name": "El Salvador",
+    "Value": 785000,
+    "Flag": "X"
+   },
+   {
+    "Code": "SN",
+    "Name": "Senegal",
+    "Value": 774000,
+    "Flag": "X"
+   },
+   {
+    "Code": "BA",
+    "Name": "Bosnia and Herzegovina",
+    "Value": 762288,
+    "Flag": "A"
+   },
+   {
+    "Code": "HN",
+    "Name": "Honduras",
+    "Value": 730330,
+    "Flag": "A"
+   },
+   {
+    "Code": "MD",
+    "Name": "Moldova",
+    "Value": 716903,
+    "Flag": "A"
+   },
+   {
+    "Code": "CZ",
+    "Name": "Czechia",
+    "Value": 712240,
+    "Flag": "A"
+   },
+   {
+    "Code": "ZW",
+    "Name": "Zimbabwe",
+    "Value": 634699,
+    "Flag": "A"
+   },
+   {
+    "Code": "RW",
+    "Name": "Rwanda",
+    "Value": 627086,
+    "Flag": "A"
+   },
+   {
+    "Code": "PT",
+    "Name": "Portugal",
+    "Value": 617530,
+    "Flag": "A"
+   },
+   {
+    "Code": "BI",
+    "Name": "Burundi",
+    "Value": 590000,
+    "Flag": "X"
+   },
+   {
+    "Code": "UY",
+    "Name": "Uruguay",
+    "Value": 581658,
+    "Flag": "I"
+   },
+   {
+    "Code": "CL",
+    "Name": "Chile",
+    "Value": 530937,
+    "Flag": "A"
+   },
+   {
+    "Code": "LA",
+    "Name": "Laos",
+    "Value": 515300,
+    "Flag": "A"
+   },
+   {
+    "Code": "BE",
+    "Name": "Belgium",
+    "Value": 501790,
+    "Flag": "A"
+   },
+   {
+    "Code": "IQ",
+    "Name": "Iraq",
+    "Value": 500000,
+    "Flag": "X"
+   },
+   {
+    "Code": "AU",
+    "Name": "Australia",
+    "Value": 447027,
+    "Flag": "A"
+   },
+   {
+    "Code": "AL",
+    "Name": "Albania",
+    "Value": 410438,
+    "Flag": "A"
+   },
+   {
+    "Code": "TD",
+    "Name": "Chad",
+    "Value": 394045,
+    "Flag": "A"
+   },
+   {
+    "Code": "SI",
+    "Name": "Slovenia",
+    "Value": 384930,
+    "Flag": "A"
+   },
+   {
+    "Code": "TJ",
+    "Name": "Tajikistan",
+    "Value": 340000,
+    "Flag": "X"
+   },
+   {
+    "Code": "SY",
+    "Name": "Syria",
+    "Value": 320113,
+    "Flag": "A"
+   },
+   {
+    "Code": "AZ",
+    "Name": "Azerbaijan",
+    "Value": 302689,
+    "Flag": "I"
+   },
+   {
+    "Code": "IR",
+    "Name": "Iran",
+    "Value": 269805,
+    "Flag": "I"
+   },
+   {
+    "Code": "MG",
+    "Name": "Madagascar",
+    "Value": 265000,
+    "Flag": "X"
+   },
+   {
+    "Code": "AF",
+    "Name": "Afghanistan",
+    "Value": 260000,
+    "Flag": "X"
+   },
+   {
+    "Code": "NZ",
+    "Name": "New Zealand",
+    "Value": 244444,
+    "Flag": "A"
+   },
+   {
+    "Code": "LK",
+    "Name": "Sri Lanka",
+    "Value": 223496,
+    "Flag": "A"
+   },
+   {
+    "Code": "TW",
+    "Name": "Taiwan",
+    "Value": 220070,
+    "Flag": "I"
+   },
+   {
+    "Code": "CU",
+    "Name": "Cuba",
+    "Value": 220000,
+    "Flag": "X"
+   },
+   {
+    "Code": "GE",
+    "Name": "Georgia",
+    "Value": 211500,
+    "Flag": "A"
+   },
+   {
+    "Code": "CF",
+    "Name": "Central African Republic",
+    "Value": 200000,
+    "Flag": "X"
+   },
+   {
+    "Code": "HT",
+    "Name": "Haiti",
+    "Value": 175000,
+    "Flag": "X"
+   },
+   {
+    "Code": "SS",
+    "Name": "South Sudan",
+    "Value": 157000,
+    "Flag": "X"
+   },
+   {
+    "Code": "CH",
+    "Name": "Switzerland",
+    "Value": 156750,
+    "Flag": "A"
+   },
+   {
+    "Code": "MK",
+    "Name": "North Macedonia",
+    "Value": 130413,
+    "Flag": "A"
+   },
+   {
+    "Code": "NL",
+    "Name": "Netherlands",
+    "Value": 122710,
+    "Flag": "A"
+   },
+   {
+    "Code": "LT",
+    "Name": "Lithuania",
+    "Value": 111740,
+    "Flag": "A"
+   },
+   {
+    "Code": "BZ",
+    "Name": "Belize",
+    "Value": 104890,
+    "Flag": "A"
+   },
+   {
+    "Code": "DO",
+    "Name": "Dominican Republic",
+    "Value": 91449,
+    "Flag": "A"
+   },
+   {
+    "Code": "KR",
+    "Name": "South Korea",
+    "Value": 89000,
+    "Flag": "X"
+   },
+   {
+    "Code": "PA",
+    "Name": "Panama",
+    "Value": 88900,
+    "Flag": "A"
+   },
+   {
+    "Code": "SZ",
+    "Name": "Eswatini",
+    "Value": 75000,
+    "Flag": "X"
+   },
+   {
+    "Code": "MA",
+    "Name": "Morocco",
+    "Value": 73227,
+    "Flag": "A"
+   },
+   {
+    "Code": "TL",
+    "Name": "Timor-Leste",
+    "Value": 70000,
+    "Flag": "X"
+   },
+   {
+    "Code": "SO",
+    "Name": "Somalia",
+    "Value": 69000,
+    "Flag": "X"
+   },
+   {
+    "Code": "SA",
+    "Name": "Saudi Arabia",
+    "Value": 67441,
+    "Flag": "I"
+   },
+   {
+    "Code": "DK",
+    "Name": "Denmark",
+    "Value": 62660,
+    "Flag": "A"
+   },
+   {
+    "Code": "YE",
+    "Name": "Yemen",
+    "Value": 58000,
+    "Flag": "X"
+   },
+   {
+    "Code": "LS",
+    "Name": "Lesotho",
+    "Value": 56443,
+    "Flag": "A"
+   },
+   {
+    "Code": "GA",
+    "Name": "Gabon",
+    "Value": 45976,
+    "Flag": "E"
+   },
+   {
+    "Code": "NE",
+    "Name": "Niger",
+    "Value": 44298,
+    "Flag": "A"
+   },
+   {
+    "Code": "IL",
+    "Name": "Israel",
+    "Value": 43671,
+    "Flag": "A"
+   },
+   {
+    "Code": "NA",
+    "Name": "Namibia",
+    "Value": 30056,
+    "Flag": "A"
+   },
+   {
+    "Code": "KW",
+    "Name": "Kuwait",
+    "Value": 30030,
+    "Flag": "A"
+   },
+   {
+    "Code": "BT",
+    "Name": "Bhutan",
+    "Value": 27636,
+    "Flag": "A"
+   },
+   {
+    "Code": "SL",
+    "Name": "Sierra Leone",
+    "Value": 27443,
+    "Flag": "I"
+   },
+   {
+    "Code": "GM",
+    "Name": "Gambia",
+    "Value": 25817,
+    "Flag": "A"
+   },
+   {
+    "Code": "SD",
+    "Name": "Sudan",
+    "Value": 22170,
+    "Flag": "I"
+   },
+   {
+    "Code": "AE",
+    "Name": "United Arab Emirates",
+    "Value": 20216,
+    "Flag": "I"
+   },
+   {
+    "Code": "KM",
+    "Name": "Comoros",
+    "Value": 20105,
+    "Flag": "I"
+   },
+   {
+    "Code": "ER",
+    "Name": "Eritrea",
+    "Value": 20000,
+    "Flag": "X"
+   },
+   {
+    "Code": "BW",
+    "Name": "Botswana",
+    "Value": 18000,
+    "Flag": "X"
+   },
+   {
+    "Code": "MR",
+    "Name": "Mauritania",
+    "Value": 18000,
+    "Flag": "X"
+   },
+   {
+    "Code": "SE",
+    "Name": "Sweden",
+    "Value": 15500,
+    "Flag": "A"
+   },
+   {
+    "Code": "GW",
+    "Name": "Guinea-Bissau",
+    "Value": 15000,
+    "Flag": "X"
+   },
+   {
+    "Code": "CG",
+    "Name": "Congo",
+    "Value": 13000,
+    "Flag": "X"
+   },
+   {
+    "Code": "PG",
+    "Name": "Papua New Guinea",
+    "Value": 12926,
+    "Flag": "E"
+   },
+   {
+    "Code": "DZ",
+    "Name": "Algeria",
+    "Value": 12000,
+    "Flag": "X"
+   },
+   {
+    "Code": "CR",
+    "Name": "Costa Rica",
+    "Value": 8042,
+    "Flag": "A"
+   },
+   {
+    "Code": "NC",
+    "Name": "New Caledonia",
+    "Value": 7326,
+    "Flag": "I"
+   },
+   {
+    "Code": "TM",
+    "Name": "Turkmenistan",
+    "Value": 6740,
+    "Flag": "A"
+   },
+   {
+    "Code": "AM",
+    "Name": "Armenia",
+    "Value": 6298,
+    "Flag": "A"
+   },
+   {
+    "Code": "LB",
+    "Name": "Lebanon",
+    "Value": 5000,
+    "Flag": "X"
+   },
+   {
+    "Code": "GY",
+    "Name": "Guyana",
+    "Value": 4000,
+    "Flag": "X"
+   },
+   {
+    "Code": "LY",
+    "Name": "Libya",
+    "Value": 3800,
+    "Flag": "I"
+   },
+   {
+    "Code": "ME",
+    "Name": "Montenegro",
+    "Value": 3464,
+    "Flag": "A"
+   },
+   {
+    "Code": "OM",
+    "Name": "Oman",
+    "Value": 2492,
+    "Flag": "A"
+   },
+   {
+    "Code": "FJ",
+    "Name": "Fiji",
+    "Value": 2421,
+    "Flag": "A"
+   },
+   {
+    "Code": "JM",
+    "Name": "Jamaica",
+    "Value": 2381,
+    "Flag": "A"
+   },
+   {
+    "Code": "LU",
+    "Name": "Luxembourg",
+    "Value": 1720,
+    "Flag": "A"
+   },
+   {
+    "Code": "QA",
+    "Name": "Qatar",
+    "Value": 1605,
+    "Flag": "I"
+   },
+   {
+    "Code": "MY",
+    "Name": "Malaysia",
+    "Value": 1317,
+    "Flag": "A"
+   },
+   {
+    "Code": "MU",
+    "Name": "Mauritius",
+    "Value": 1289,
+    "Flag": "A"
+   },
+   {
+    "Code": "VU",
+    "Name": "Vanuatu",
+    "Value": 985,
+    "Flag": "I"
+   },
+   {
+    "Code": "ST",
+    "Name": "Sao Tome and Principe",
+    "Value": 796,
+    "Flag": "E"
+   },
+   {
+    "Code": "BS",
+    "Name": "Bahamas",
+    "Value": 605,
+    "Flag": "E"
+   },
+   {
+    "Code": "VC",
+    "Name": "Saint Vincent and the Grenadines",
+    "Value": 427,
+    "Flag": "A"
+   },
+   {
+    "Code": "PR",
+    "Name": "Puerto Rico",
+    "Value": 233,
+    "Flag": "I"
+   },
+   {
+    "Code": "DM",
+    "Name": "Dominica",
+    "Value": 194,
+    "Flag": "I"
+   },
+   {
+    "Code": "GD",
+    "Name": "Grenada",
+    "Value": 177,
+    "Flag": "E"
+   },
+   {
+    "Code": "JP",
+    "Name": "Japan",
+    "Value": 169,
+    "Flag": "E"
+   },
+   {
+    "Code": "MV",
+    "Name": "Maldives",
+    "Value": 147,
+    "Flag": "E"
+   },
+   {
+    "Code": "SR",
+    "Name": "Suriname",
+    "Value": 111,
+    "Flag": "I"
+   },
+   {
+    "Code": "FM",
+    "Name": "Micronesia",
+    "Value": 91,
+    "Flag": "E"
+   },
+   {
+    "Code": "AG",
+    "Name": "Antigua and Barbuda",
+    "Value": 50,
+    "Flag": "E"
+   },
+   {
+    "Code": "DJ",
+    "Name": "Djibouti",
+    "Value": 17,
+    "Flag": "I"
+   },
+   {
+    "Code": "CV",
+    "Name": "Cabo Verde",
+    "Value": 5,
+    "Flag": "A"
+   },
+   {
+    "Code": "BB",
+    "Name": "Barbados",
+    "Value": 1,
+    "Flag": "I"
+   }
+  ]
+ },
+ {
+  "ID": "rice",
+  "Name": "Rice",
+  "Item": "Rice",
+  "Grain": "rice",
+  "World": {
+   "Years": [
+    1961,
+    1962,
+    1963,
+    1964,
+    1965,
+    1966,
+    1967,
+    1968,
+    1969,
+    1970,
+    1971,
+    1972,
+    1973,
+    1974,
+    1975,
+    1976,
+    1977,
+    1978,
+    1979,
+    1980,
+    1981,
+    1982,
+    1983,
+    1984,
+    1985,
+    1986,
+    1987,
+    1988,
+    1989,
+    1990,
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "Values": [
+    215646627,
+    226456291,
+    247119204,
+    262928949,
+    254059657,
+    261181246,
+    277386339,
+    288624275,
+    295584346,
+    316345651,
+    317712363,
+    307289867,
+    334928765,
+    331970539,
+    356963012,
+    347686382,
+    369481070,
+    385208660,
+    375251671,
+    396871220,
+    410075138,
+    421948954,
+    448016205,
+    465342803,
+    468164482,
+    468675152,
+    461439818,
+    487457812,
+    514421550,
+    518570207,
+    516418184,
+    531068523,
+    526878758,
+    539655159,
+    545516641,
+    554840638,
+    575534705,
+    571217170,
+    611926350,
+    596690737,
+    599497731,
+    576264743,
+    586033958,
+    606577799,
+    629620878,
+    640781701,
+    648842288,
+    686875959,
+    679898279,
+    691542453,
+    724232689,
+    730384020,
+    734485118,
+    742553330,
+    738286708,
+    734901945,
+    742154772,
+    766667909,
+    755088171,
+    771604783,
+    791062869,
+    778637858,
+    804744456,
+    820223278
+   ],
+   "Flags": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  },
+  "Lands": [
+   {
+    "Code": "IN",
+    "Name": "India",
+    "Value": 217867864,
+    "Flag": "A"
+   },
+   {
+    "Code": "CN",
+    "Name": "China",
+    "Value": 207530000,
+    "Flag": "A"
+   },
+   {
+    "Code": "BD",
+    "Name": "Bangladesh",
+    "Value": 60570453,
+    "Flag": "A"
+   },
+   {
+    "Code": "ID",
+    "Name": "Indonesia",
+    "Value": 53142727,
+    "Flag": "A"
+   },
+   {
+    "Code": "VN",
+    "Name": "Vietnam",
+    "Value": 43450449,
+    "Flag": "A"
+   },
+   {
+    "Code": "TH",
+    "Name": "Thailand",
+    "Value": 33551337,
+    "Flag": "A"
+   },
+   {
+    "Code": "MM",
+    "Name": "Myanmar",
+    "Value": 27650000,
+    "Flag": "X"
+   },
+   {
+    "Code": "PH",
+    "Name": "Philippines",
+    "Value": 19087135,
+    "Flag": "A"
+   },
+   {
+    "Code": "PK",
+    "Name": "Pakistan",
+    "Value": 14585231,
+    "Flag": "A"
+   },
+   {
+    "Code": "KH",
+    "Name": "Cambodia",
+    "Value": 14200000,
+    "Flag": "X"
+   },
+   {
+    "Code": "BR",
+    "Name": "Brazil",
+    "Value": 10671490,
+    "Flag": "A"
+   },
+   {
+    "Code": "JP",
+    "Name": "Japan",
+    "Value": 10142000,
+    "Flag": "A"
+   },
+   {
+    "Code": "US",
+    "Name": "United States",
+    "Value": 10075780,
+    "Flag": "A"
+   },
+   {
+    "Code": "NG",
+    "Name": "Nigeria",
+    "Value": 9129900,
+    "Flag": "A"
+   },
+   {
+    "Code": "EG",
+    "Name": "Egypt",
+    "Value": 6430000,
+    "Flag": "X"
+   },
+   {
+    "Code": "NP",
+    "Name": "Nepal",
+    "Value": 5955500,
+    "Flag": "A"
+   },
+   {
+    "Code": "MG",
+    "Name": "Madagascar",
+    "Value": 4970000,
+    "Flag": "X"
+   },
+   {
+    "Code": "KR",
+    "Name": "South Korea",
+    "Value": 4783114,
+    "Flag": "A"
+   },
+   {
+    "Code": "LK",
+    "Name": "Sri Lanka",
+    "Value": 4698453,
+    "Flag": "A"
+   },
+   {
+    "Code": "TZ",
+    "Name": "Tanzania",
+    "Value": 4052141,
+    "Flag": "I"
+   },
+   {
+    "Code": "LA",
+    "Name": "Laos",
+    "Value": 3750740,
+    "Flag": "A"
+   },
+   {
+    "Code": "GN",
+    "Name": "Guinea",
+    "Value": 3680000,
+    "Flag": "X"
+   },
+   {
+    "Code": "PE",
+    "Name": "Peru",
+    "Value": 3640432,
+    "Flag": "A"
+   },
+   {
+    "Code": "IR",
+    "Name": "Iran",
+    "Value": 3478820,
+    "Flag": "I"
+   },
+   {
+    "Code": "CO",
+    "Name": "Colombia",
+    "Value": 2823000,
+    "Flag": "E"
+   },
+   {
+    "Code": "ML",
+    "Name": "Mali",
+    "Value": 2756344,
+    "Flag": "A"
+   },
+   {
+    "Code": "CI",
+    "Name": "Ivory Coast",
+    "Value": 2381129,
+    "Flag": "A"
+   },
+   {
+    "Code": "KP",
+    "Name": "North Korea",
+    "Value": 2250000,
+    "Flag": "E"
+   },
+   {
+    "Code": "MY",
+    "Name": "Malaysia",
+    "Value": 2102960,
+    "Flag": "A"
+   },
+   {
+    "Code": "CD",
+    "Name": "DR Congo",
+    "Value": 1940592,
+    "Flag": "A"
+   },
+   {
+    "Code": "GH",
+    "Name": "Ghana",
+    "Value": 1721200,
+    "Flag": "A"
+   },
+   {
+    "Code": "TW",
+    "Name": "Taiwan",
+    "Value": 1643000,
+    "Flag": "X"
+   },
+   {
+    "Code": "SN",
+    "Name": "Senegal",
+    "Value": 1580000,
+    "Flag": "X"
+   },
+   {
+    "Code": "EC",
+    "Name": "Ecuador",
+    "Value": 1560200,
+    "Flag": "A"
+   },
+   {
+    "Code": "IT",
+    "Name": "Italy",
+    "Value": 1448760,
+    "Flag": "A"
+   },
+   {
+    "Code": "SL",
+    "Name": "Sierra Leone",
+    "Value": 1390800,
+    "Flag": "A"
+   },
+   {
+    "Code": "UY",
+    "Name": "Uruguay",
+    "Value": 1305900,
+    "Flag": "A"
+   },
+   {
+    "Code": "AR",
+    "Name": "Argentina",
+    "Value": 1264770,
+    "Flag": "A"
+   },
+   {
+    "Code": "RU",
+    "Name": "Russia",
+    "Value": 1258900,
+    "Flag": "A"
+   },
+   {
+    "Code": "GY",
+    "Name": "Guyana",
+    "Value": 1115800,
+    "Flag": "E"
+   },
+   {
+    "Code": "PY",
+    "Name": "Paraguay",
+    "Value": 1051752,
+    "Flag": "A"
+   },
+   {
+    "Code": "TR",
+    "Name": "Turkey",
+    "Value": 1019000,
+    "Flag": "A"
+   },
+   {
+    "Code": "DO",
+    "Name": "Dominican Republic",
+    "Value": 958000,
+    "Flag": "E"
+   },
+   {
+    "Code": "AF",
+    "Name": "Afghanistan",
+    "Value": 654000,
+    "Flag": "A"
+   },
+   {
+    "Code": "AU",
+    "Name": "Australia",
+    "Value": 619180,
+    "Flag": "A"
+   },
+   {
+    "Code": "VE",
+    "Name": "Venezuela",
+    "Value": 611475,
+    "Flag": "I"
+   },
+   {
+    "Code": "ES",
+    "Name": "Spain",
+    "Value": 605820,
+    "Flag": "A"
+   },
+   {
+    "Code": "BF",
+    "Name": "Burkina Faso",
+    "Value": 513234,
+    "Flag": "I"
+   },
+   {
+    "Code": "KZ",
+    "Name": "Kazakhstan",
+    "Value": 512982,
+    "Flag": "A"
+   },
+   {
+    "Code": "BJ",
+    "Name": "Benin",
+    "Value": 500605,
+    "Flag": "A"
+   },
+   {
+    "Code": "BO",
+    "Name": "Bolivia",
+    "Value": 434028,
+    "Flag": "A"
+   },
+   {
+    "Code": "MR",
+    "Name": "Mauritania",
+    "Value": 431700,
+    "Flag": "A"
+   },
+   {
+    "Code": "UZ",
+    "Name": "Uzbekistan",
+    "Value": 383564,
+    "Flag": "A"
+   },
+   {
+    "Code": "PA",
+    "Name": "Panama",
+    "Value": 371000,
+    "Flag": "A"
+   },
+   {
+    "Code": "TD",
+    "Name": "Chad",
+    "Value": 347187,
+    "Flag": "A"
+   },
+   {
+    "Code": "CM",
+    "Name": "Cameroon",
+    "Value": 345583,
+    "Flag": "I"
+   },
+   {
+    "Code": "LR",
+    "Name": "Liberia",
+    "Value": 322400,
+    "Flag": "A"
+   },
+   {
+    "Code": "UG",
+    "Name": "Uganda",
+    "Value": 300000,
+    "Flag": "X"
+   },
+   {
+    "Code": "ET",
+    "Name": "Ethiopia",
+    "Value": 282720,
+    "Flag": "E"
+   },
+   {
+    "Code": "KE",
+    "Name": "Kenya",
+    "Value": 282152,
+    "Flag": "A"
+   },
+   {
+    "Code": "GR",
+    "Name": "Greece",
+    "Value": 250090,
+    "Flag": "A"
+   },
+   {
+    "Code": "GW",
+    "Name": "Guinea-Bissau",
+    "Value": 243900,
+    "Flag": "A"
+   },
+   {
+    "Code": "IQ",
+    "Name": "Iraq",
+    "Value": 227508,
+    "Flag": "A"
+   },
+   {
+    "Code": "SR",
+    "Name": "Suriname",
+    "Value": 225923,
+    "Flag": "I"
+   },
+   {
+    "Code": "MX",
+    "Name": "Mexico",
+    "Value": 219588,
+    "Flag": "A"
+   },
+   {
+    "Code": "TG",
+    "Name": "Togo",
+    "Value": 180200,
+    "Flag": "A"
+   },
+   {
+    "Code": "PT",
+    "Name": "Portugal",
+    "Value": 172120,
+    "Flag": "A"
+   },
+   {
+    "Code": "MZ",
+    "Name": "Mozambique",
+    "Value": 169311,
+    "Flag": "A"
+   },
+   {
+    "Code": "NE",
+    "Name": "Niger",
+    "Value": 164768,
+    "Flag": "A"
+   },
+   {
+    "Code": "TJ",
+    "Name": "Tajikistan",
+    "Value": 163549,
+    "Flag": "I"
+   },
+   {
+    "Code": "RW",
+    "Name": "Rwanda",
+    "Value": 141932,
+    "Flag": "A"
+   },
+   {
+    "Code": "BI",
+    "Name": "Burundi",
+    "Value": 136000,
+    "Flag": "X"
+   },
+   {
+    "Code": "HT",
+    "Name": "Haiti",
+    "Value": 135000,
+    "Flag": "X"
+   },
+   {
+    "Code": "MW",
+    "Name": "Malawi",
+    "Value": 127000,
+    "Flag": "A"
+   },
+   {
+    "Code": "CL",
+    "Name": "Chile",
+    "Value": 118673,
+    "Flag": "A"
+   },
+   {
+    "Code": "TM",
+    "Name": "Turkmenistan",
+    "Value": 85536,
+    "Flag": "A"
+   },
+   {
+    "Code": "CU",
+    "Name": "Cuba",
+    "Value": 84331,
+    "Flag": "I"
+   },
+   {
+    "Code": "FR",
+    "Name": "France",
+    "Value": 71960,
+    "Flag": "A"
+   },
+   {
+    "Code": "BG",
+    "Name": "Bulgaria",
+    "Value": 65840,
+    "Flag": "A"
+   },
+   {
+    "Code": "CR",
+    "Name": "Costa Rica",
+    "Value": 64214,
+    "Flag": "A"
+   },
+   {
+    "Code": "TL",
+    "Name": "Timor-Leste",
+    "Value": 62000,
+    "Flag": "X"
+   },
+   {
+    "Code": "CF",
+    "Name": "Central African Republic",
+    "Value": 52868,
+    "Flag": "I"
+   },
+   {
+    "Code": "GM",
+    "Name": "Gambia",
+    "Value": 52548,
+    "Flag": "A"
+   },
+   {
+    "Code": "AO",
+    "Name": "Angola",
+    "Value": 48340,
+    "Flag": "A"
+   },
+   {
+    "Code": "KG",
+    "Name": "Kyrgyzstan",
+    "Value": 48092,
+    "Flag": "A"
+   },
+   {
+    "Code": "BT",
+    "Name": "Bhutan",
+    "Value": 41537,
+    "Flag": "A"
+   },
+   {
+    "Code": "SS",
+    "Name": "South Sudan",
+    "Value": 38000,
+    "Flag": "X"
+   },
+   {
+    "Code": "GT",
+    "Name": "Guatemala",
+    "Value": 31700,
+    "Flag": "E"
+   },
+   {
+    "Code": "SD",
+    "Name": "Sudan",
+    "Value": 27818,
+    "Flag": "I"
+   },
+   {
+    "Code": "ZM",
+    "Name": "Zambia",
+    "Value": 24566,
+    "Flag": "A"
+   },
+   {
+    "Code": "HN",
+    "Name": "Honduras",
+    "Value": 23433,
+    "Flag": "A"
+   },
+   {
+    "Code": "MK",
+    "Name": "North Macedonia",
+    "Value": 18608,
+    "Flag": "A"
+   },
+   {
+    "Code": "BZ",
+    "Name": "Belize",
+    "Value": 16777,
+    "Flag": "A"
+   },
+   {
+    "Code": "AZ",
+    "Name": "Azerbaijan",
+    "Value": 15291,
+    "Flag": "I"
+   },
+   {
+    "Code": "UA",
+    "Name": "Ukraine",
+    "Value": 15000,
+    "Flag": "E"
+   },
+   {
+    "Code": "RO",
+    "Name": "Romania",
+    "Value": 14400,
+    "Flag": "A"
+   },
+   {
+    "Code": "SV",
+    "Name": "El Salvador",
+    "Value": 11000,
+    "Flag": "X"
+   },
+   {
+    "Code": "FJ",
+    "Name": "Fiji",
+    "Value": 8598,
+    "Flag": "A"
+   },
+   {
+    "Code": "HU",
+    "Name": "Hungary",
+    "Value": 8560,
+    "Flag": "A"
+   },
+   {
+    "Code": "MA",
+    "Name": "Morocco",
+    "Value": 6006,
+    "Flag": "A"
+   },
+   {
+    "Code": "BN",
+    "Name": "Brunei",
+    "Value": 3612,
+    "Flag": "A"
+   },
+   {
+    "Code": "PR",
+    "Name": "Puerto Rico",
+    "Value": 3498,
+    "Flag": "I"
+   },
+   {
+    "Code": "ZA",
+    "Name": "South Africa",
+    "Value": 3082,
+    "Flag": "I"
+   },
+   {
+    "Code": "SB",
+    "Name": "Solomon Islands",
+    "Value": 2756,
+    "Flag": "I"
+   },
+   {
+    "Code": "SO",
+    "Name": "Somalia",
+    "Value": 2000,
+    "Flag": "X"
+   },
+   {
+    "Code": "GA",
+    "Name": "Gabon",
+    "Value": 1762,
+    "Flag": "E"
+   },
+   {
+    "Code": "SA",
+    "Name": "Saudi Arabia",
+    "Value": 1006,
+    "Flag": "I"
+   },
+   {
+    "Code": "CG",
+    "Name": "Congo",
+    "Value": 1000,
+    "Flag": "X"
+   },
+   {
+    "Code": "SZ",
+    "Name": "Eswatini",
+    "Value": 1000,
+    "Flag": "X"
+   },
+   {
+    "Code": "PG",
+    "Name": "Papua New Guinea",
+    "Value": 883,
+    "Flag": "I"
+   },
+   {
+    "Code": "TT",
+    "Name": "Trinidad and Tobago",
+    "Value": 784,
+    "Flag": "A"
+   },
+   {
+    "Code": "DZ",
+    "Name": "Algeria",
+    "Value": 313,
+    "Flag": "E"
+   },
+   {
+    "Code": "FM",
+    "Name": "Micronesia",
+    "Value": 182,
+    "Flag": "E"
+   },
+   {
+    "Code": "ZW",
+    "Name": "Zimbabwe",
+    "Value": 74,
+    "Flag": "A"
+   },
+   {
+    "Code": "KM",
+    "Name": "Comoros",
+    "Value": 5,
+    "Flag": "E"
+   }
+  ]
+ },
+ {
+  "ID": "barley",
+  "Name": "Barley",
+  "Item": "Barley",
+  "Grain": "barley",
+  "World": {
+   "Years": [
+    1961,
+    1962,
+    1963,
+    1964,
+    1965,
+    1966,
+    1967,
+    1968,
+    1969,
+    1970,
+    1971,
+    1972,
+    1973,
+    1974,
+    1975,
+    1976,
+    1977,
+    1978,
+    1979,
+    1980,
+    1981,
+    1982,
+    1983,
+    1984,
+    1985,
+    1986,
+    1987,
+    1988,
+    1989,
+    1990,
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "Values": [
+    72411104,
+    88396959,
+    90385850,
+    95524923,
+    92617012,
+    100425696,
+    103177495,
+    113503735,
+    118005609,
+    119377845,
+    131236124,
+    132963039,
+    146965111,
+    148817870,
+    135490720,
+    166594606,
+    156385293,
+    174927909,
+    154988548,
+    156701322,
+    149600982,
+    161350937,
+    159468471,
+    169432065,
+    172616538,
+    177167375,
+    175286684,
+    163394406,
+    164164355,
+    179138265,
+    169574550,
+    165525543,
+    169535158,
+    161011505,
+    140716741,
+    155009559,
+    154351135,
+    137403722,
+    128077581,
+    133105721,
+    142128404,
+    136608001,
+    143054930,
+    153619923,
+    138477936,
+    139278576,
+    134299112,
+    154740173,
+    150777923,
+    123658030,
+    133520367,
+    131721947,
+    145222838,
+    144415414,
+    148269522,
+    150483452,
+    144731370,
+    139919235,
+    158984732,
+    161624520,
+    143924170,
+    152984971,
+    142711447,
+    141996861
+   ],
+   "Flags": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  },
+  "Lands": [
+   {
+    "Code": "RU",
+    "Name": "Russia",
+    "Value": 16667000,
+    "Flag": "X"
+   },
+   {
+    "Code": "AU",
+    "Name": "Australia",
+    "Value": 13265000,
+    "Flag": "A"
+   },
+   {
+    "Code": "DE",
+    "Name": "Germany",
+    "Value": 10610000,
+    "Flag": "A"
+   },
+   {
+    "Code": "FR",
+    "Name": "France",
+    "Value": 9669250,
+    "Flag": "A"
+   },
+   {
+    "Code": "CA",
+    "Name": "Canada",
+    "Value": 8143897,
+    "Flag": "A"
+   },
+   {
+    "Code": "TR",
+    "Name": "Turkey",
+    "Value": 8100000,
+    "Flag": "A"
+   },
+   {
+    "Code": "ES",
+    "Name": "Spain",
+    "Value": 7440970,
+    "Flag": "A"
+   },
+   {
+    "Code": "GB",
+    "Name": "United Kingdom",
+    "Value": 7091000,
+    "Flag": "A"
+   },
+   {
+    "Code": "UA",
+    "Name": "Ukraine",
+    "Value": 5313880,
+    "Flag": "A"
+   },
+   {
+    "Code": "AR",
+    "Name": "Argentina",
+    "Value": 5097340,
+    "Flag": "A"
+   },
+   {
+    "Code": "IR",
+    "Name": "Iran",
+    "Value": 4000000,
+    "Flag": "X"
+   },
+   {
+    "Code": "KZ",
+    "Name": "Kazakhstan",
+    "Value": 3839684,
+    "Flag": "A"
+   },
+   {
+    "Code": "DK",
+    "Name": "Denmark",
+    "Value": 3141150,
+    "Flag": "A"
+   },
+   {
+    "Code": "US",
+    "Name": "United States",
+    "Value": 3131660,
+    "Flag": "A"
+   },
+   {
+    "Code": "PL",
+    "Name": "Poland",
+    "Value": 2960050,
+    "Flag": "A"
+   },
+   {
+    "Code": "ET",
+    "Name": "Ethiopia",
+    "Value": 2517344,
+    "Flag": "I"
+   },
+   {
+    "Code": "RO",
+    "Name": "Romania",
+    "Value": 2203260,
+    "Flag": "A"
+   },
+   {
+    "Code": "IN",
+    "Name": "India",
+    "Value": 1699235,
+    "Flag": "A"
+   },
+   {
+    "Code": "CZ",
+    "Name": "Czechia",
+    "Value": 1671530,
+    "Flag": "A"
+   },
+   {
+    "Code": "SY",
+    "Name": "Syria",
+    "Value": 1572020,
+    "Flag": "A"
+   },
+   {
+    "Code": "HU",
+    "Name": "Hungary",
+    "Value": 1554570,
+    "Flag": "A"
+   },
+   {
+    "Code": "IE",
+    "Name": "Ireland",
+    "Value": 1282050,
+    "Flag": "A"
+   },
+   {
+    "Code": "SE",
+    "Name": "Sweden",
+    "Value": 1263900,
+    "Flag": "A"
+   },
+   {
+    "Code": "FI",
+    "Name": "Finland",
+    "Value": 1178950,
+    "Flag": "A"
+   },
+   {
+    "Code": "BG",
+    "Name": "Bulgaria",
+    "Value": 1101440,
+    "Flag": "A"
+   },
+   {
+    "Code": "BY",
+    "Name": "Belarus",
+    "Value": 1100000,
+    "Flag": "X"
+   },
+   {
+    "Code": "AZ",
+    "Name": "Azerbaijan",
+    "Value": 1067119,
+    "Flag": "I"
+   },
+   {
+    "Code": "DZ",
+    "Name": "Algeria",
+    "Value": 1000000,
+    "Flag": "X"
+   },
+   {
+    "Code": "CN",
+    "Name": "China",
+    "Value": 985986,
+    "Flag": "E"
+   },
+   {
+    "Code": "IT",
+    "Name": "Italy",
+    "Value": 918580,
+    "Flag": "A"
+   },
+   {
+    "Code": "UY",
+    "Name": "Uruguay",
+    "Value": 828978,
+    "Flag": "I"
+   },
+   {
+    "Code": "MX",
+    "Name": "Mexico",
+    "Value": 827491,
+    "Flag": "A"
+   },
+   {
+    "Code": "LT",
+    "Name": "Lithuania",
+    "Value": 748510,
+    "Flag": "A"
+   },
+   {
+    "Code": "AT",
+    "Name": "Austria",
+    "Value": 720290,
+    "Flag": "A"
+   },
+   {
+    "Code": "MA",
+    "Name": "Morocco",
+    "Value": 659225,
+    "Flag": "A"
+   },
+   {
+    "Code": "NO",
+    "Name": "Norway",
+    "Value": 645000,
+    "Flag": "A"
+   },
+   {
+    "Code": "KG",
+    "Name": "Kyrgyzstan",
+    "Value": 611050,
+    "Flag": "A"
+   },
+   {
+    "Code": "SK",
+    "Name": "Slovakia",
+    "Value": 595040,
+    "Flag": "A"
+   },
+   {
+    "Code": "RS",
+    "Name": "Serbia",
+    "Value": 518761,
+    "Flag": "A"
+   },
+   {
+    "Code": "BR",
+    "Name": "Brazil",
+    "Value": 427956,
+    "Flag": "A"
+   },
+   {
+    "Code": "ZA",
+    "Name": "South Africa",
+    "Value": 374000,
+    "Flag": "A"
+   },
+   {
+    "Code": "NZ",
+    "Name": "New Zealand",
+    "Value": 355515,
+    "Flag": "A"
+   },
+   {
+    "Code": "GR",
+    "Name": "Greece",
+    "Value": 333170,
+    "Flag": "A"
+   },
+   {
+    "Code": "EE",
+    "Name": "Estonia",
+    "Value": 315200,
+    "Flag": "A"
+   },
+   {
+    "Code": "HR",
+    "Name": "Croatia",
+    "Value": 301390,
+    "Flag": "A"
+   },
+   {
+    "Code": "BE",
+    "Name": "Belgium",
+    "Value": 300910,
+    "Flag": "A"
+   },
+   {
+    "Code": "TN",
+    "Name": "Tunisia",
+    "Value": 300000,
+    "Flag": "X"
+   },
+   {
+    "Code": "LV",
+    "Name": "Latvia",
+    "Value": 252900,
+    "Flag": "A"
+   },
+   {
+    "Code": "PE",
+    "Name": "Peru",
+    "Value": 244114,
+    "Flag": "A"
+   },
+   {
+    "Code": "NL",
+    "Name": "Netherlands",
+    "Value": 235710,
+    "Flag": "A"
+   },
+   {
+    "Code": "MD",
+    "Name": "Moldova",
+    "Value": 200444,
+    "Flag": "A"
+   },
+   {
+    "Code": "TH",
+    "Name": "Thailand",
+    "Value": 190988,
+    "Flag": "I"
+   },
+   {
+    "Code": "CL",
+    "Name": "Chile",
+    "Value": 189333,
+    "Flag": "A"
+   },
+   {
+    "Code": "JP",
+    "Name": "Japan",
+    "Value": 185600,
+    "Flag": "A"
+   },
+   {
+    "Code": "TJ",
+    "Name": "Tajikistan",
+    "Value": 165000,
+    "Flag": "X"
+   },
+   {
+    "Code": "IQ",
+    "Name": "Iraq",
+    "Value": 164495,
+    "Flag": "A"
+   },
+   {
+    "Code": "UZ",
+    "Name": "Uzbekistan",
+    "Value": 157985,
+    "Flag": "A"
+   },
+   {
+    "Code": "MK",
+    "Name": "North Macedonia",
+    "Value": 145149,
+    "Flag": "A"
+   },
+   {
+    "Code": "CH",
+    "Name": "Switzerland",
+    "Value": 116806,
+    "Flag": "A"
+   },
+   {
+    "Code": "SI",
+    "Name": "Slovenia",
+    "Value": 100700,
+    "Flag": "A"
+   },
+   {
+    "Code": "AF",
+    "Name": "Afghanistan",
+    "Value": 100000,
+    "Flag": "X"
+   },
+   {
+    "Code": "EG",
+    "Name": "Egypt",
+    "Value": 90000,
+    "Flag": "X"
+   },
+   {
+    "Code": "BA",
+    "Name": "Bosnia and Herzegovina",
+    "Value": 77697,
+    "Flag": "A"
+   },
+   {
+    "Code": "AM",
+    "Name": "Armenia",
+    "Value": 71939,
+    "Flag": "A"
+   },
+   {
+    "Code": "ER",
+    "Name": "Eritrea",
+    "Value": 65000,
+    "Flag": "X"
+   },
+   {
+    "Code": "LY",
+    "Name": "Libya",
+    "Value": 65000,
+    "Flag": "X"
+   },
+   {
+    "Code": "TM",
+    "Name": "Turkmenistan",
+    "Value": 64559,
+    "Flag": "A"
+   },
+   {
+    "Code": "ZW",
+    "Name": "Zimbabwe",
+    "Value": 58151,
+    "Flag": "E"
+   },
+   {
+    "Code": "KP",
+    "Name": "North Korea",
+    "Value": 53060,
+    "Flag": "I"
+   },
+   {
+    "Code": "GE",
+    "Name": "Georgia",
+    "Value": 48400,
+    "Flag": "A"
+   },
+   {
+    "Code": "KE",
+    "Name": "Kenya",
+    "Value": 48237,
+    "Flag": "A"
+   },
+   {
+    "Code": "KR",
+    "Name": "South Korea",
+    "Value": 47730,
+    "Flag": "A"
+   },
+   {
+    "Code": "BO",
+    "Name": "Bolivia",
+    "Value": 47246,
+    "Flag": "A"
+   },
+   {
+    "Code": "PT",
+    "Name": "Portugal",
+    "Value": 45760,
+    "Flag": "A"
+   },
+   {
+    "Code": "PK",
+    "Name": "Pakistan",
+    "Value": 43878,
+    "Flag": "A"
+   },
+   {
+    "Code": "JO",
+    "Name": "Jordan",
+    "Value": 43180,
+    "Flag": "A"
+   },
+   {
+    "Code": "LU",
+    "Name": "Luxembourg",
+    "Value": 32920,
+    "Flag": "A"
+   },
+   {
+    "Code": "YE",
+    "Name": "Yemen",
+    "Value": 30000,
+    "Flag": "X"
+   },
+   {
+    "Code": "NP",
+    "Name": "Nepal",
+    "Value": 24931,
+    "Flag": "A"
+   },
+   {
+    "Code": "AL",
+    "Name": "Albania",
+    "Value": 23792,
+    "Flag": "A"
+   },
+   {
+    "Code": "LB",
+    "Name": "Lebanon",
+    "Value": 20000,
+    "Flag": "X"
+   },
+   {
+    "Code": "SA",
+    "Name": "Saudi Arabia",
+    "Value": 11775,
+    "Flag": "E"
+   },
+   {
+    "Code": "CO",
+    "Name": "Colombia",
+    "Value": 10488,
+    "Flag": "A"
+   },
+   {
+    "Code": "EC",
+    "Name": "Ecuador",
+    "Value": 10462,
+    "Flag": "A"
+   },
+   {
+    "Code": "MN",
+    "Name": "Mongolia",
+    "Value": 9111,
+    "Flag": "A"
+   },
+   {
+    "Code": "ZM",
+    "Name": "Zambia",
+    "Value": 8154,
+    "Flag": "A"
+   },
+   {
+    "Code": "TZ",
+    "Name": "Tanzania",
+    "Value": 7544,
+    "Flag": "I"
+   },
+   {
+    "Code": "IL",
+    "Name": "Israel",
+    "Value": 7200,
+    "Flag": "A"
+   },
+   {
+    "Code": "CY",
+    "Name": "Cyprus",
+    "Value": 6590,
+    "Flag": "A"
+   },
+   {
+    "Code": "KW",
+    "Name": "Kuwait",
+    "Value": 5181,
+    "Flag": "I"
+   },
+   {
+    "Code": "IS",
+    "Name": "Iceland",
+    "Value": 4986,
+    "Flag": "A"
+   },
+   {
+    "Code": "MR",
+    "Name": "Mauritania",
+    "Value": 1476,
+    "Flag": "E"
+   },
+   {
+    "Code": "CD",
+    "Name": "DR Congo",
+    "Value": 1007,
+    "Flag": "E"
+   },
+   {
+    "Code": "OM",
+    "Name": "Oman",
+    "Value": 722,
+    "Flag": "A"
+   },
+   {
+    "Code": "ME",
+    "Name": "Montenegro",
+    "Value": 652,
+    "Flag": "A"
+   },
+   {
+    "Code": "BT",
+    "Name": "Bhutan",
+    "Value": 527,
+    "Flag": "A"
+   },
+   {
+    "Code": "LS",
+    "Name": "Lesotho",
+    "Value": 298,
+    "Flag": "E"
+   },
+   {
+    "Code": "BD",
+    "Name": "Bangladesh",
+    "Value": 195,
+    "Flag": "A"
+   },
+   {
+    "Code": "QA",
+    "Name": "Qatar",
+    "Value": 143,
+    "Flag": "I"
+   },
+   {
+    "Code": "GT",
+    "Name": "Guatemala",
+    "Value": 18,
+    "Flag": "E"
+   }
+  ]
+ },
+ {
+  "ID": "sorghum",
+  "Name": "Sorghum",
+  "Item": "Sorghum",
+  "Grain": "sorghum",
+  "World": {
+   "Years": [
+    1961,
+    1962,
+    1963,
+    1964,
+    1965,
+    1966,
+    1967,
+    1968,
+    1969,
+    1970,
+    1971,
+    1972,
+    1973,
+    1974,
+    1975,
+    1976,
+    1977,
+    1978,
+    1979,
+    1980,
+    1981,
+    1982,
+    1983,
+    1984,
+    1985,
+    1986,
+    1987,
+    1988,
+    1989,
+    1990,
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "Values": [
+    40931607,
+    43935922,
+    45891600,
+    45041440,
+    46868961,
+    52435349,
+    55979275,
+    53177235,
+    55523273,
+    55773294,
+    61895072,
+    53718301,
+    64229069,
+    61264051,
+    61902908,
+    62887464,
+    66783891,
+    65614115,
+    65692192,
+    57238175,
+    73278504,
+    68612246,
+    61992055,
+    70701326,
+    77567338,
+    69150519,
+    65251842,
+    63135742,
+    59079269,
+    56806999,
+    56512917,
+    69509094,
+    56245039,
+    61060182,
+    54153149,
+    71130340,
+    61232551,
+    60830447,
+    59313881,
+    56719257,
+    59429691,
+    53923676,
+    59473588,
+    57291036,
+    59584860,
+    57337452,
+    63234166,
+    65367037,
+    56542709,
+    60897537,
+    56936129,
+    57458995,
+    61450642,
+    68210412,
+    65451393,
+    63469904,
+    57840948,
+    59889084,
+    56945584,
+    59203935,
+    61424282,
+    57207629,
+    57288007,
+    64264990
+   ],
+   "Flags": "AEEEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEE"
+  },
+  "Lands": [
+   {
+    "Code": "US",
+    "Name": "United States",
+    "Value": 8734190,
+    "Flag": "A"
+   },
+   {
+    "Code": "NG",
+    "Name": "Nigeria",
+    "Value": 6500000,
+    "Flag": "X"
+   },
+   {
+    "Code": "IN",
+    "Name": "India",
+    "Value": 5413005,
+    "Flag": "A"
+   },
+   {
+    "Code": "SD",
+    "Name": "Sudan",
+    "Value": 5393620,
+    "Flag": "X"
+   },
+   {
+    "Code": "MX",
+    "Name": "Mexico",
+    "Value": 4525322,
+    "Flag": "A"
+   },
+   {
+    "Code": "ET",
+    "Name": "Ethiopia",
+    "Value": 4100000,
+    "Flag": "X"
+   },
+   {
+    "Code": "BR",
+    "Name": "Brazil",
+    "Value": 4090428,
+    "Flag": "A"
+   },
+   {
+    "Code": "CN",
+    "Name": "China",
+    "Value": 3069546,
+    "Flag": "I"
+   },
+   {
+    "Code": "AR",
+    "Name": "Argentina",
+    "Value": 2495532,
+    "Flag": "A"
+   },
+   {
+    "Code": "AU",
+    "Name": "Australia",
+    "Value": 2441091,
+    "Flag": "A"
+   },
+   {
+    "Code": "NE",
+    "Name": "Niger",
+    "Value": 1907733,
+    "Flag": "A"
+   },
+   {
+    "Code": "BF",
+    "Name": "Burkina Faso",
+    "Value": 1900000,
+    "Flag": "X"
+   },
+   {
+    "Code": "BO",
+    "Name": "Bolivia",
+    "Value": 1771085,
+    "Flag": "A"
+   },
+   {
+    "Code": "ML",
+    "Name": "Mali",
+    "Value": 1640848,
+    "Flag": "A"
+   },
+   {
+    "Code": "CM",
+    "Name": "Cameroon",
+    "Value": 1200000,
+    "Flag": "X"
+   },
+   {
+    "Code": "SS",
+    "Name": "South Sudan",
+    "Value": 960000,
+    "Flag": "X"
+   },
+   {
+    "Code": "TZ",
+    "Name": "Tanzania",
+    "Value": 800000,
+    "Flag": "X"
+   },
+   {
+    "Code": "EG",
+    "Name": "Egypt",
+    "Value": 780000,
+    "Flag": "X"
+   },
+   {
+    "Code": "TD",
+    "Name": "Chad",
+    "Value": 720086,
+    "Flag": "A"
+   },
+   {
+    "Code": "GH",
+    "Name": "Ghana",
+    "Value": 479000,
+    "Flag": "X"
+   },
+   {
+    "Code": "FR",
+    "Name": "France",
+    "Value": 447110,
+    "Flag": "A"
+   },
+   {
+    "Code": "SN",
+    "Name": "Senegal",
+    "Value": 445000,
+    "Flag": "X"
+   },
+   {
+    "Code": "TG",
+    "Name": "Togo",
+    "Value": 310000,
+    "Flag": "X"
+   },
+   {
+    "Code": "BJ",
+    "Name": "Benin",
+    "Value": 279269,
+    "Flag": "A"
+   },
+   {
+    "Code": "IT",
+    "Name": "Italy",
+    "Value": 256040,
+    "Flag": "A"
+   },
+   {
+    "Code": "KE",
+    "Name": "Kenya",
+    "Value": 243000,
+    "Flag": "A"
+   },
+   {
+    "Code": "UG",
+    "Name": "Uganda",
+    "Value": 225000,
+    "Flag": "X"
+   },
+   {
+    "Code": "OM",
+    "Name": "Oman",
+    "Value": 194206,
+    "Flag": "A"
+   },
+   {
+    "Code": "YE",
+    "Name": "Yemen",
+    "Value": 190000,
+    "Flag": "X"
+   },
+   {
+    "Code": "RW",
+    "Name": "Rwanda",
+    "Value": 187766,
+    "Flag": "A"
+   },
+   {
+    "Code": "SA",
+    "Name": "Saudi Arabia",
+    "Value": 168328,
+    "Flag": "I"
+   },
+   {
+    "Code": "MM",
+    "Name": "Myanmar",
+    "Value": 166004,
+    "Flag": "E"
+   },
+   {
+    "Code": "HU",
+    "Name": "Hungary",
+    "Value": 164550,
+    "Flag": "A"
+   },
+   {
+    "Code": "MZ",
+    "Name": "Mozambique",
+    "Value": 145192,
+    "Flag": "A"
+   },
+   {
+    "Code": "ER",
+    "Name": "Eritrea",
+    "Value": 140000,
+    "Flag": "X"
+   },
+   {
+    "Code": "MR",
+    "Name": "Mauritania",
+    "Value": 114000,
+    "Flag": "X"
+   },
+   {
+    "Code": "RU",
+    "Name": "Russia",
+    "Value": 108433,
+    "Flag": "I"
+   },
+   {
+    "Code": "MW",
+    "Name": "Malawi",
+    "Value": 102000,
+    "Flag": "X"
+   },
+   {
+    "Code": "SV",
+    "Name": "El Salvador",
+    "Value": 99000,
+    "Flag": "X"
+   },
+   {
+    "Code": "ZA",
+    "Name": "South Africa",
+    "Value": 98000,
+    "Flag": "A"
+   },
+   {
+    "Code": "ZW",
+    "Name": "Zimbabwe",
+    "Value": 82063,
+    "Flag": "A"
+   },
+   {
+    "Code": "CI",
+    "Name": "Ivory Coast",
+    "Value": 66489,
+    "Flag": "A"
+   },
+   {
+    "Code": "UY",
+    "Name": "Uruguay",
+    "Value": 65037,
+    "Flag": "I"
+   },
+   {
+    "Code": "GN",
+    "Name": "Guinea",
+    "Value": 65000,
+    "Flag": "X"
+   },
+   {
+    "Code": "SL",
+    "Name": "Sierra Leone",
+    "Value": 60000,
+    "Flag": "X"
+   },
+   {
+    "Code": "SO",
+    "Name": "Somalia",
+    "Value": 56000,
+    "Flag": "X"
+   },
+   {
+    "Code": "TH",
+    "Name": "Thailand",
+    "Value": 50000,
+    "Flag": "X"
+   },
+   {
+    "Code": "UA",
+    "Name": "Ukraine",
+    "Value": 46470,
+    "Flag": "A"
+   },
+   {
+    "Code": "PY",
+    "Name": "Paraguay",
+    "Value": 44208,
+    "Flag": "I"
+   },
+   {
+    "Code": "VE",
+    "Name": "Venezuela",
+    "Value": 42080,
+    "Flag": "I"
+   },
+   {
+    "Code": "AO",
+    "Name": "Angola",
+    "Value": 38275,
+    "Flag": "A"
+   },
+   {
+    "Code": "PK",
+    "Name": "Pakistan",
+    "Value": 37698,
+    "Flag": "A"
+   },
+   {
+    "Code": "GT",
+    "Name": "Guatemala",
+    "Value": 37620,
+    "Flag": "I"
+   },
+   {
+    "Code": "KP",
+    "Name": "North Korea",
+    "Value": 36463,
+    "Flag": "E"
+   },
+   {
+    "Code": "AT",
+    "Name": "Austria",
+    "Value": 36440,
+    "Flag": "A"
+   },
+   {
+    "Code": "IL",
+    "Name": "Israel",
+    "Value": 33599,
+    "Flag": "I"
+   },
+   {
+    "Code": "SK",
+    "Name": "Slovakia",
+    "Value": 31200,
+    "Flag": "A"
+   },
+   {
+    "Code": "BW",
+    "Name": "Botswana",
+    "Value": 30000,
+    "Flag": "X"
+   },
+   {
+    "Code": "BI",
+    "Name": "Burundi",
+    "Value": 30000,
+    "Flag": "X"
+   },
+   {
+    "Code": "UZ",
+    "Name": "Uzbekistan",
+    "Value": 29359,
+    "Flag": "A"
+   },
+   {
+    "Code": "GW",
+    "Name": "Guinea-Bissau",
+    "Value": 29000,
+    "Flag": "X"
+   },
+   {
+    "Code": "ES",
+    "Name": "Spain",
+    "Value": 27210,
+    "Flag": "A"
+   },
+   {
+    "Code": "RO",
+    "Name": "Romania",
+    "Value": 24880,
+    "Flag": "A"
+   },
+   {
+    "Code": "BZ",
+    "Name": "Belize",
+    "Value": 24084,
+    "Flag": "A"
+   },
+   {
+    "Code": "KZ",
+    "Name": "Kazakhstan",
+    "Value": 20960,
+    "Flag": "A"
+   },
+   {
+    "Code": "CF",
+    "Name": "Central African Republic",
+    "Value": 20000,
+    "Flag": "X"
+   },
+   {
+    "Code": "HN",
+    "Name": "Honduras",
+    "Value": 15000,
+    "Flag": "X"
+   },
+   {
+    "Code": "EC",
+    "Name": "Ecuador",
+    "Value": 14288,
+    "Flag": "E"
+   },
+   {
+    "Code": "HT",
+    "Name": "Haiti",
+    "Value": 13000,
+    "Flag": "X"
+   },
+   {
+    "Code": "BG",
+    "Name": "Bulgaria",
+    "Value": 11640,
+    "Flag": "A"
+   },
+   {
+    "Code": "MD",
+    "Name": "Moldova",
+    "Value": 10885,
+    "Flag": "A"
+   },
+   {
+    "Code": "IQ",
+    "Name": "Iraq",
+    "Value": 9635,
+    "Flag": "A"
+   },
+   {
+    "Code": "CO",
+    "Name": "Colombia",
+    "Value": 9070,
+    "Flag": "A"
+   },
+   {
+    "Code": "CD",
+    "Name": "DR Congo",
+    "Value": 9009,
+    "Flag": "A"
+   },
+   {
+    "Code": "RS",
+    "Name": "Serbia",
+    "Value": 8307,
+    "Flag": "I"
+   },
+   {
+    "Code": "SY",
+    "Name": "Syria",
+    "Value": 7209,
+    "Flag": "A"
+   },
+   {
+    "Code": "LS",
+    "Name": "Lesotho",
+    "Value": 6261,
+    "Flag": "A"
+   },
+   {
+    "Code": "GM",
+    "Name": "Gambia",
+    "Value": 5456,
+    "Flag": "A"
+   },
+   {
+    "Code": "PG",
+    "Name": "Papua New Guinea",
+    "Value": 5000,
+    "Flag": "E"
+   },
+   {
+    "Code": "GR",
+    "Name": "Greece",
+    "Value": 4450,
+    "Flag": "A"
+   },
+   {
+    "Code": "CU",
+    "Name": "Cuba",
+    "Value": 3628,
+    "Flag": "I"
+   },
+   {
+    "Code": "KR",
+    "Name": "South Korea",
+    "Value": 2932,
+    "Flag": "I"
+   },
+   {
+    "Code": "ZM",
+    "Name": "Zambia",
+    "Value": 2865,
+    "Flag": "A"
+   },
+   {
+    "Code": "MA",
+    "Name": "Morocco",
+    "Value": 2015,
+    "Flag": "A"
+   },
+   {
+    "Code": "TW",
+    "Name": "Taiwan",
+    "Value": 2000,
+    "Flag": "X"
+   },
+   {
+    "Code": "PA",
+    "Name": "Panama",
+    "Value": 1950,
+    "Flag": "A"
+   },
+   {
+    "Code": "JO",
+    "Name": "Jordan",
+    "Value": 1632,
+    "Flag": "A"
+   },
+   {
+    "Code": "MG",
+    "Name": "Madagascar",
+    "Value": 1387,
+    "Flag": "E"
+   },
+   {
+    "Code": "TN",
+    "Name": "Tunisia",
+    "Value": 1213,
+    "Flag": "I"
+   },
+   {
+    "Code": "SZ",
+    "Name": "Eswatini",
+    "Value": 1000,
+    "Flag": "X"
+   },
+   {
+    "Code": "NA",
+    "Name": "Namibia",
+    "Value": 753,
+    "Flag": "A"
+   },
+   {
+    "Code": "LB",
+    "Name": "Lebanon",
+    "Value": 700,
+    "Flag": "E"
+   },
+   {
+    "Code": "DZ",
+    "Name": "Algeria",
+    "Value": 661,
+    "Flag": "E"
+   },
+   {
+    "Code": "PH",
+    "Name": "Philippines",
+    "Value": 450,
+    "Flag": "I"
+   },
+   {
+    "Code": "DO",
+    "Name": "Dominican Republic",
+    "Value": 308,
+    "Flag": "A"
+   },
+   {
+    "Code": "SI",
+    "Name": "Slovenia",
+    "Value": 280,
+    "Flag": "A"
+   },
+   {
+    "Code": "KG",
+    "Name": "Kyrgyzstan",
+    "Value": 273,
+    "Flag": "A"
+   },
+   {
+    "Code": "PE",
+    "Name": "Peru",
+    "Value": 240,
+    "Flag": "A"
+   },
+   {
+    "Code": "LK",
+    "Name": "Sri Lanka",
+    "Value": 160,
+    "Flag": "A"
+   },
+   {
+    "Code": "TR",
+    "Name": "Turkey",
+    "Value": 96,
+    "Flag": "A"
+   },
+   {
+    "Code": "AZ",
+    "Name": "Azerbaijan",
+    "Value": 95,
+    "Flag": "A"
+   },
+   {
+    "Code": "BD",
+    "Name": "Bangladesh",
+    "Value": 61,
+    "Flag": "A"
+   },
+   {
+    "Code": "MV",
+    "Name": "Maldives",
+    "Value": 53,
+    "Flag": "I"
+   },
+   {
+    "Code": "TJ",
+    "Name": "Tajikistan",
+    "Value": 53,
+    "Flag": "E"
+   },
+   {
+    "Code": "MK",
+    "Name": "North Macedonia",
+    "Value": 36,
+    "Flag": "E"
+   },
+   {
+    "Code": "FJ",
+    "Name": "Fiji",
+    "Value": 24,
+    "Flag": "E"
+   },
+   {
+    "Code": "FM",
+    "Name": "Micronesia",
+    "Value": 17,
+    "Flag": "E"
+   }
+  ]
+ },
+ {
+  "ID": "oat",
+  "Name": "Oats",
+  "Item": "Oats",
+  "Grain": "oat",
+  "World": {
+   "Years": [
+    1961,
+    1962,
+    1963,
+    1964,
+    1965,
+    1966,
+    1967,
+    1968,
+    1969,
+    1970,
+    1971,
+    1972,
+    1973,
+    1974,
+    1975,
+    1976,
+    1977,
+    1978,
+    1979,
+    1980,
+    1981,
+    1982,
+    1983,
+    1984,
+    1985,
+    1986,
+    1987,
+    1988,
+    1989,
+    1990,
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "Values": [
+    49588769,
+    49474859,
+    46525676,
+    43240949,
+    45356066,
+    46804132,
+    48699016,
+    51977882,
+    52539433,
+    52411105,
+    54506300,
+    48328646,
+    50731657,
+    47459212,
+    45418289,
+    46664881,
+    49084598,
+    48338998,
+    42113687,
+    41433288,
+    40288464,
+    46257248,
+    44180637,
+    46208500,
+    47425037,
+    44448539,
+    40737519,
+    35412694,
+    39731041,
+    39917119,
+    33578688,
+    34586906,
+    36025853,
+    33937929,
+    28926844,
+    31104304,
+    31991361,
+    26397227,
+    24168488,
+    26046310,
+    27319323,
+    25605077,
+    26696055,
+    25838388,
+    23971521,
+    22591100,
+    25506181,
+    25986543,
+    23395656,
+    19199275,
+    22993000,
+    20999283,
+    24008373,
+    22928294,
+    22865028,
+    24482436,
+    24338007,
+    22535251,
+    23163393,
+    26023675,
+    22408265,
+    25503091,
+    18511881,
+    22432282
+   ],
+   "Flags": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  },
+  "Lands": [
+   {
+    "Code": "CA",
+    "Name": "Canada",
+    "Value": 3357551,
+    "Flag": "A"
+   },
+   {
+    "Code": "RU",
+    "Name": "Russia",
+    "Value": 3000000,
+    "Flag": "X"
+   },
+   {
+    "Code": "PL",
+    "Name": "Poland",
+    "Value": 1616910,
+    "Flag": "A"
+   },
+   {
+    "Code": "AU",
+    "Name": "Australia",
+    "Value": 1315000,
+    "Flag": "A"
+   },
+   {
+    "Code": "FI",
+    "Name": "Finland",
+    "Value": 1221540,
+    "Flag": "A"
+   },
+   {
+    "Code": "ES",
+    "Name": "Spain",
+    "Value": 1162540,
+    "Flag": "A"
+   },
+   {
+    "Code": "BR",
+    "Name": "Brazil",
+    "Value": 1091883,
+    "Flag": "A"
+   },
+   {
+    "Code": "GB",
+    "Name": "United Kingdom",
+    "Value": 986000,
+    "Flag": "A"
+   },
+   {
+    "Code": "US",
+    "Name": "United States",
+    "Value": 984010,
+    "Flag": "A"
+   },
+   {
+    "Code": "DE",
+    "Name": "Germany",
+    "Value": 696800,
+    "Flag": "A"
+   },
+   {
+    "Code": "SE",
+    "Name": "Sweden",
+    "Value": 622500,
+    "Flag": "A"
+   },
+   {
+    "Code": "AR",
+    "Name": "Argentina",
+    "Value": 564909,
+    "Flag": "A"
+   },
+   {
+    "Code": "CN",
+    "Name": "China",
+    "Value": 534689,
+    "Flag": "E"
+   },
+   {
+    "Code": "CL",
+    "Name": "Chile",
+    "Value": 457567,
+    "Flag": "A"
+   },
+   {
+    "Code": "UA",
+    "Name": "Ukraine",
+    "Value": 457140,
+    "Flag": "A"
+   },
+   {
+    "Code": "TR",
+    "Name": "Turkey",
+    "Value": 390000,
+    "Flag": "A"
+   },
+   {
+    "Code": "KZ",
+    "Name": "Kazakhstan",
+    "Value": 329814,
+    "Flag": "A"
+   },
+   {
+    "Code": "BY",
+    "Name": "Belarus",
+    "Value": 320000,
+    "Flag": "X"
+   },
+   {
+    "Code": "FR",
+    "Name": "France",
+    "Value": 302700,
+    "Flag": "A"
+   },
+   {
+    "Code": "NO",
+    "Name": "Norway",
+    "Value": 283000,
+    "Flag": "A"
+   },
+   {
+    "Code": "LV",
+    "Name": "Latvia",
+    "Value": 263100,
+    "Flag": "A"
+   },
+   {
+    "Code": "DK",
+    "Name": "Denmark",
+    "Value": 253680,
+    "Flag": "A"
+   },
+   {
+    "Code": "LT",
+    "Name": "Lithuania",
+    "Value": 236710,
+    "Flag": "A"
+   },
+   {
+    "Code": "IE",
+    "Name": "Ireland",
+    "Value": 226020,
+    "Flag": "A"
+   },
+   {
+    "Code": "IT",
+    "Name": "Italy",
+    "Value": 211980,
+    "Flag": "A"
+   },
+   {
+    "Code": "CZ",
+    "Name": "Czechia",
+    "Value": 200640,
+    "Flag": "A"
+   },
+   {
+    "Code": "RO",
+    "Name": "Romania",
+    "Value": 143640,
+    "Flag": "A"
+   },
+   {
+    "Code": "EE",
+    "Name": "Estonia",
+    "Value": 134900,
+    "Flag": "A"
+   },
+   {
+    "Code": "DZ",
+    "Name": "Algeria",
+    "Value": 105000,
+    "Flag": "X"
+   },
+   {
+    "Code": "GR",
+    "Name": "Greece",
+    "Value": 82310,
+    "Flag": "A"
+   },
+   {
+    "Code": "HU",
+    "Name": "Hungary",
+    "Value": 77130,
+    "Flag": "A"
+   },
+   {
+    "Code": "MX",
+    "Name": "Mexico",
+    "Value": 74603,
+    "Flag": "A"
+   },
+   {
+    "Code": "AT",
+    "Name": "Austria",
+    "Value": 68000,
+    "Flag": "A"
+   },
+   {
+    "Code": "PT",
+    "Name": "Portugal",
+    "Value": 58820,
+    "Flag": "A"
+   },
+   {
+    "Code": "BG",
+    "Name": "Bulgaria",
+    "Value": 56450,
+    "Flag": "A"
+   },
+   {
+    "Code": "HR",
+    "Name": "Croatia",
+    "Value": 54940,
+    "Flag": "A"
+   },
+   {
+    "Code": "ET",
+    "Name": "Ethiopia",
+    "Value": 53443,
+    "Flag": "I"
+   },
+   {
+    "Code": "ZA",
+    "Name": "South Africa",
+    "Value": 42800,
+    "Flag": "A"
+   },
+   {
+    "Code": "RS",
+    "Name": "Serbia",
+    "Value": 42239,
+    "Flag": "A"
+   },
+   {
+    "Code": "BA",
+    "Name": "Bosnia and Herzegovina",
+    "Value": 40611,
+    "Flag": "A"
+   },
+   {
+    "Code": "UY",
+    "Name": "Uruguay",
+    "Value": 36010,
+    "Flag": "I"
+   },
+   {
+    "Code": "MN",
+    "Name": "Mongolia",
+    "Value": 35601,
+    "Flag": "A"
+   },
+   {
+    "Code": "AL",
+    "Name": "Albania",
+    "Value": 31950,
+    "Flag": "A"
+   },
+   {
+    "Code": "SK",
+    "Name": "Slovakia",
+    "Value": 31870,
+    "Flag": "A"
+   },
+   {
+    "Code": "PE",
+    "Name": "Peru",
+    "Value": 26568,
+    "Flag": "A"
+   },
+   {
+    "Code": "NZ",
+    "Name": "New Zealand",
+    "Value": 23332,
+    "Flag": "A"
+   },
+   {
+    "Code": "BO",
+    "Name": "Bolivia",
+    "Value": 22328,
+    "Flag": "A"
+   },
+   {
+    "Code": "BE",
+    "Name": "Belgium",
+    "Value": 14080,
+    "Flag": "A"
+   },
+   {
+    "Code": "KP",
+    "Name": "North Korea",
+    "Value": 14038,
+    "Flag": "E"
+   },
+   {
+    "Code": "MA",
+    "Name": "Morocco",
+    "Value": 11012,
+    "Flag": "A"
+   },
+   {
+    "Code": "AM",
+    "Name": "Armenia",
+    "Value": 9646,
+    "Flag": "A"
+   },
+   {
+    "Code": "AZ",
+    "Name": "Azerbaijan",
+    "Value": 9372,
+    "Flag": "I"
+   },
+   {
+    "Code": "CH",
+    "Name": "Switzerland",
+    "Value": 7567,
+    "Flag": "A"
+   },
+   {
+    "Code": "LU",
+    "Name": "Luxembourg",
+    "Value": 6090,
+    "Flag": "A"
+   },
+   {
+    "Code": "NL",
+    "Name": "Netherlands",
+    "Value": 6040,
+    "Flag": "A"
+   },
+   {
+    "Code": "MK",
+    "Name": "North Macedonia",
+    "Value": 3689,
+    "Flag": "A"
+   },
+   {
+    "Code": "KE",
+    "Name": "Kenya",
+    "Value": 3668,
+    "Flag": "I"
+   },
+   {
+    "Code": "TJ",
+    "Name": "Tajikistan",
+    "Value": 2661,
+    "Flag": "I"
+   },
+   {
+    "Code": "SI",
+    "Name": "Slovenia",
+    "Value": 2430,
+    "Flag": "A"
+   },
+   {
+    "Code": "KG",
+    "Name": "Kyrgyzstan",
+    "Value": 2423,
+    "Flag": "A"
+   },
+   {
+    "Code": "GE",
+    "Name": "Georgia",
+    "Value": 2300,
+    "Flag": "A"
+   },
+   {
+    "Code": "MD",
+    "Name": "Moldova",
+    "Value": 2097,
+    "Flag": "A"
+   },
+   {
+    "Code": "TN",
+    "Name": "Tunisia",
+    "Value": 1687,
+    "Flag": "I"
+   },
+   {
+    "Code": "EC",
+    "Name": "Ecuador",
+    "Value": 868,
+    "Flag": "I"
+   },
+   {
+    "Code": "ME",
+    "Name": "Montenegro",
+    "Value": 769,
+    "Flag": "A"
+   },
+   {
+    "Code": "ZW",
+    "Name": "Zimbabwe",
+    "Value": 626,
+    "Flag": "I"
+   },
+   {
+    "Code": "UZ",
+    "Name": "Uzbekistan",
+    "Value": 450,
+    "Flag": "A"
+   },
+   {
+    "Code": "CY",
+    "Name": "Cyprus",
+    "Value": 420,
+    "Flag": "A"
+   },
+   {
+    "Code": "LS",
+    "Name": "Lesotho",
+    "Value": 342,
+    "Flag": "E"
+   },
+   {
+    "Code": "JP",
+    "Name": "Japan",
+    "Value": 312,
+    "Flag": "E"
+   },
+   {
+    "Code": "IL",
+    "Name": "Israel",
+    "Value": 257,
+    "Flag": "E"
+   },
+   {
+    "Code": "LB",
+    "Name": "Lebanon",
+    "Value": 130,
+    "Flag": "E"
+   },
+   {
+    "Code": "SY",
+    "Name": "Syria",
+    "Value": 44,
+    "Flag": "A"
+   },
+   {
+    "Code": "GH",
+    "Name": "Ghana",
+    "Value": 38,
+    "Flag": "E"
+   }
+  ]
+ },
+ {
+  "ID": "rye",
+  "Name": "Rye",
+  "Item": "Rye",
+  "Grain": "rye",
+  "World": {
+   "Years": [
+    1961,
+    1962,
+    1963,
+    1964,
+    1965,
+    1966,
+    1967,
+    1968,
+    1969,
+    1970,
+    1971,
+    1972,
+    1973,
+    1974,
+    1975,
+    1976,
+    1977,
+    1978,
+    1979,
+    1980,
+    1981,
+    1982,
+    1983,
+    1984,
+    1985,
+    1986,
+    1987,
+    1988,
+    1989,
+    1990,
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "Values": [
+    35109990,
+    34824359,
+    30485497,
+    32668314,
+    35362831,
+    30807849,
+    31443409,
+    33025601,
+    29428813,
+    27677728,
+    31694353,
+    28677560,
+    28960556,
+    32520805,
+    24306881,
+    29638910,
+    24033296,
+    30926595,
+    22660117,
+    25377975,
+    24851692,
+    31108450,
+    34862311,
+    33841313,
+    32045448,
+    30414111,
+    32511687,
+    31036858,
+    34672561,
+    38193583,
+    29029385,
+    30502821,
+    27438854,
+    22887956,
+    23222645,
+    23073797,
+    25293022,
+    21113412,
+    20158771,
+    20107762,
+    23382394,
+    20933223,
+    14648005,
+    17632390,
+    15218034,
+    12666201,
+    15114240,
+    18126818,
+    18227512,
+    11916085,
+    13105773,
+    14499758,
+    17101814,
+    15607186,
+    13046413,
+    13180464,
+    13277400,
+    10720678,
+    13395378,
+    15504309,
+    13480051,
+    13483020,
+    12695185,
+    11598599
+   ],
+   "Flags": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  },
+  "Lands": [
+   {
+    "Code": "DE",
+    "Name": "Germany",
+    "Value": 2584400,
+    "Flag": "A"
+   },
+   {
+    "Code": "PL",
+    "Name": "Poland",
+    "Value": 2393180,
+    "Flag": "A"
+   },
+   {
+    "Code": "RU",
+    "Name": "Russia",
+    "Value": 1200000,
+    "Flag": "X"
+   },
+   {
+    "Code": "BY",
+    "Name": "Belarus",
+    "Value": 800000,
+    "Flag": "X"
+   },
+   {
+    "Code": "DK",
+    "Name": "Denmark",
+    "Value": 649760,
+    "Flag": "A"
+   },
+   {
+    "Code": "CN",
+    "Name": "China",
+    "Value": 514091,
+    "Flag": "I"
+   },
+   {
+    "Code": "CA",
+    "Name": "Canada",
+    "Value": 420925,
+    "Flag": "A"
+   },
+   {
+    "Code": "US",
+    "Name": "United States",
+    "Value": 374130,
+    "Flag": "A"
+   },
+   {
+    "Code": "IQ",
+    "Name": "Iraq",
+    "Value": 315111,
+    "Flag": "I"
+   },
+   {
+    "Code": "TR",
+    "Name": "Turkey",
+    "Value": 257000,
+    "Flag": "A"
+   },
+   {
+    "Code": "ES",
+    "Name": "Spain",
+    "Value": 223510,
+    "Flag": "A"
+   },
+   {
+    "Code": "UA",
+    "Name": "Ukraine",
+    "Value": 218390,
+    "Flag": "A"
+   },
+   {
+    "Code": "AR",
+    "Name": "Argentina",
+    "Value": 217699,
+    "Flag": "A"
+   },
+   {
+    "Code": "SE",
+    "Name": "Sweden",
+    "Value": 155500,
+    "Flag": "A"
+   },
+   {
+    "Code": "GB",
+    "Name": "United Kingdom",
+    "Value": 138259,
+    "Flag": "A"
+   },
+   {
+    "Code": "AT",
+    "Name": "Austria",
+    "Value": 128620,
+    "Flag": "A"
+   },
+   {
+    "Code": "LV",
+    "Name": "Latvia",
+    "Value": 116600,
+    "Flag": "A"
+   },
+   {
+    "Code": "FR",
+    "Name": "France",
+    "Value": 108350,
+    "Flag": "A"
+   },
+   {
+    "Code": "CZ",
+    "Name": "Czechia",
+    "Value": 105640,
+    "Flag": "A"
+   },
+   {
+    "Code": "EG",
+    "Name": "Egypt",
+    "Value": 95618,
+    "Flag": "I"
+   },
+   {
+    "Code": "EE",
+    "Name": "Estonia",
+    "Value": 72620,
+    "Flag": "A"
+   },
+   {
+    "Code": "HU",
+    "Name": "Hungary",
+    "Value": 70820,
+    "Flag": "A"
+   },
+   {
+    "Code": "KP",
+    "Name": "North Korea",
+    "Value": 64778,
+    "Flag": "E"
+   },
+   {
+    "Code": "LT",
+    "Name": "Lithuania",
+    "Value": 60500,
+    "Flag": "A"
+   },
+   {
+    "Code": "FI",
+    "Name": "Finland",
+    "Value": 44000,
+    "Flag": "A"
+   },
+   {
+    "Code": "KZ",
+    "Name": "Kazakhstan",
+    "Value": 31285,
+    "Flag": "A"
+   },
+   {
+    "Code": "AU",
+    "Name": "Australia",
+    "Value": 28684,
+    "Flag": "E"
+   },
+   {
+    "Code": "RO",
+    "Name": "Romania",
+    "Value": 27920,
+    "Flag": "A"
+   },
+   {
+    "Code": "SK",
+    "Name": "Slovakia",
+    "Value": 24030,
+    "Flag": "A"
+   },
+   {
+    "Code": "NO",
+    "Name": "Norway",
+    "Value": 23400,
+    "Flag": "A"
+   },
+   {
+    "Code": "RS",
+    "Name": "Serbia",
+    "Value": 17343,
+    "Flag": "A"
+   },
+   {
+    "Code": "BG",
+    "Name": "Bulgaria",
+    "Value": 13540,
+    "Flag": "A"
+   },
+   {
+    "Code": "GR",
+    "Name": "Greece",
+    "Value": 13480,
+    "Flag": "A"
+   },
+   {
+    "Code": "PT",
+    "Name": "Portugal",
+    "Value": 12960,
+    "Flag": "A"
+   },
+   {
+    "Code": "IT",
+    "Name": "Italy",
+    "Value": 11970,
+    "Flag": "A"
+   },
+   {
+    "Code": "CH",
+    "Name": "Switzerland",
+    "Value": 7395,
+    "Flag": "A"
+   },
+   {
+    "Code": "LU",
+    "Name": "Luxembourg",
+    "Value": 6200,
+    "Flag": "A"
+   },
+   {
+    "Code": "BA",
+    "Name": "Bosnia and Herzegovina",
+    "Value": 5669,
+    "Flag": "A"
+   },
+   {
+    "Code": "BR",
+    "Name": "Brazil",
+    "Value": 5254,
+    "Flag": "A"
+   },
+   {
+    "Code": "UZ",
+    "Name": "Uzbekistan",
+    "Value": 4938,
+    "Flag": "A"
+   },
+   {
+    "Code": "MK",
+    "Name": "North Macedonia",
+    "Value": 4897,
+    "Flag": "A"
+   },
+   {
+    "Code": "CL",
+    "Name": "Chile",
+    "Value": 4487,
+    "Flag": "E"
+   },
+   {
+    "Code": "SI",
+    "Name": "Slovenia",
+    "Value": 4420,
+    "Flag": "A"
+   },
+   {
+    "Code": "NL",
+    "Name": "Netherlands",
+    "Value": 3920,
+    "Flag": "A"
+   },
+   {
+    "Code": "AL",
+    "Name": "Albania",
+    "Value": 2928,
+    "Flag": "A"
+   },
+   {
+    "Code": "BE",
+    "Name": "Belgium",
+    "Value": 2850,
+    "Flag": "A"
+   },
+   {
+    "Code": "MA",
+    "Name": "Morocco",
+    "Value": 2352,
+    "Flag": "I"
+   },
+   {
+    "Code": "HR",
+    "Name": "Croatia",
+    "Value": 2150,
+    "Flag": "A"
+   },
+   {
+    "Code": "ZA",
+    "Name": "South Africa",
+    "Value": 1957,
+    "Flag": "E"
+   },
+   {
+    "Code": "KG",
+    "Name": "Kyrgyzstan",
+    "Value": 1551,
+    "Flag": "A"
+   },
+   {
+    "Code": "MD",
+    "Name": "Moldova",
+    "Value": 1464,
+    "Flag": "A"
+   },
+   {
+    "Code": "IR",
+    "Name": "Iran",
+    "Value": 446,
+    "Flag": "E"
+   },
+   {
+    "Code": "TJ",
+    "Name": "Tajikistan",
+    "Value": 292,
+    "Flag": "I"
+   },
+   {
+    "Code": "BO",
+    "Name": "Bolivia",
+    "Value": 281,
+    "Flag": "A"
+   },
+   {
+    "Code": "AM",
+    "Name": "Armenia",
+    "Value": 272,
+    "Flag": "A"
+   },
+   {
+    "Code": "AZ",
+    "Name": "Azerbaijan",
+    "Value": 206,
+    "Flag": "I"
+   },
+   {
+    "Code": "GE",
+    "Name": "Georgia",
+    "Value": 196,
+    "Flag": "E"
+   },
+   {
+    "Code": "ME",
+    "Name": "Montenegro",
+    "Value": 152,
+    "Flag": "A"
+   },
+   {
+    "Code": "EC",
+    "Name": "Ecuador",
+    "Value": 80,
+    "Flag": "E"
+   },
+   {
+    "Code": "MX",
+    "Name": "Mexico",
+    "Value": 80,
+    "Flag": "E"
+   },
+   {
+    "Code": "PE",
+    "Name": "Peru",
+    "Value": 47,
+    "Flag": "I"
+   },
+   {
+    "Code": "KR",
+    "Name": "South Korea",
+    "Value": 3,
+    "Flag": "E"
+   }
+  ]
+ },
+ {
+  "ID": "millet",
+  "Name": "Millet",
+  "Item": "Millet",
+  "Grain": "",
+  "World": {
+   "Years": [
+    1961,
+    1962,
+    1963,
+    1964,
+    1965,
+    1966,
+    1967,
+    1968,
+    1969,
+    1970,
+    1971,
+    1972,
+    1973,
+    1974,
+    1975,
+    1976,
+    1977,
+    1978,
+    1979,
+    1980,
+    1981,
+    1982,
+    1983,
+    1984,
+    1985,
+    1986,
+    1987,
+    1988,
+    1989,
+    1990,
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "Values": [
+    25714068,
+    24160729,
+    25036427,
+    27292542,
+    23307950,
+    26976859,
+    29837771,
+    26806393,
+    30545349,
+    33274862,
+    29747215,
+    24281371,
+    31843997,
+    27665306,
+    27405978,
+    27490830,
+    26600727,
+    28452598,
+    24310666,
+    24853542,
+    26956983,
+    26140792,
+    31080067,
+    27071433,
+    27271341,
+    26187438,
+    25136984,
+    30654936,
+    30004689,
+    30004311,
+    25040629,
+    29934371,
+    26511949,
+    28047404,
+    25818275,
+    28234816,
+    27357825,
+    29029072,
+    27360043,
+    27813185,
+    28906570,
+    23973512,
+    34723807,
+    29685561,
+    30937889,
+    32025833,
+    33512690,
+    34453254,
+    25969511,
+    32203854,
+    27050978,
+    27375245,
+    27070229,
+    29038165,
+    27249035,
+    29016998,
+    28975738,
+    30084570,
+    30868747,
+    32845793,
+    28377308,
+    31158751,
+    30623797,
+    30852616
+   ],
+   "Flags": "EEAAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  },
+  "Lands": [
+   {
+    "Code": "IN",
+    "Name": "India",
+    "Value": 12620813,
+    "Flag": "A"
+   },
+   {
+    "Code": "NE",
+    "Name": "Niger",
+    "Value": 3836015,
+    "Flag": "A"
+   },
+   {
+    "Code": "CN",
+    "Name": "China",
+    "Value": 2783739,
+    "Flag": "I"
+   },
+   {
+    "Code": "ML",
+    "Name": "Mali",
+    "Value": 1984982,
+    "Flag": "A"
+   },
+   {
+    "Code": "NG",
+    "Name": "Nigeria",
+    "Value": 1550000,
+    "Flag": "X"
+   },
+   {
+    "Code": "ET",
+    "Name": "Ethiopia",
+    "Value": 1125000,
+    "Flag": "X"
+   },
+   {
+    "Code": "SN",
+    "Name": "Senegal",
+    "Value": 1106000,
+    "Flag": "X"
+   },
+   {
+    "Code": "BF",
+    "Name": "Burkina Faso",
+    "Value": 931109,
+    "Flag": "I"
+   },
+   {
+    "Code": "SD",
+    "Name": "Sudan",
+    "Value": 792943,
+    "Flag": "X"
+   },
+   {
+    "Code": "TD",
+    "Name": "Chad",
+    "Value": 618925,
+    "Flag": "A"
+   },
+   {
+    "Code": "RU",
+    "Name": "Russia",
+    "Value": 325000,
+    "Flag": "X"
+   },
+   {
+    "Code": "TZ",
+    "Name": "Tanzania",
+    "Value": 325000,
+    "Flag": "X"
+   },
+   {
+    "Code": "US",
+    "Name": "United States",
+    "Value": 318900,
+    "Flag": "A"
+   },
+   {
+    "Code": "NP",
+    "Name": "Nepal",
+    "Value": 300732,
+    "Flag": "A"
+   },
+   {
+    "Code": "PK",
+    "Name": "Pakistan",
+    "Value": 251882,
+    "Flag": "A"
+   },
+   {
+    "Code": "GN",
+    "Name": "Guinea",
+    "Value": 220000,
+    "Flag": "X"
+   },
+   {
+    "Code": "GH",
+    "Name": "Ghana",
+    "Value": 210000,
+    "Flag": "X"
+   },
+   {
+    "Code": "MM",
+    "Name": "Myanmar",
+    "Value": 170000,
+    "Flag": "X"
+   },
+   {
+    "Code": "UA",
+    "Name": "Ukraine",
+    "Value": 156870,
+    "Flag": "A"
+   },
+   {
+    "Code": "UG",
+    "Name": "Uganda",
+    "Value": 120000,
+    "Flag": "X"
+   },
+   {
+    "Code": "UZ",
+    "Name": "Uzbekistan",
+    "Value": 110163,
+    "Flag": "A"
+   },
+   {
+    "Code": "CM",
+    "Name": "Cameroon",
+    "Value": 100000,
+    "Flag": "X"
+   },
+   {
+    "Code": "KP",
+    "Name": "North Korea",
+    "Value": 77049,
+    "Flag": "E"
+   },
+   {
+    "Code": "KE",
+    "Name": "Kenya",
+    "Value": 65763,
+    "Flag": "A"
+   },
+   {
+    "Code": "KZ",
+    "Name": "Kazakhstan",
+    "Value": 64946,
+    "Flag": "A"
+   },
+   {
+    "Code": "CI",
+    "Name": "Ivory Coast",
+    "Value": 60236,
+    "Flag": "A"
+   },
+   {
+    "Code": "MW",
+    "Name": "Malawi",
+    "Value": 50145,
+    "Flag": "I"
+   },
+   {
+    "Code": "SS",
+    "Name": "South Sudan",
+    "Value": 45000,
+    "Flag": "X"
+   },
+   {
+    "Code": "YE",
+    "Name": "Yemen",
+    "Value": 45000,
+    "Flag": "X"
+   },
+   {
+    "Code": "CD",
+    "Name": "DR Congo",
+    "Value": 41042,
+    "Flag": "A"
+   },
+   {
+    "Code": "GM",
+    "Name": "Gambia",
+    "Value": 40330,
+    "Flag": "A"
+   },
+   {
+    "Code": "AU",
+    "Name": "Australia",
+    "Value": 36833,
+    "Flag": "I"
+   },
+   {
+    "Code": "GW",
+    "Name": "Guinea-Bissau",
+    "Value": 34000,
+    "Flag": "X"
+   },
+   {
+    "Code": "BJ",
+    "Name": "Benin",
+    "Value": 30400,
+    "Flag": "A"
+   },
+   {
+    "Code": "TG",
+    "Name": "Togo",
+    "Value": 28000,
+    "Flag": "X"
+   },
+   {
+    "Code": "ZW",
+    "Name": "Zimbabwe",
+    "Value": 25047,
+    "Flag": "A"
+   },
+   {
+    "Code": "AO",
+    "Name": "Angola",
+    "Value": 25000,
+    "Flag": "X"
+   },
+   {
+    "Code": "ER",
+    "Name": "Eritrea",
+    "Value": 25000,
+    "Flag": "X"
+   },
+   {
+    "Code": "MZ",
+    "Name": "Mozambique",
+    "Value": 17615,
+    "Flag": "A"
+   },
+   {
+    "Code": "BY",
+    "Name": "Belarus",
+    "Value": 16661,
+    "Flag": "I"
+   },
+   {
+    "Code": "ZM",
+    "Name": "Zambia",
+    "Value": 15390,
+    "Flag": "A"
+   },
+   {
+    "Code": "CG",
+    "Name": "Congo",
+    "Value": 13706,
+    "Flag": "E"
+   },
+   {
+    "Code": "SA",
+    "Name": "Saudi Arabia",
+    "Value": 13268,
+    "Flag": "I"
+   },
+   {
+    "Code": "BD",
+    "Name": "Bangladesh",
+    "Value": 12392,
+    "Flag": "E"
+   },
+   {
+    "Code": "IR",
+    "Name": "Iran",
+    "Value": 12275,
+    "Flag": "E"
+   },
+   {
+    "Code": "NA",
+    "Name": "Namibia",
+    "Value": 12092,
+    "Flag": "A"
+   },
+   {
+    "Code": "BI",
+    "Name": "Burundi",
+    "Value": 11000,
+    "Flag": "X"
+   },
+   {
+    "Code": "CF",
+    "Name": "Central African Republic",
+    "Value": 10000,
+    "Flag": "X"
+   },
+   {
+    "Code": "AZ",
+    "Name": "Azerbaijan",
+    "Value": 9462,
+    "Flag": "I"
+   },
+   {
+    "Code": "LK",
+    "Name": "Sri Lanka",
+    "Value": 8694,
+    "Flag": "A"
+   },
+   {
+    "Code": "SL",
+    "Name": "Sierra Leone",
+    "Value": 7444,
+    "Flag": "A"
+   },
+   {
+    "Code": "AR",
+    "Name": "Argentina",
+    "Value": 6630,
+    "Flag": "A"
+   },
+   {
+    "Code": "ZA",
+    "Name": "South Africa",
+    "Value": 6331,
+    "Flag": "E"
+   },
+   {
+    "Code": "LY",
+    "Name": "Libya",
+    "Value": 6000,
+    "Flag": "X"
+   },
+   {
+    "Code": "MA",
+    "Name": "Morocco",
+    "Value": 5181,
+    "Flag": "I"
+   },
+   {
+    "Code": "TR",
+    "Name": "Turkey",
+    "Value": 3774,
+    "Flag": "A"
+   },
+   {
+    "Code": "MR",
+    "Name": "Mauritania",
+    "Value": 3000,
+    "Flag": "X"
+   },
+   {
+    "Code": "RW",
+    "Name": "Rwanda",
+    "Value": 1997,
+    "Flag": "A"
+   },
+   {
+    "Code": "AF",
+    "Name": "Afghanistan",
+    "Value": 1646,
+    "Flag": "I"
+   },
+   {
+    "Code": "BW",
+    "Name": "Botswana",
+    "Value": 1000,
+    "Flag": "X"
+   },
+   {
+    "Code": "KR",
+    "Name": "South Korea",
+    "Value": 1000,
+    "Flag": "X"
+   },
+   {
+    "Code": "VN",
+    "Name": "Vietnam",
+    "Value": 856,
+    "Flag": "A"
+   },
+   {
+    "Code": "CH",
+    "Name": "Switzerland",
+    "Value": 704,
+    "Flag": "A"
+   },
+   {
+    "Code": "IQ",
+    "Name": "Iraq",
+    "Value": 602,
+    "Flag": "A"
+   },
+   {
+    "Code": "BT",
+    "Name": "Bhutan",
+    "Value": 579,
+    "Flag": "A"
+   },
+   {
+    "Code": "TW",
+    "Name": "Taiwan",
+    "Value": 507,
+    "Flag": "I"
+   },
+   {
+    "Code": "JP",
+    "Name": "Japan",
+    "Value": 251,
+    "Flag": "E"
+   },
+   {
+    "Code": "SY",
+    "Name": "Syria",
+    "Value": 191,
+    "Flag": "A"
+   },
+   {
+    "Code": "TJ",
+    "Name": "Tajikistan",
+    "Value": 174,
+    "Flag": "E"
+   },
+   {
+    "Code": "MD",
+    "Name": "Moldova",
+    "Value": 169,
+    "Flag": "A"
+   },
+   {
+    "Code": "RS",
+    "Name": "Serbia",
+    "Value": 107,
+    "Flag": "E"
+   },
+   {
+    "Code": "MK",
+    "Name": "North Macedonia",
+    "Value": 33,
+    "Flag": "I"
+   },
+   {
+    "Code": "KG",
+    "Name": "Kyrgyzstan",
+    "Value": 16,
+    "Flag": "A"
+   },
+   {
+    "Code": "MV",
+    "Name": "Maldives",
+    "Value": 5,
+    "Flag": "I"
+   }
+  ]
+ },
+ {
+  "ID": "triticale",
+  "Name": "Triticale",
+  "Item": "Triticale",
+  "Grain": "triticale",
+  "World": {
+   "Years": [
+    1961,
+    1962,
+    1963,
+    1964,
+    1965,
+    1966,
+    1967,
+    1968,
+    1969,
+    1970,
+    1971,
+    1972,
+    1973,
+    1974,
+    1975,
+    1976,
+    1977,
+    1978,
+    1979,
+    1980,
+    1981,
+    1982,
+    1983,
+    1984,
+    1985,
+    1986,
+    1987,
+    1988,
+    1989,
+    1990,
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "Values": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1200,
+    2309,
+    23213,
+    49669,
+    99054,
+    167210,
+    102280,
+    86443,
+    192464,
+    374508,
+    599060,
+    913235,
+    2062133,
+    2904592,
+    3835912,
+    4453148,
+    4751056,
+    4308564,
+    4994061,
+    4839585,
+    5906972,
+    7243084,
+    7974532,
+    8700242,
+    8255408,
+    9034412,
+    10825346,
+    11962946,
+    10518878,
+    14239439,
+    13311487,
+    11789878,
+    12121982,
+    14239011,
+    15663363,
+    13739101,
+    13555753,
+    13650862,
+    14462425,
+    16981171,
+    16348788,
+    15239770,
+    14956866,
+    12338998,
+    14056041,
+    15369371,
+    14182574,
+    14080376,
+    13476806,
+    12403875
+   ],
+   "Flags": "AAAAAAAAAAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  },
+  "Lands": [
+   {
+    "Code": "PL",
+    "Name": "Poland",
+    "Value": 4958210,
+    "Flag": "A"
+   },
+   {
+    "Code": "DE",
+    "Name": "Germany",
+    "Value": 1510900,
+    "Flag": "A"
+   },
+   {
+    "Code": "FR",
+    "Name": "France",
+    "Value": 1087820,
+    "Flag": "A"
+   },
+   {
+    "Code": "BY",
+    "Name": "Belarus",
+    "Value": 989144,
+    "Flag": "I"
+   },
+   {
+    "Code": "ES",
+    "Name": "Spain",
+    "Value": 622920,
+    "Flag": "A"
+   },
+   {
+    "Code": "CN",
+    "Name": "China",
+    "Value": 369420,
+    "Flag": "E"
+   },
+   {
+    "Code": "TR",
+    "Name": "Turkey",
+    "Value": 341000,
+    "Flag": "A"
+   },
+   {
+    "Code": "RU",
+    "Name": "Russia",
+    "Value": 292888,
+    "Flag": "I"
+   },
+   {
+    "Code": "LT",
+    "Name": "Lithuania",
+    "Value": 281430,
+    "Flag": "A"
+   },
+   {
+    "Code": "AT",
+    "Name": "Austria",
+    "Value": 258650,
+    "Flag": "A"
+   },
+   {
+    "Code": "HU",
+    "Name": "Hungary",
+    "Value": 218500,
+    "Flag": "A"
+   },
+   {
+    "Code": "CZ",
+    "Name": "Czechia",
+    "Value": 196190,
+    "Flag": "A"
+   },
+   {
+    "Code": "RO",
+    "Name": "Romania",
+    "Value": 185260,
+    "Flag": "A"
+   },
+   {
+    "Code": "SE",
+    "Name": "Sweden",
+    "Value": 124700,
+    "Flag": "A"
+   },
+   {
+    "Code": "RS",
+    "Name": "Serbia",
+    "Value": 100939,
+    "Flag": "A"
+   },
+   {
+    "Code": "CA",
+    "Name": "Canada",
+    "Value": 100594,
+    "Flag": "A"
+   },
+   {
+    "Code": "AU",
+    "Name": "Australia",
+    "Value": 82700,
+    "Flag": "A"
+   },
+   {
+    "Code": "IT",
+    "Name": "Italy",
+    "Value": 67620,
+    "Flag": "A"
+   },
+   {
+    "Code": "BG",
+    "Name": "Bulgaria",
+    "Value": 67430,
+    "Flag": "A"
+   },
+   {
+    "Code": "CL",
+    "Name": "Chile",
+    "Value": 66116,
+    "Flag": "A"
+   },
+   {
+    "Code": "BR",
+    "Name": "Brazil",
+    "Value": 42411,
+    "Flag": "A"
+   },
+   {
+    "Code": "BA",
+    "Name": "Bosnia and Herzegovina",
+    "Value": 36539,
+    "Flag": "A"
+   },
+   {
+    "Code": "GB",
+    "Name": "United Kingdom",
+    "Value": 33036,
+    "Flag": "A"
+   },
+   {
+    "Code": "SK",
+    "Name": "Slovakia",
+    "Value": 31450,
+    "Flag": "A"
+   },
+   {
+    "Code": "HR",
+    "Name": "Croatia",
+    "Value": 30920,
+    "Flag": "A"
+   },
+   {
+    "Code": "PT",
+    "Name": "Portugal",
+    "Value": 28060,
+    "Flag": "A"
+   },
+   {
+    "Code": "LV",
+    "Name": "Latvia",
+    "Value": 27000,
+    "Flag": "A"
+   },
+   {
+    "Code": "LU",
+    "Name": "Luxembourg",
+    "Value": 26490,
+    "Flag": "A"
+   },
+   {
+    "Code": "EE",
+    "Name": "Estonia",
+    "Value": 25790,
+    "Flag": "A"
+   },
+   {
+    "Code": "CH",
+    "Name": "Switzerland",
+    "Value": 25637,
+    "Flag": "A"
+   },
+   {
+    "Code": "FI",
+    "Name": "Finland",
+    "Value": 24480,
+    "Flag": "A"
+   },
+   {
+    "Code": "DK",
+    "Name": "Denmark",
+    "Value": 23620,
+    "Flag": "A"
+   },
+   {
+    "Code": "SI",
+    "Name": "Slovenia",
+    "Value": 22900,
+    "Flag": "A"
+   },
+   {
+    "Code": "TN",
+    "Name": "Tunisia",
+    "Value": 22326,
+    "Flag": "I"
+   },
+   {
+    "Code": "GR",
+    "Name": "Greece",
+    "Value": 20340,
+    "Flag": "A"
+   },
+   {
+    "Code": "BE",
+    "Name": "Belgium",
+    "Value": 20020,
+    "Flag": "A"
+   },
+   {
+    "Code": "UA",
+    "Name": "Ukraine",
+    "Value": 15130,
+    "Flag": "A"
+   },
+   {
+    "Code": "MX",
+    "Name": "Mexico",
+    "Value": 12817,
+    "Flag": "A"
+   },
+   {
+    "Code": "KZ",
+    "Name": "Kazakhstan",
+    "Value": 8333,
+    "Flag": "A"
+   },
+   {
+    "Code": "NL",
+    "Name": "Netherlands",
+    "Value": 2930,
+    "Flag": "A"
+   },
+   {
+    "Code": "CY",
+    "Name": "Cyprus",
+    "Value": 830,
+    "Flag": "A"
+   },
+   {
+    "Code": "DZ",
+    "Name": "Algeria",
+    "Value": 326,
+    "Flag": "I"
+   },
+   {
+    "Code": "KG",
+    "Name": "Kyrgyzstan",
+    "Value": 58,
+    "Flag": "A"
+   }
+  ]
+ },
+ {
+  "ID": "buckwheat",
+  "Name": "Buckwheat",
+  "Item": "Buckwheat",
+  "Grain": "buckwheat",
+  "World": {
+   "Years": [
+    1961,
+    1962,
+    1963,
+    1964,
+    1965,
+    1966,
+    1967,
+    1968,
+    1969,
+    1970,
+    1971,
+    1972,
+    1973,
+    1974,
+    1975,
+    1976,
+    1977,
+    1978,
+    1979,
+    1980,
+    1981,
+    1982,
+    1983,
+    1984,
+    1985,
+    1986,
+    1987,
+    1988,
+    1989,
+    1990,
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "Values": [
+    2479596,
+    2648790,
+    2039149,
+    2201085,
+    2695458,
+    2578392,
+    2777463,
+    2965281,
+    3078816,
+    3028054,
+    3188992,
+    2858577,
+    3491936,
+    3420126,
+    3291786,
+    3475938,
+    3074767,
+    3659921,
+    3756677,
+    3259645,
+    3399060,
+    3579833,
+    3569416,
+    3851523,
+    3309663,
+    2923462,
+    3511265,
+    3118065,
+    3141949,
+    3622635,
+    3983969,
+    4975234,
+    4257561,
+    3772502,
+    3464679,
+    3271629,
+    3694888,
+    3096292,
+    2789485,
+    3780798,
+    2590077,
+    1829880,
+    2569616,
+    2291097,
+    2080804,
+    1940670,
+    2378845,
+    2220113,
+    1800527,
+    1454590,
+    2368023,
+    2262982,
+    2263764,
+    1920366,
+    1923740,
+    2589785,
+    3036091,
+    1945554,
+    1723879,
+    1805004,
+    1866600,
+    2245725,
+    2149867,
+    1970230
+   ],
+   "Flags": "AAAAEEAAAEEEEEEEAAEAEAEAEEAAAAEEEEEEEEEEEEEEEAAEEEEEEEAAAEEEEAEE"
+  },
+  "Lands": [
+   {
+    "Code": "RU",
+    "Name": "Russia",
+    "Value": 979962,
+    "Flag": "I"
+   },
+   {
+    "Code": "CN",
+    "Name": "China",
+    "Value": 504358,
+    "Flag": "E"
+   },
+   {
+    "Code": "UA",
+    "Name": "Ukraine",
+    "Value": 113650,
+    "Flag": "A"
+   },
+   {
+    "Code": "KZ",
+    "Name": "Kazakhstan",
+    "Value": 89282,
+    "Flag": "A"
+   },
+   {
+    "Code": "US",
+    "Name": "United States",
+    "Value": 86536,
+    "Flag": "I"
+   },
+   {
+    "Code": "BR",
+    "Name": "Brazil",
+    "Value": 64996,
+    "Flag": "E"
+   },
+   {
+    "Code": "JP",
+    "Name": "Japan",
+    "Value": 40400,
+    "Flag": "A"
+   },
+   {
+    "Code": "BY",
+    "Name": "Belarus",
+    "Value": 33988,
+    "Flag": "I"
+   },
+   {
+    "Code": "TZ",
+    "Name": "Tanzania",
+    "Value": 22208,
+    "Flag": "E"
+   },
+   {
+    "Code": "CA",
+    "Name": "Canada",
+    "Value": 16497,
+    "Flag": "A"
+   },
+   {
+    "Code": "NP",
+    "Name": "Nepal",
+    "Value": 14516,
+    "Flag": "A"
+   },
+   {
+    "Code": "KR",
+    "Name": "South Korea",
+    "Value": 1658,
+    "Flag": "I"
+   },
+   {
+    "Code": "BT",
+    "Name": "Bhutan",
+    "Value": 1019,
+    "Flag": "A"
+   },
+   {
+    "Code": "BA",
+    "Name": "Bosnia and Herzegovina",
+    "Value": 668,
+    "Flag": "A"
+   },
+   {
+    "Code": "ZA",
+    "Name": "South Africa",
+    "Value": 224,
+    "Flag": "E"
+   },
+   {
+    "Code": "UZ",
+    "Name": "Uzbekistan",
+    "Value": 140,
+    "Flag": "A"
+   },
+   {
+    "Code": "GE",
+    "Name": "Georgia",
+    "Value": 114,
+    "Flag": "E"
+   },
+   {
+    "Code": "KG",
+    "Name": "Kyrgyzstan",
+    "Value": 13,
+    "Flag": "A"
+   },
+   {
+    "Code": "MD",
+    "Name": "Moldova",
+    "Value": 0,
+    "Flag": "A"
+   }
+  ]
+ },
+ {
+  "ID": "fonio",
+  "Name": "Fonio",
+  "Item": "Fonio",
+  "Grain": "fonio",
+  "World": {
+   "Years": [
+    1961,
+    1962,
+    1963,
+    1964,
+    1965,
+    1966,
+    1967,
+    1968,
+    1969,
+    1970,
+    1971,
+    1972,
+    1973,
+    1974,
+    1975,
+    1976,
+    1977,
+    1978,
+    1979,
+    1980,
+    1981,
+    1982,
+    1983,
+    1984,
+    1985,
+    1986,
+    1987,
+    1988,
+    1989,
+    1990,
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "Values": [
+    178483,
+    174556,
+    176885,
+    184645,
+    180870,
+    182563,
+    185815,
+    185600,
+    176200,
+    174490,
+    156600,
+    163050,
+    161592,
+    161480,
+    168125,
+    167225,
+    159685,
+    154129,
+    131581,
+    148667,
+    167556,
+    140758,
+    166632,
+    181184,
+    182381,
+    179570,
+    178315,
+    190970,
+    178866,
+    173885,
+    185582,
+    164514,
+    206916,
+    192264,
+    213958,
+    218267,
+    223016,
+    236238,
+    258138,
+    309958,
+    312664,
+    318391,
+    328270,
+    338413,
+    371117,
+    366858,
+    372624,
+    483327,
+    505371,
+    560033,
+    582068,
+    576088,
+    610769,
+    629002,
+    645390,
+    640797,
+    666079,
+    646242,
+    635200,
+    661352,
+    665418,
+    659326,
+    690180,
+    688232
+   ],
+   "Flags": "EEEEEEEEEEEEEEEEEEEEEEEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEE"
+  },
+  "Lands": [
+   {
+    "Code": "GN",
+    "Name": "Guinea",
+    "Value": 483006,
+    "Flag": "I"
+   },
+   {
+    "Code": "NG",
+    "Name": "Nigeria",
+    "Value": 85252,
+    "Flag": "I"
+   },
+   {
+    "Code": "ML",
+    "Name": "Mali",
+    "Value": 64412,
+    "Flag": "A"
+   },
+   {
+    "Code": "CI",
+    "Name": "Ivory Coast",
+    "Value": 19543,
+    "Flag": "A"
+   },
+   {
+    "Code": "BF",
+    "Name": "Burkina Faso",
+    "Value": 15082,
+    "Flag": "I"
+   },
+   {
+    "Code": "SN",
+    "Name": "Senegal",
+    "Value": 9480,
+    "Flag": "I"
+   },
+   {
+    "Code": "NE",
+    "Name": "Niger",
+    "Value": 4896,
+    "Flag": "A"
+   },
+   {
+    "Code": "TG",
+    "Name": "Togo",
+    "Value": 4873,
+    "Flag": "I"
+   },
+   {
+    "Code": "GM",
+    "Name": "Gambia",
+    "Value": 690,
+    "Flag": "A"
+   },
+   {
+    "Code": "BJ",
+    "Name": "Benin",
+    "Value": 586,
+    "Flag": "A"
+   },
+   {
+    "Code": "GW",
+    "Name": "Guinea-Bissau",
+    "Value": 411,
+    "Flag": "I"
+   }
+  ]
+ },
+ {
+  "ID": "quinoa",
+  "Name": "Quinoa",
+  "Item": "Quinoa",
+  "Grain": "quinoa",
+  "World": {
+   "Years": [
+    1961,
+    1962,
+    1963,
+    1964,
+    1965,
+    1966,
+    1967,
+    1968,
+    1969,
+    1970,
+    1971,
+    1972,
+    1973,
+    1974,
+    1975,
+    1976,
+    1977,
+    1978,
+    1979,
+    1980,
+    1981,
+    1982,
+    1983,
+    1984,
+    1985,
+    1986,
+    1987,
+    1988,
+    1989,
+    1990,
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "Values": [
+    32435,
+    36949,
+    40812,
+    30238,
+    26211,
+    21455,
+    22547,
+    15613,
+    17903,
+    17747,
+    17645,
+    17742,
+    19830,
+    20877,
+    24642,
+    25136,
+    21214,
+    19391,
+    16286,
+    25759,
+    26252,
+    32824,
+    20362,
+    30847,
+    29189,
+    30739,
+    34127,
+    39440,
+    34454,
+    23012,
+    38367,
+    22820,
+    36779,
+    36456,
+    32995,
+    40123,
+    50358,
+    49400,
+    51849,
+    52626,
+    45886,
+    54846,
+    55540,
+    52326,
+    58443,
+    57962,
+    59115,
+    57777,
+    74353,
+    79636,
+    84198,
+    97410,
+    117718,
+    186147,
+    193822,
+    158865,
+    146735,
+    159737,
+    161053,
+    175382,
+    157864,
+    159832,
+    114529,
+    165893
+   ],
+   "Flags": "AAAAAAEAEEEEEEEEEEEEEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  },
+  "Lands": [
+   {
+    "Code": "PE",
+    "Name": "Peru",
+    "Value": 114462,
+    "Flag": "A"
+   },
+   {
+    "Code": "BO",
+    "Name": "Bolivia",
+    "Value": 50262,
+    "Flag": "A"
+   },
+   {
+    "Code": "EC",
+    "Name": "Ecuador",
+    "Value": 1129,
+    "Flag": "A"
+   },
+   {
+    "Code": "BT",
+    "Name": "Bhutan",
+    "Value": 40,
+    "Flag": "A"
+   }
+  ]
+ }
+]

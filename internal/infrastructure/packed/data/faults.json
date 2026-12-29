@@ -1,0 +1,525 @@
+[
+ {
+  "ID": "lack-of-volume",
+  "Causes": [
+   {
+    "Words": "Bread pans too large for size or weight of dough.",
+    "Sorts": [
+     10
+    ]
+   },
+   {
+    "Words": "Insufficient yeast.",
+    "Sorts": [
+     15
+    ]
+   },
+   {
+    "Words": "Unbalanced formula.",
+    "Sorts": [
+     15
+    ]
+   },
+   {
+    "Words": "Insufficient or excessive mixing of ingredients.",
+    "Sorts": [
+     7
+    ]
+   },
+   {
+    "Words": "Too much salt.",
+    "Sorts": [
+     11
+    ]
+   },
+   {
+    "Words": "Underfermented or underproofed dough.",
+    "Sorts": [
+     1
+    ]
+   },
+   {
+    "Words": "Extremely overfermented or overproofed dough.",
+    "Sorts": [
+     0
+    ]
+   },
+   {
+    "Words": "Oven temperature too high to permit normal oven spring.",
+    "Sorts": [
+     3
+    ]
+   }
+  ],
+  "Paragraph": "55 a"
+ },
+ {
+  "ID": "too-much-volume",
+  "Causes": [
+   {
+    "Words": "Bread pans too small for size or weight of dough.",
+    "Sorts": [
+     10
+    ]
+   },
+   {
+    "Words": "Insufficient salt.",
+    "Sorts": [
+     11
+    ]
+   },
+   {
+    "Words": "Excessive proofing.",
+    "Sorts": [
+     0
+    ]
+   },
+   {
+    "Words": "Oven temperature too low to stop “oven spring” at desired volume.",
+    "Sorts": [
+     4
+    ]
+   },
+   {
+    "Words": "Slightly overfermented dough.",
+    "Sorts": [
+     0
+    ]
+   }
+  ],
+  "Paragraph": "55 b"
+ },
+ {
+  "ID": "crust-color-too-pale",
+  "Causes": [
+   {
+    "Words": "Insufficient sugar or milk.",
+    "Sorts": [
+     12
+    ]
+   },
+   {
+    "Words": "Dough too old.",
+    "Sorts": [
+     0
+    ]
+   },
+   {
+    "Words": "Crusting of dough in proof box.",
+    "Sorts": [
+     6
+    ]
+   },
+   {
+    "Words": "Lack of steam in oven.",
+    "Sorts": [
+     6
+    ]
+   },
+   {
+    "Words": "Oven temperature, especially top heat, too low.",
+    "Sorts": [
+     4
+    ]
+   }
+  ],
+  "Paragraph": "55 c"
+ },
+ {
+  "ID": "crust-color-too-dark",
+  "Causes": [
+   {
+    "Words": "Excessive quantities of sugar and/or milk.",
+    "Sorts": [
+     12
+    ]
+   },
+   {
+    "Words": "Oven temperature too high, especially top heat.",
+    "Sorts": [
+     3
+    ]
+   },
+   {
+    "Words": "Underfermented dough.",
+    "Sorts": [
+     1
+    ]
+   }
+  ],
+  "Paragraph": "55 d"
+ },
+ {
+  "ID": "crust-blisters",
+  "Causes": [
+   {
+    "Words": "Careless molding.",
+    "Sorts": [
+     9
+    ]
+   },
+   {
+    "Words": "Condensation of steam in proof box or oven.",
+    "Sorts": [
+     6
+    ]
+   },
+   {
+    "Words": "Under fermented dough overproofed.",
+    "Sorts": [
+     0,
+     1
+    ]
+   }
+  ],
+  "Paragraph": "55 e"
+ },
+ {
+  "ID": "crust-too-thick",
+  "Causes": [
+   {
+    "Words": "Baking period too long.",
+    "Sorts": [
+     5
+    ]
+   },
+   {
+    "Words": "Oven temperature too low.",
+    "Sorts": [
+     4
+    ]
+   },
+   {
+    "Words": "Deficiency of sugar.",
+    "Sorts": [
+     12
+    ]
+   },
+   {
+    "Words": "Overfermentation or overproofing.",
+    "Sorts": [
+     0
+    ]
+   }
+  ],
+  "Paragraph": "55 f"
+ },
+ {
+  "ID": "shelling-of-top-crust",
+  "Causes": [
+   {
+    "Words": "Use of new or green flour.",
+    "Sorts": [
+     14
+    ]
+   },
+   {
+    "Words": "Dough too stiff.",
+    "Sorts": [
+     8
+    ]
+   },
+   {
+    "Words": "Dough underfermented.",
+    "Sorts": [
+     1
+    ]
+   },
+   {
+    "Words": "Lack of binder, such as malt, honey, etc.",
+    "Sorts": [
+     12
+    ]
+   },
+   {
+    "Words": "Crusting of dough in proofing.",
+    "Sorts": [
+     6
+    ]
+   },
+   {
+    "Words": "Underproofing.",
+    "Sorts": [
+     1
+    ]
+   }
+  ],
+  "Paragraph": "55 g"
+ },
+ {
+  "ID": "grey-color-crumb",
+  "Causes": [
+   {
+    "Words": "Inferior grade of flour.",
+    "Sorts": [
+     14
+    ]
+   },
+   {
+    "Words": "Fermentation and proof temperatures too high.",
+    "Sorts": [
+     2
+    ]
+   },
+   {
+    "Words": "Overfermentation or overproofing.",
+    "Sorts": [
+     0
+    ]
+   }
+  ],
+  "Paragraph": "55 h"
+ },
+ {
+  "ID": "streaky-crumb",
+  "Causes": [
+   {
+    "Words": "Poor blending of flour.",
+    "Sorts": [
+     14
+    ]
+   },
+   {
+    "Words": "Improper or insufficient mixing of ingredients.",
+    "Sorts": [
+     7
+    ]
+   },
+   {
+    "Words": "Too much dusting flour in machine or molding bench.",
+    "Sorts": [
+     9
+    ]
+   },
+   {
+    "Words": "Poor molding.",
+    "Sorts": [
+     9
+    ]
+   },
+   {
+    "Words": "Excessive quantity or improper incorporation of shortening.",
+    "Sorts": [
+     13
+    ]
+   },
+   {
+    "Words": "Inclusion of small pieces of scrap dough.",
+    "Sorts": [
+     9
+    ]
+   }
+  ],
+  "Paragraph": "55 i"
+ },
+ {
+  "ID": "coarse-grain",
+  "Causes": [
+   {
+    "Words": "Overfermentation.",
+    "Sorts": [
+     0
+    ]
+   },
+   {
+    "Words": "Dough too slack.",
+    "Sorts": [
+     8
+    ]
+   },
+   {
+    "Words": "Overproofing.",
+    "Sorts": [
+     0
+    ]
+   },
+   {
+    "Words": "Too low oven temperature.",
+    "Sorts": [
+     4
+    ]
+   },
+   {
+    "Words": "Excessive mixing.",
+    "Sorts": [
+     7
+    ]
+   },
+   {
+    "Words": "Pans too large for dough.",
+    "Sorts": [
+     10
+    ]
+   }
+  ],
+  "Paragraph": "55 j"
+ },
+ {
+  "ID": "crumbly-bread",
+  "Causes": [
+   {
+    "Words": "Overfermentation.",
+    "Sorts": [
+     0
+    ]
+   },
+   {
+    "Words": "Mixed dough, fermentation, or proof temperature too high.",
+    "Sorts": [
+     2
+    ]
+   },
+   {
+    "Words": "Overproofing.",
+    "Sorts": [
+     0
+    ]
+   },
+   {
+    "Words": "Oven temperature too low.",
+    "Sorts": [
+     4
+    ]
+   },
+   {
+    "Words": "Insufficient shortening.",
+    "Sorts": [
+     13
+    ]
+   },
+   {
+    "Words": "Dough too stiff.",
+    "Sorts": [
+     8
+    ]
+   }
+  ],
+  "Paragraph": "55 k"
+ },
+ {
+  "ID": "poor-aroma-and-taste",
+  "Causes": [
+   {
+    "Words": "Inferior ingredients.",
+    "Sorts": [
+     15
+    ]
+   },
+   {
+    "Words": "Improperly balanced formula.",
+    "Sorts": [
+     15
+    ]
+   },
+   {
+    "Words": "Insufficient salt",
+    "Sorts": [
+     11
+    ]
+   },
+   {
+    "Words": "Sour dough; overfermentation, overproofing, or excessive temperatures.",
+    "Sorts": [
+     0
+    ]
+   },
+   {
+    "Words": "Unsanitary conditions in bakery.",
+    "Sorts": [
+     16
+    ]
+   },
+   {
+    "Words": "Pans not properly cleaned.",
+    "Sorts": [
+     16
+    ]
+   },
+   {
+    "Words": "Use of rancid shortening.",
+    "Sorts": [
+     13
+    ]
+   },
+   {
+    "Words": "Improper storage of ingredients.",
+    "Sorts": [
+     16
+    ]
+   },
+   {
+    "Words": "Under or over baking.",
+    "Sorts": [
+     5
+    ]
+   }
+  ],
+  "Paragraph": "55 l"
+ },
+ {
+  "ID": "poor-keeping-qualities",
+  "Causes": [
+   {
+    "Words": "Insufficient shortening.",
+    "Sorts": [
+     13
+    ]
+   },
+   {
+    "Words": "Improper cooling of bread.",
+    "Sorts": [
+     16
+    ]
+   },
+   {
+    "Words": "Too stiff or too slack a dough.",
+    "Sorts": [
+     8
+    ]
+   },
+   {
+    "Words": "Oven temperatures too low.",
+    "Sorts": [
+     4
+    ]
+   },
+   {
+    "Words": "Poor molding.",
+    "Sorts": [
+     9
+    ]
+   },
+   {
+    "Words": "Overproofing.",
+    "Sorts": [
+     0
+    ]
+   },
+   {
+    "Words": "Unsanitary storage conditions.",
+    "Sorts": [
+     16
+    ]
+   },
+   {
+    "Words": "Excessive temperature and humidity in storage.",
+    "Sorts": [
+     16
+    ]
+   },
+   {
+    "Words": "Breaks or cracks in crust.",
+    "Sorts": [
+     16
+    ]
+   },
+   {
+    "Words": "Exposure to air of the uncrusted sides of garrison bread.",
+    "Sorts": [
+     16
+    ]
+   }
+  ],
+  "Paragraph": "55 m"
+ }
+]

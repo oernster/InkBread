@@ -1,0 +1,104 @@
+[
+ {
+  "ID": "2-acetyl-1-pyrroline",
+  "Name": "2-acetyl-1-pyrroline",
+  "Formula": "C6H9NO",
+  "Atoms": [
+   {
+    "N": 1,
+    "Sign": "O",
+    "X": 5.3122,
+    "Y": 0.5282
+   },
+   {
+    "N": 2,
+    "Sign": "N",
+    "X": 2.809,
+    "Y": -0.4197
+   },
+   {
+    "N": 3,
+    "Sign": "C",
+    "X": 2.309,
+    "Y": 1.1191
+   },
+   {
+    "N": 4,
+    "Sign": "C",
+    "X": 3.309,
+    "Y": 1.1191
+   },
+   {
+    "N": 5,
+    "Sign": "C",
+    "X": 2,
+    "Y": 0.1681
+   },
+   {
+    "N": 6,
+    "Sign": "C",
+    "X": 3.618,
+    "Y": 0.1681
+   },
+   {
+    "N": 7,
+    "Sign": "C",
+    "X": 4.5691,
+    "Y": -0.141
+   },
+   {
+    "N": 8,
+    "Sign": "C",
+    "X": 4.777,
+    "Y": -1.1191
+   }
+  ],
+  "Bonds": [
+   {
+    "From": 1,
+    "To": 7,
+    "Order": 2
+   },
+   {
+    "From": 2,
+    "To": 5,
+    "Order": 1
+   },
+   {
+    "From": 2,
+    "To": 6,
+    "Order": 2
+   },
+   {
+    "From": 3,
+    "To": 4,
+    "Order": 1
+   },
+   {
+    "From": 3,
+    "To": 5,
+    "Order": 1
+   },
+   {
+    "From": 4,
+    "To": 6,
+    "Order": 1
+   },
+   {
+    "From": 6,
+    "To": 7,
+    "Order": 1
+   },
+   {
+    "From": 7,
+    "To": 8,
+    "Order": 1
+   }
+  ],
+  "From": {
+   "Name": "PubChem: 2-Acetyl-1-pyrroline",
+   "Address": "https://pubchem.ncbi.nlm.nih.gov/compound/522834",
+   "Licence": "Public domain"
+  }
+ }
+]

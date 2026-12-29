@@ -1,0 +1,802 @@
+[
+ {
+  "ID": "eurysaces",
+  "Name": "Marcus Vergilius Eurysaces",
+  "Under": "Baker of Rome with a famous tomb",
+  "Group": "bakers",
+  "Life": "1st century BC",
+  "Year": -60,
+  "Moments": [
+   "a-baker-builds-his-tomb"
+  ],
+  "Words": [
+   {
+    "Sentences": [
+     "The tomb of Marcus Vergilius Eurysaces the baker is one of the largest and best-preserved freedman funerary monuments in Rome.",
+     "Its sculpted frieze is a classic example of the \"plebeian style\" in Roman sculpture."
+    ],
+    "From": {
+     "Name": "Wikipedia: Tomb of Eurysaces the Baker",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1393824554",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1393824554
+    }
+   }
+  ],
+  "See": [
+   "moment/a-baker-builds-his-tomb"
+  ]
+ },
+ {
+  "ID": "vitruvius",
+  "Name": "Vitruvius",
+  "Under": "Architect who described a water mill",
+  "Group": "writers",
+  "Life": "about 80 to 70 BC, to after 15 BC",
+  "Year": -80,
+  "Moments": [
+   "vitruvius-describes-a-water-mill"
+  ],
+  "Words": [
+   {
+    "Sentences": [
+     "As the only treatise on architecture to survive from antiquity, it has been regarded since the Renaissance as the first book on architectural theory, as well as a major source on the canon of classical architecture."
+    ],
+    "From": {
+     "Name": "Wikipedia: Vitruvius",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1386257645",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1386257645
+    }
+   },
+   {
+    "Sentences": [
+     "The Roman engineer Vitruvius has the first technical description of a watermill, dated to 40/10 BC; the device is fitted with an undershot wheel and power is transmitted via a gearing mechanism."
+    ],
+    "From": {
+     "Name": "Wikipedia: Watermill",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1376990395",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1376990395
+    }
+   }
+  ],
+  "See": [
+   "moment/vitruvius-describes-a-water-mill"
+  ]
+ },
+ {
+  "ID": "pliny",
+  "Name": "Pliny the Elder",
+  "Under": "Writer who noted bread raised with beer foam",
+  "Group": "writers",
+  "Life": "23 or 24 to 79 AD",
+  "Year": 23,
+  "Words": [
+   {
+    "Sentences": [
+     "Pliny wrote the encyclopedic Naturalis Historia (Natural History), a thirty-seven-volume work covering a vast array of topics on human knowledge and the natural world, which became an editorial model for encyclopedias."
+    ],
+    "From": {
+     "Name": "Wikipedia: Pliny the Elder",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392601225",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392601225
+    }
+   },
+   {
+    "Sentences": [
+     "Pliny the Elder reported that the Gauls and Iberians used the foam skimmed from beer to produce \"a lighter kind of bread than other peoples\"."
+    ],
+    "From": {
+     "Name": "Wikipedia: History of bread",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1390368618",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1390368618
+    }
+   }
+  ]
+ },
+ {
+  "ID": "parmentier",
+  "Name": "Antoine-Augustin Parmentier",
+  "Under": "Pharmacist who taught at a school for bakers",
+  "Group": "scientists and doctors",
+  "Life": "12 August 1737 to 13 December 1813",
+  "Year": 1737,
+  "Moments": [
+   "a-school-for-bakers"
+  ],
+  "Words": [
+   {
+    "Sentences": [
+     "Parmentier also founded a school of breadmaking and studied methods of conserving food, including refrigeration.",
+     "In 1779, Parmentier was appointed to teach at the Free School of Bakery to help stabilize Paris's food supply by making bread in a more cost-efficient fashion.",
+     "In that same year, he published Manière de faire le pain de pommes de terre, sans mélange de farine (How to make potato bread, without mixing flour), in which he described how one can make potato bread that still has all the characteristics of wheat bread.",
+     "In 1771, Parmentier won an essay contest in which all the judges voted the potato as the best substitute for ordinary flour."
+    ],
+    "From": {
+     "Name": "Wikipedia: Antoine-Augustin Parmentier",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1385868158",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1385868158
+    }
+   }
+  ],
+  "See": [
+   "moment/a-school-for-bakers"
+  ]
+ },
+ {
+  "ID": "turgot",
+  "Name": "Anne Robert Jacques Turgot",
+  "Under": "Minister in the year of the Flour War",
+  "Group": "ministers and preachers",
+  "Life": "10 May 1727 to 18 March 1781",
+  "Year": 1727,
+  "Moments": [
+   "the-flour-war"
+  ],
+  "Words": [
+   {
+    "Sentences": [
+     "Sometimes considered a physiocrat, he is today best remembered as an early advocate for economic liberalism."
+    ],
+    "From": {
+     "Name": "Wikipedia: Anne Robert Jacques Turgot",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1393551610",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1393551610
+    }
+   },
+   {
+    "Sentences": [
+     "Accordingly, Turgot abolished police regulations and established free trade in grain on 13 September 1774."
+    ],
+    "From": {
+     "Name": "Wikipedia: Flour War",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1374601266",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1374601266
+    }
+   }
+  ],
+  "See": [
+   "moment/the-flour-war"
+  ]
+ },
+ {
+  "ID": "evans",
+  "Name": "Oliver Evans",
+  "Under": "Inventor of a mill that worked by itself",
+  "Group": "inventors and makers",
+  "Life": "13 September 1755 to 15 April 1819",
+  "Year": 1755,
+  "Moments": [
+   "a-mill-that-feeds-itself"
+  ],
+  "Words": [
+   {
+    "Sentences": [
+     "Going into business with his brothers, he worked for over a decade designing, building and perfecting an automated mill with devices such as bucket chains and conveyor belts.",
+     "When the mill opened in 1785 it was of a conventional design, but over the next five years, Evans began to experiment with inventions to reduce the reliance upon labor for milling.",
+     "In 1790, upon introduction of federal patent law, Evans immediately applied for protection for his milling designs and was granted the third US patent, with his application personally examined and approved by Secretary of State Thomas Jefferson, Secretary of War Henry Knox, and Attorney-General Edmund Randolph.",
+     "The guide's list of subscribers was topped by George Washington, Thomas Jefferson and Edmund Randolph when the first edition appeared in print in 1795."
+    ],
+    "From": {
+     "Name": "Wikipedia: Oliver Evans",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1380877851",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1380877851
+    }
+   }
+  ],
+  "See": [
+   "moment/a-mill-that-feeds-itself"
+  ]
+ },
+ {
+  "ID": "accum",
+  "Name": "Friedrich Accum",
+  "Under": "Chemist who wrote against false food",
+  "Group": "scientists and doctors",
+  "Life": "29 March 1769 to 28 June 1838",
+  "Year": 1769,
+  "Moments": [
+   "accum-names-what-is-in-the-bread"
+  ],
+  "Words": [
+   {
+    "Sentences": [
+     "He also published a book on bread (A Treatise on the Art of Making Good and Wholesome Bread)."
+    ],
+    "From": {
+     "Name": "Wikipedia: Friedrich Accum",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1385998638",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1385998638
+    }
+   },
+   {
+    "Sentences": [
+     "Frederick Accum was the first to raise alarm to the food adulteration in 1820."
+    ],
+    "From": {
+     "Name": "Wikipedia: History of bread",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1390368618",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1390368618
+    }
+   }
+  ],
+  "See": [
+   "moment/accum-names-what-is-in-the-bread"
+  ]
+ },
+ {
+  "ID": "graham",
+  "Name": "Sylvester Graham",
+  "Under": "Minister who preached coarse flour",
+  "Group": "ministers and preachers",
+  "Life": "5 July 1794 to 11 September 1851",
+  "Year": 1794,
+  "Moments": [
+   "graham-writes-on-bread"
+  ],
+  "Words": [
+   {
+    "Sentences": [
+     "He was known for his emphasis on vegetarianism, the temperance movement, and eating whole-grain bread.",
+     "His preaching inspired the graham flour, graham bread, and graham cracker products.",
+     "In 1837, he published Treatise on Bread and Bread-Making, which included a history of bread and instructions for preparing what became known as Graham bread."
+    ],
+    "From": {
+     "Name": "Wikipedia: Sylvester Graham",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1386897951",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1386897951
+    }
+   }
+  ],
+  "See": [
+   "moment/graham-writes-on-bread"
+  ]
+ },
+ {
+  "ID": "acton",
+  "Name": "Eliza Acton",
+  "Under": "Writer of The English Bread-Book",
+  "Group": "writers",
+  "Life": "17 April 1799 to 13 February 1859",
+  "Year": 1799,
+  "Words": [
+   {
+    "Sentences": [
+     "In 1857 Acton published The English Bread-Book for Domestic Use, a more academic and studious work than Modern Cookery.",
+     "The work consisted of a history of bread-making in England, a study of European methods of baking and numerous recipes.",
+     "Acton also included information about the adulteration of bread by flour millers and bakers of the time, which included the addition of alum and what she called \"other deleterious substances\"."
+    ],
+    "From": {
+     "Name": "Wikipedia: Eliza Acton",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392672205",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392672205
+    }
+   }
+  ]
+ },
+ {
+  "ID": "zang",
+  "Name": "August Zang",
+  "Under": "Officer who opened a Vienna bakery in Paris",
+  "Group": "bakers",
+  "Life": "2 August 1807 to 4 March 1888",
+  "Year": 1807,
+  "Moments": [
+   "a-vienna-bakery-in-paris"
+  ],
+  "Words": [
+   {
+    "Sentences": [
+     "The son of Christophe Boniface Zang, a Vienna surgeon, August Zang became an artillery officer before he went to Paris, probably in 1837, to establish a bakery, Boulangerie Viennoise, which opened in 1838 or 1839.",
+     "He also had a major influence on French baking methods.",
+     "The bakery was quickly imitated, and its Austrian kipfel became the French croissant."
+    ],
+    "From": {
+     "Name": "Wikipedia: August Zang",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1384955659",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1384955659
+    }
+   },
+   {
+    "Sentences": [
+     "In either 1838 or 1839, an Austrian artillery officer, August Zang, founded a Viennese bakery (Boulangerie Viennoise) at 92, rue de Richelieu in Paris."
+    ],
+    "From": {
+     "Name": "Wikipedia: Croissant",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1390857374",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1390857374
+    }
+   }
+  ],
+  "See": [
+   "moment/a-vienna-bakery-in-paris"
+  ]
+ },
+ {
+  "ID": "bird",
+  "Name": "Alfred Bird",
+  "Under": "Chemist who made a baking powder",
+  "Group": "inventors and makers",
+  "Life": "1811 to 15 December 1878",
+  "Year": 1811,
+  "Moments": [
+   "bird-mixes-a-powder"
+  ],
+  "Words": [
+   {
+    "Sentences": [
+     "In 1843, Bird invented Bird's Fermenting Powder, a baking powder, to make yeast-free bread for his wife.",
+     "This formula for baking powder is similar to modern baking powders."
+    ],
+    "From": {
+     "Name": "Wikipedia: Alfred Bird",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392567923",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392567923
+    }
+   },
+   {
+    "Sentences": [
+     "The first commercially sold baking powder ever was Borwick's Baking Powder, launched in England in 1842 by George Borwick."
+    ],
+    "From": {
+     "Name": "Wikipedia: Baking powder",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392244916",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392244916
+    }
+   }
+  ],
+  "See": [
+   "moment/bird-mixes-a-powder"
+  ]
+ },
+ {
+  "ID": "horsford",
+  "Name": "Eben Norton Horsford",
+  "Under": "Chemist of phosphate baking powder",
+  "Group": "inventors and makers",
+  "Life": "27 July 1818 to 1 January 1893",
+  "Year": 1818,
+  "Moments": [
+   "horsfords-phosphate"
+  ],
+  "Words": [
+   {
+    "Sentences": [
+     "He enjoyed remarkable success through his development of processes for manufacturing baking powder and condensed milk.",
+     "Horsford's development of baking powder was designated a National Historic Chemical Landmark in 2006."
+    ],
+    "From": {
+     "Name": "Wikipedia: Eben Norton Horsford",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1384666776",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1384666776
+    }
+   },
+   {
+    "Sentences": [
+     "In 1856, Eben Norton Horsford, the Rumford Professor at Harvard University, received an American patent, for monocalcium phosphate, for baking powder.",
+     "In 1861, Horsford published The theory and art of breadmaking: A new process without the use of ferment, describing his innovations."
+    ],
+    "From": {
+     "Name": "Wikipedia: Baking powder",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392244916",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392244916
+    }
+   }
+  ],
+  "See": [
+   "moment/horsfords-phosphate",
+   "topic/raising",
+   "patent/US14722A",
+   "patent/US42140A"
+  ]
+ },
+ {
+  "ID": "washburn",
+  "Name": "Cadwallader C. Washburn",
+  "Under": "Mill owner of Minneapolis",
+  "Group": "inventors and makers",
+  "Life": "22 April 1818 to 14 May 1882",
+  "Year": 1818,
+  "Moments": [
+   "flour-dust-explodes"
+  ],
+  "Words": [
+   {
+    "Sentences": [
+     "In 1866, he built his own Washburn \"B\" Mill, which was thought at the time to be too large to ever turn a profit.",
+     "However, he succeeded and in 1874 built an even larger Washburn \"A\" Mill.",
+     "The original \"A\" mill complex was destroyed, along with several nearby buildings, in a flour explosion in 1878, but was later rebuilt."
+    ],
+    "From": {
+     "Name": "Wikipedia: Cadwallader C. Washburn",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1364566779",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1364566779
+    }
+   }
+  ],
+  "See": [
+   "moment/flour-dust-explodes"
+  ]
+ },
+ {
+  "ID": "dauglish",
+  "Name": "John Dauglish",
+  "Under": "Maker of bread raised with gas in water",
+  "Group": "inventors and makers",
+  "Life": "1824 to 1866",
+  "Year": 1824,
+  "Moments": [
+   "bread-without-yeast"
+  ],
+  "Words": [
+   {
+    "Sentences": [
+     "It was established in 1862 by John Dauglish as a bakery using a new method he had developed for breadmaking which did not use yeast.",
+     "A patent for the new method of bread making was granted in 1856.",
+     "In 1859 Dauglish presented a paper on his new method to the Royal Society of Arts, for which he received a silver medal."
+    ],
+    "From": {
+     "Name": "Wikipedia: Aerated Bread Company",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1390615642",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1390615642
+    }
+   }
+  ],
+  "See": [
+   "moment/bread-without-yeast"
+  ]
+ },
+ {
+  "ID": "fleischmann",
+  "Name": "Charles Louis Fleischmann",
+  "Under": "Yeast maker",
+  "Group": "inventors and makers",
+  "Life": "3 November 1834 to 10 December 1897",
+  "Year": 1834,
+  "Moments": [
+   "pressed-yeast-in-ohio"
+  ],
+  "Words": [
+   {
+    "Sentences": [
+     "In the late 1860s, he and his brother Maximilian created America's first commercially produced compressed yeast, which revolutionized baking in a way that made mass production and consumption of bread possible.",
+     "In 1865, Fleischmann came to the United States, and was disappointed in the quality of locally baked bread in the Cincinnati, Ohio, region.",
+     "The brothers, along with another business partner named James Gaff, founded what became the Fleischmann Yeast Company in Riverside, Cincinnati, in 1868.",
+     "In 1876, they exhibited a Model Vienna Bakery at the Centennial Exposition in Philadelphia, which brought international publicity and sales exposure to the fledgling company, and yeast sales dramatically increased."
+    ],
+    "From": {
+     "Name": "Wikipedia: Charles Louis Fleischmann",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1387420942",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1387420942
+    }
+   }
+  ],
+  "See": [
+   "moment/pressed-yeast-in-ohio"
+  ]
+ },
+ {
+  "ID": "lee",
+  "Name": "Joseph Lee",
+  "Under": "Baker who invented a kneading machine",
+  "Group": "bakers",
+  "Life": "4 July 1848 to 11 June 1908",
+  "Year": 1848,
+  "Moments": [
+   "lees-kneading-machine"
+  ],
+  "Words": [
+   {
+    "Sentences": [
+     "Joseph Lee was born in Charleston, South Carolina on July 4, 1848 to Susan and Henry Lee, who were both enslaved, and grew up in South Carolina, also enslaved.",
+     "Lee was also an innovator, creating machines that successfully automated the process of kneading bread and making breadcrumbs.",
+     "Lee was interested in automating the process of making bread to ensure a uniform quality with less time and effort than it took to knead by hand; he invented a machine that did that and received a patent on August 7, 1894.",
+     "The next year, on June 4, 1895, Lee received a patent for a machine to make breadcrumbs."
+    ],
+    "From": {
+     "Name": "Wikipedia: Joseph Lee (inventor)",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1341279065",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1341279065
+    }
+   }
+  ],
+  "Photographs": [
+   "patent-lee"
+  ],
+  "See": [
+   "step/mix",
+   "oven/bread-machine",
+   "moment/sliced-bread",
+   "patent/US524042A"
+  ]
+ },
+ {
+  "ID": "allinson",
+  "Name": "Thomas Allinson",
+  "Under": "Doctor who sold wholemeal bread",
+  "Group": "scientists and doctors",
+  "Life": "29 March 1858 to 29 November 1918",
+  "Year": 1858,
+  "Words": [
+   {
+    "Sentences": [
+     "He was a proponent of wholemeal (whole grain) bread consumption.",
+     "In 1892, he founded the Natural Food Company with the intention of producing and selling healthy foods; he bought a stone grinding flour mill in Bethnal Green, and a bakery was established shortly afterwards."
+    ],
+    "From": {
+     "Name": "Wikipedia: Thomas Allinson",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1357957881",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1357957881
+    }
+   }
+  ]
+ },
+ {
+  "ID": "saunders",
+  "Name": "Charles E. Saunders",
+  "Under": "Breeder of Marquis wheat",
+  "Group": "plant breeders and botanists",
+  "Life": "2 February 1867 to 25 July 1937",
+  "Year": 1867,
+  "Moments": [
+   "marquis-wheat-goes-west"
+  ],
+  "Words": [
+   {
+    "Sentences": [
+     "Following up his brother's research, he completed development of 'Marquis' wheat in 1904, a cultivar which showed marked superiority in milling quality for bread flour over other varieties popular in western Canada.",
+     "'Marquis' had the advantage of maturing 10 days earlier than its competitors - a factor of great importance in the Canadian wheat belt.",
+     "By 1920, 90% of the wheat grown in western Canada was 'Marquis'.",
+     "Using a technique he devised himself, Saunders ground his own flour and baked his own bread in small loaves to measure volume."
+    ],
+    "From": {
+     "Name": "Wikipedia: Charles E. Saunders",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1336053706",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1336053706
+    }
+   },
+   {
+    "Sentences": [
+     "In 1907, Dr. Charles E. Saunders, Dominion Cerealist (son of Dr. William Saunders), sent 23 pounds of Marquis wheat from Ottawa to the Indian Head Experimental Farm to test the grain under prairie conditions."
+    ],
+    "From": {
+     "Name": "Wikipedia: Marquis wheat",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1371235266",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1371235266
+    }
+   }
+  ],
+  "See": [
+   "moment/marquis-wheat-goes-west"
+  ]
+ },
+ {
+  "ID": "rohwedder",
+  "Name": "Otto Frederick Rohwedder",
+  "Under": "Inventor of a bread slicing machine",
+  "Group": "inventors and makers",
+  "Life": "7 July 1880 to 8 November 1960",
+  "Year": 1880,
+  "Moments": [
+   "sliced-bread"
+  ],
+  "Words": [
+   {
+    "Sentences": [
+     "In 1917 a fire broke out at the factory where Rohwedder was manufacturing his machine.",
+     "In 1927 Rohwedder successfully designed a machine that not only sliced the bread but wrapped it.",
+     "The first loaf of sliced bread was sold commercially on July 7, 1928."
+    ],
+    "From": {
+     "Name": "Wikipedia: Otto Frederick Rohwedder",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1393101090",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1393101090
+    }
+   },
+   {
+    "Sentences": [
+     "A prototype he built in 1912 was destroyed in a fire, and it was not until 1928 that Rohwedder had a fully working machine ready."
+    ],
+    "From": {
+     "Name": "Wikipedia: Sliced bread",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1390352744",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1390352744
+    }
+   }
+  ],
+  "See": [
+   "moment/sliced-bread",
+   "patent/US1867377A",
+   "patent/US1740038A"
+  ]
+ },
+ {
+  "ID": "vavilov",
+  "Name": "Nikolai Vavilov",
+  "Under": "Botanist who gathered the seeds of the world",
+  "Group": "plant breeders and botanists",
+  "Life": "25 November 1887 to 26 January 1943",
+  "Year": 1887,
+  "Moments": [
+   "vavilov-on-where-crops-began"
+  ],
+  "Words": [
+   {
+    "Sentences": [
+     "His research focused on improvement of wheat, maize and other cereal crops.",
+     "In 1927, Vavilov presented his theory of centers of origin to the public at the Fifth International Congress of Genetics in Berlin.",
+     "In his institute at Leningrad, he created the world's largest collection of plant seeds; by 1933, it contained over 148,000 specimens.",
+     "Despite international appeals to free Vavilov, including from the British Prime Minister Winston Churchill, in 1943, he died in prison in Saratov as a result of the harsh conditions.",
+     "Those guarding the seedbank refused to eat its contents, even though by the end of the siege in the spring of 1944, a number of them had died of starvation."
+    ],
+    "From": {
+     "Name": "Wikipedia: Nikolai Vavilov",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1393522096",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1393522096
+    }
+   }
+  ],
+  "See": [
+   "moment/vavilov-on-where-crops-began"
+  ]
+ },
+ {
+  "ID": "mccance",
+  "Name": "Robert McCance",
+  "Under": "Doctor who studied bread and calcium",
+  "Group": "scientists and doctors",
+  "Life": "9 December 1898 to 3 March 1993",
+  "Year": 1898,
+  "Moments": [
+   "the-national-loaf"
+  ],
+  "Words": [
+   {
+    "Sentences": [
+     "Research conducted by McCance led to the introduction of the National Loaf when he conducted research into the absorption and excretion of calcium and other nutrients, which led to a long series of metabolic studies."
+    ],
+    "From": {
+     "Name": "Wikipedia: Robert McCance",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1371990838",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1371990838
+    }
+   }
+  ],
+  "See": [
+   "moment/the-national-loaf"
+  ]
+ },
+ {
+  "ID": "widdowson",
+  "Name": "Elsie Widdowson",
+  "Under": "Scientist who studied flours in the war",
+  "Group": "scientists and doctors",
+  "Life": "21 October 1906 to 14 June 2000",
+  "Year": 1906,
+  "Moments": [
+   "the-national-loaf"
+  ],
+  "Words": [
+   {
+    "Sentences": [
+     "They worked on the chemical composition of the human body, and on the nutritional value of different flours used to make bread.",
+     "Their work began in the early 1940s, when calcium was added to bread."
+    ],
+    "From": {
+     "Name": "Wikipedia: Elsie Widdowson",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1381950306",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1381950306
+    }
+   }
+  ],
+  "See": [
+   "moment/the-national-loaf"
+  ]
+ },
+ {
+  "ID": "david",
+  "Name": "Elizabeth David",
+  "Under": "Writer of English Bread and Yeast Cookery",
+  "Group": "writers",
+  "Life": "26 December 1913 to 22 May 1992",
+  "Year": 1913,
+  "Words": [
+   {
+    "Sentences": [
+     "David's second book on English food was English Bread and Yeast Cookery, which she spent five years researching and writing.",
+     "The work covered the history of bread-making in England and an examination of each ingredient used."
+    ],
+    "From": {
+     "Name": "Wikipedia: Elizabeth David",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1390048871",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1390048871
+    }
+   }
+  ]
+ },
+ {
+  "ID": "calvel",
+  "Name": "Raymond Calvel",
+  "Under": "Professor of baking",
+  "Group": "bakers",
+  "Life": "1913 to 30 August 2005",
+  "Year": 1913,
+  "Words": [
+   {
+    "Sentences": [
+     "He was Julia Child and Simone Beck's teacher for the bread chapter of Mastering the Art of French Cooking Volume 2, as well as an advisor to the Bread Bakers Guild of America during its founding and early competitive efforts in the early 1990s.",
+     "Calvel also wrote the book Le goût du pain (translated into English in 2001 as The Taste of Bread) as a summation of his work."
+    ],
+    "From": {
+     "Name": "Wikipedia: Raymond Calvel",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1326144557",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1326144557
+    }
+   }
+  ]
+ },
+ {
+  "ID": "borlaug",
+  "Name": "Norman Borlaug",
+  "Under": "Breeder of short wheat",
+  "Group": "plant breeders and botanists",
+  "Life": "25 March 1914 to 12 September 2009",
+  "Year": 1914,
+  "Moments": [
+   "short-wheat-from-japan",
+   "wheat-for-mexico"
+  ],
+  "Words": [
+   {
+    "Sentences": [
+     "He took up an agricultural research position with CIMMYT in Mexico, where he developed semi-dwarf, high-yield, disease-resistant wheat varieties.",
+     "As a result, Mexico became a net exporter of wheat by 1963.",
+     "Between 1965 and 1970, wheat yields nearly doubled in Pakistan and India, greatly improving the food security in those nations.",
+     "He was awarded the 1970 Nobel Peace Prize in recognition of his contributions to world peace through increasing food supply.",
+     "During the sixteen years Borlaug remained with the project, he bred a series of remarkably successful high-yield, disease-resistant, semi-dwarf wheat."
+    ],
+    "From": {
+     "Name": "Wikipedia: Norman Borlaug",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1385997711",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1385997711
+    }
+   }
+  ],
+  "See": [
+   "moment/short-wheat-from-japan",
+   "moment/wheat-for-mexico"
+  ]
+ }
+]

@@ -1,0 +1,918 @@
+{
+ "Gas": [
+  {
+   "Salt": 0.0,
+   "Kept": 1435.0,
+   "Lost": 806.0
+  },
+  {
+   "Salt": 0.26,
+   "Kept": 1459.0,
+   "Lost": 649.0
+  },
+  {
+   "Salt": 1.04,
+   "Kept": 1337.0,
+   "Lost": 243.0
+  },
+  {
+   "Salt": 1.73,
+   "Kept": 953.0,
+   "Lost": 30.0
+  },
+  {
+   "Salt": 2.6,
+   "Kept": 569.0,
+   "Lost": 4.0
+  },
+  {
+   "Salt": 3.46,
+   "Kept": 311.0,
+   "Lost": 2.0
+  }
+ ],
+ "Loaves": [
+  {
+   "Salt": 0.0,
+   "Volume": 3.85,
+   "Spread": 0.13
+  },
+  {
+   "Salt": 0.3,
+   "Volume": 3.81,
+   "Spread": 0.08
+  },
+  {
+   "Salt": 1.2,
+   "Volume": 3.49,
+   "Spread": 0.09
+  },
+  {
+   "Salt": 2.0,
+   "Volume": 3.11,
+   "Spread": 0.05
+  },
+  {
+   "Salt": 3.0,
+   "Volume": 2.52,
+   "Spread": 0.02
+  },
+  {
+   "Salt": 4.0,
+   "Volume": 1.93,
+   "Spread": 0.03
+  }
+ ],
+ "Sour": [
+  {
+   "Bakery": "A",
+   "Name": "A1",
+   "PH": 3.67,
+   "Count": 8.82
+  },
+  {
+   "Bakery": "A",
+   "Name": "A2",
+   "PH": 3.71,
+   "Count": 9.04
+  },
+  {
+   "Bakery": "A",
+   "Name": "A3",
+   "PH": 3.63,
+   "Count": 8.84
+  },
+  {
+   "Bakery": "A",
+   "Name": "A4",
+   "PH": 3.53,
+   "Count": 9.08
+  },
+  {
+   "Bakery": "B",
+   "Name": "Bs",
+   "PH": 3.6,
+   "Count": 8.63
+  },
+  {
+   "Bakery": "B",
+   "Name": "B0",
+   "PH": 3.4,
+   "Count": 8.56
+  },
+  {
+   "Bakery": "B",
+   "Name": "B1",
+   "PH": 3.63,
+   "Count": 8.11
+  },
+  {
+   "Bakery": "B",
+   "Name": "B2",
+   "PH": 3.57,
+   "Count": 8.94
+  },
+  {
+   "Bakery": "B",
+   "Name": "B3",
+   "PH": 3.57,
+   "Count": 8.93
+  },
+  {
+   "Bakery": "B",
+   "Name": "B4",
+   "PH": 3.58,
+   "Count": 8.85
+  },
+  {
+   "Bakery": "C",
+   "Name": "C1",
+   "PH": 4.11,
+   "Count": 6.56
+  },
+  {
+   "Bakery": "C",
+   "Name": "C2",
+   "PH": 4.0,
+   "Count": 6.64
+  },
+  {
+   "Bakery": "C",
+   "Name": "C3",
+   "PH": 4.18,
+   "Count": 8.28
+  },
+  {
+   "Bakery": "D",
+   "Name": "D1",
+   "PH": 4.28,
+   "Count": 8.0
+  },
+  {
+   "Bakery": "D",
+   "Name": "D2",
+   "PH": 3.96,
+   "Count": 8.8
+  },
+  {
+   "Bakery": "D",
+   "Name": "D3",
+   "PH": 3.86,
+   "Count": 9.05
+  },
+  {
+   "Bakery": "D",
+   "Name": "D4",
+   "PH": 4.12,
+   "Count": 8.01
+  },
+  {
+   "Bakery": "D",
+   "Name": "D5",
+   "PH": 3.78,
+   "Count": 8.31
+  }
+ ],
+ "NoPH": 2,
+ "Classes": [
+  {
+   "Name": "Strong",
+   "Strength": 300.0,
+   "Protein": 14.5
+  },
+  {
+   "Name": "Medium",
+   "Strength": 220.0,
+   "Protein": 13.5
+  },
+  {
+   "Name": "Weak",
+   "Strength": 160.0,
+   "Protein": 11.5
+  },
+  {
+   "Name": "Cake",
+   "Strength": 115.0,
+   "Protein": 10.5
+  }
+ ],
+ "Firming": [
+  {
+   "Name": "paper bag with a plastic layer, 21 °C",
+   "Rate": 0.51,
+   "Spread": 0.07
+  },
+  {
+   "Name": "bread box, 22 °C",
+   "Rate": 0.27,
+   "Spread": 0.07
+  },
+  {
+   "Name": "plastic bag, 22 °C",
+   "Rate": 0.29,
+   "Spread": 0.03
+  },
+  {
+   "Name": "plastic bag, 8 °C",
+   "Rate": 0.41,
+   "Spread": 0.08
+  }
+ ],
+ "Wheats": [
+  {
+   "Name": "Einkorn",
+   "Protein": 14.6,
+   "Starch": 62.2,
+   "Fibre": 15.1
+  },
+  {
+   "Name": "Emmer",
+   "Protein": 14.5,
+   "Starch": 65.9,
+   "Fibre": 19.1
+  },
+  {
+   "Name": "Spelt",
+   "Protein": 15.2,
+   "Starch": 61.6,
+   "Fibre": 17.3
+  },
+  {
+   "Name": "Hard red spring wheat",
+   "Protein": 17.3,
+   "Starch": 62.3,
+   "Fibre": 19.2
+  }
+ ],
+ "Core": [
+  {
+   "Oven": 200,
+   "Middle": 90,
+   "Minutes": 24.0
+  },
+  {
+   "Oven": 200,
+   "Middle": 95,
+   "Minutes": 26.8
+  },
+  {
+   "Oven": 200,
+   "Middle": 98,
+   "Minutes": 28.8
+  },
+  {
+   "Oven": 220,
+   "Middle": 90,
+   "Minutes": 21.2
+  },
+  {
+   "Oven": 220,
+   "Middle": 95,
+   "Minutes": 22.5
+  },
+  {
+   "Oven": 220,
+   "Middle": 98,
+   "Minutes": 26.8
+  },
+  {
+   "Oven": 240,
+   "Middle": 90,
+   "Minutes": 18.8
+  },
+  {
+   "Oven": 240,
+   "Middle": 95,
+   "Minutes": 21.3
+  },
+  {
+   "Oven": 240,
+   "Middle": 98,
+   "Minutes": 28.3
+  }
+ ],
+ "Curves": [
+  {
+   "ID": "rise-S",
+   "X": [
+    0.23,
+    0.59,
+    0.95,
+    1.32,
+    1.68,
+    2.05,
+    2.41,
+    2.77,
+    3.14,
+    3.5,
+    3.86,
+    4.23,
+    4.59,
+    4.95,
+    5.32,
+    5.68,
+    6.05,
+    6.41,
+    6.77,
+    7.14,
+    7.5,
+    7.86,
+    8.23,
+    8.59,
+    8.95,
+    9.32,
+    9.68,
+    10.05,
+    10.41,
+    10.77,
+    11.14,
+    11.5,
+    11.86,
+    12.23,
+    12.59,
+    12.95,
+    13.32,
+    13.68,
+    14.05,
+    14.41,
+    14.77,
+    15.14,
+    15.5,
+    15.86,
+    16.23,
+    16.59,
+    16.95,
+    17.32,
+    17.68,
+    18.05,
+    18.41,
+    18.77,
+    19.14,
+    19.5,
+    19.86,
+    20.23,
+    20.59,
+    20.95,
+    21.32,
+    21.68,
+    22.05,
+    22.41,
+    22.77,
+    23.14,
+    23.5,
+    23.86
+   ],
+   "Y": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.9,
+    2.7,
+    6.4,
+    10.5,
+    15.4,
+    20.8,
+    26.8,
+    32.7,
+    37.7,
+    41.5,
+    43.9,
+    45.0,
+    43.0,
+    38.4,
+    37.7,
+    37.5,
+    38.5,
+    39.0,
+    37.7,
+    36.8,
+    35.1,
+    30.5,
+    26.7,
+    23.7,
+    21.3,
+    20.3,
+    17.0,
+    15.1,
+    13.9,
+    13.4,
+    11.1,
+    8.3,
+    6.8,
+    4.6,
+    3.0,
+    2.9,
+    2.9,
+    2.2,
+    1.2,
+    0.8,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "ID": "rise-Ss",
+   "X": [
+    0.27,
+    0.63,
+    1.0,
+    1.36,
+    1.72,
+    2.08,
+    2.45,
+    2.81,
+    3.17,
+    3.53,
+    3.89,
+    4.26,
+    4.62,
+    4.98,
+    5.34,
+    5.71,
+    6.07,
+    6.43,
+    6.79,
+    7.15,
+    7.52,
+    7.88,
+    8.24,
+    8.6,
+    8.97,
+    9.33,
+    9.69,
+    10.05,
+    10.42,
+    10.78,
+    11.14,
+    11.5,
+    11.86,
+    12.23,
+    12.59,
+    12.95,
+    13.31,
+    13.68,
+    14.04,
+    14.4,
+    14.76,
+    15.12,
+    15.49,
+    15.85,
+    16.21,
+    16.57,
+    16.94,
+    17.3,
+    17.66,
+    18.02,
+    18.38,
+    18.75,
+    19.11,
+    19.47,
+    19.83,
+    20.2,
+    20.56,
+    20.92,
+    21.28,
+    21.65,
+    22.01,
+    22.37,
+    22.73,
+    23.09,
+    23.46,
+    23.82
+   ],
+   "Y": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.8,
+    1.3,
+    2.9,
+    5.1,
+    7.9,
+    11.6,
+    15.5,
+    19.3,
+    23.0,
+    27.2,
+    31.4,
+    35.7,
+    40.0,
+    43.6,
+    46.5,
+    48.4,
+    48.5,
+    48.2,
+    46.6,
+    44.4,
+    41.8,
+    37.1,
+    34.0,
+    33.2,
+    32.1,
+    31.9,
+    29.7,
+    27.9,
+    26.9,
+    25.2,
+    22.5,
+    19.3,
+    18.6,
+    15.9,
+    13.3,
+    11.1,
+    8.1,
+    5.9,
+    3.8,
+    2.6,
+    1.3,
+    0.8,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "ID": "height-middle",
+   "X": [
+    2.0,
+    121.0,
+    241.0,
+    362.0,
+    481.0,
+    602.0,
+    723.0,
+    842.0,
+    961.0,
+    1083.0,
+    1202.0,
+    1501.0,
+    1681.0
+   ],
+   "Y": [
+    19.9,
+    23.0,
+    28.0,
+    35.0,
+    40.0,
+    46.0,
+    49.1,
+    50.0,
+    51.0,
+    51.0,
+    51.0,
+    51.5,
+    51.5
+   ]
+  },
+  {
+   "ID": "height-side",
+   "X": [
+    243.0,
+    361.0,
+    482.0,
+    604.0,
+    720.0,
+    842.0,
+    963.0,
+    1081.0,
+    1202.0,
+    1502.0,
+    1681.0
+   ],
+   "Y": [
+    26.0,
+    28.5,
+    29.5,
+    29.7,
+    30.2,
+    30.2,
+    30.2,
+    30.5,
+    30.5,
+    30.6,
+    30.6
+   ]
+  },
+  {
+   "ID": "dough-heat",
+   "X": [
+    70.0,
+    99.0,
+    128.0,
+    157.0,
+    186.0,
+    215.0,
+    244.0,
+    273.0,
+    331.0,
+    360.0,
+    389.0,
+    418.0,
+    447.0,
+    476.0,
+    505.0,
+    534.0,
+    563.0,
+    592.0,
+    621.0,
+    650.0,
+    679.0,
+    708.0,
+    737.0,
+    766.0,
+    795.0,
+    825.0,
+    854.0,
+    883.0,
+    912.0,
+    941.0,
+    970.0,
+    999.0,
+    1028.0,
+    1057.0,
+    1086.0,
+    1115.0,
+    1144.0,
+    1173.0,
+    1231.0,
+    1260.0,
+    1289.0,
+    1318.0,
+    1347.0,
+    1376.0,
+    1405.0,
+    1434.0,
+    1463.0,
+    1492.0,
+    1521.0,
+    1550.0,
+    1579.0,
+    1608.0,
+    1637.0,
+    1666.0,
+    1695.0,
+    1725.0,
+    1754.0,
+    1783.0
+   ],
+   "Y": [
+    35.0,
+    37.0,
+    39.0,
+    39.0,
+    41.0,
+    43.0,
+    44.0,
+    47.0,
+    51.0,
+    54.0,
+    57.0,
+    60.0,
+    63.0,
+    66.0,
+    69.0,
+    72.0,
+    76.0,
+    79.0,
+    81.0,
+    84.0,
+    85.0,
+    88.0,
+    91.0,
+    93.0,
+    95.0,
+    96.0,
+    98.0,
+    99.0,
+    100.0,
+    100.0,
+    101.0,
+    102.0,
+    103.0,
+    103.0,
+    103.0,
+    103.0,
+    105.0,
+    105.0,
+    105.0,
+    105.0,
+    105.0,
+    105.0,
+    105.0,
+    105.0,
+    105.0,
+    105.0,
+    105.0,
+    105.0,
+    106.0,
+    106.0,
+    106.0,
+    106.0,
+    106.0,
+    106.0,
+    106.0,
+    106.0,
+    106.0,
+    106.0
+   ]
+  }
+ ],
+ "Heats": [
+  {
+   "Least": 204,
+   "Most": 232,
+   "Where": "oven",
+   "What": "an army bakery's oven, 400 to 450 °F",
+   "Who": "army manual"
+  },
+  {
+   "Least": 140,
+   "Most": 165,
+   "Where": "crust",
+   "What": "the browning reaction runs fast",
+   "Who": "Wikipedia"
+  },
+  {
+   "Least": 120,
+   "Most": 120,
+   "Where": "crust",
+   "What": "above this acrylamide forms",
+   "Who": "FSA"
+  },
+  {
+   "Least": 100,
+   "Most": 100,
+   "Where": "crumb",
+   "What": "the middle of a loaf never passes this",
+   "Who": "army manual"
+  },
+  {
+   "Least": 90,
+   "Most": 98,
+   "Where": "crumb",
+   "What": "loaves were called done in one trial",
+   "Who": "PMC8479013"
+  },
+  {
+   "Least": 55,
+   "Most": 85,
+   "Where": "crumb",
+   "What": "starches begin to swell, each at its own heat",
+   "Who": "Wikipedia"
+  },
+  {
+   "Least": 49,
+   "Most": 49,
+   "Where": "dough",
+   "What": "water hotter than this kills yeast",
+   "Who": "army manual"
+  },
+  {
+   "Least": 26,
+   "Most": 28,
+   "Where": "dough",
+   "What": "yeast works best",
+   "Who": "army manual"
+  }
+ ],
+ "Mills": [
+  {
+   "ID": "hand-stones",
+   "Age": "30,000 years ago or more",
+   "Name": "hand stones"
+  },
+  {
+   "ID": "metate",
+   "Age": "still in use",
+   "Name": "metate, a saddle quern"
+  },
+  {
+   "ID": "quern-stone",
+   "Age": "5th or 4th century BC",
+   "Name": "rotary quern"
+  },
+  {
+   "ID": "watermill",
+   "Age": "3rd century BC",
+   "Name": "watermill"
+  },
+  {
+   "ID": "barbegal-aqueduct-and-mills",
+   "Age": "2nd century",
+   "Name": "16 wheels at Barbegal"
+  },
+  {
+   "ID": "panemone-windmill",
+   "Age": "9th century",
+   "Name": "windmill, upright axle"
+  },
+  {
+   "ID": "post-mill",
+   "Age": "12th century",
+   "Name": "post mill"
+  },
+  {
+   "ID": "roller-mill",
+   "Age": "19th century",
+   "Name": "roller mill"
+  }
+ ],
+ "Early": [
+  {
+   "Name": "Stones that grind plants",
+   "When": "at least 30,000 years ago",
+   "From": -28000,
+   "To": -28000,
+   "Moment": "stones-that-ground-wild-plants"
+  },
+  {
+   "Name": "Crumbs of bread at Shubayqa",
+   "When": "14,600 to 11,600 years ago",
+   "From": -12600,
+   "To": -9600,
+   "Moment": "bread-before-farming"
+  },
+  {
+   "Name": "Wild emmer sown",
+   "When": "as early as 9600 BC",
+   "From": -9600,
+   "To": -9600,
+   "Moment": "wild-emmer-sown"
+  },
+  {
+   "Name": "Clay ovens in homes",
+   "When": "by 6600 BC",
+   "From": -6600,
+   "To": -6600,
+   "Moment": "clay-ovens-in-homes"
+  },
+  {
+   "Name": "An early leavened bread",
+   "When": "as early as 6000 BC",
+   "From": -6000,
+   "To": -6000,
+   "Moment": "an-early-leavened-bread"
+  }
+ ],
+ "Added": [
+  {
+   "Name": "calcium carbonate",
+   "Value": "not less than 300, not more than 455"
+  },
+  {
+   "Name": "iron",
+   "Value": "not less than 2.10"
+  },
+  {
+   "Name": "thiamin (vitamin B1)",
+   "Value": "not less than 0.24"
+  },
+  {
+   "Name": "niacin",
+   "Value": "not less than 2.40"
+  },
+  {
+   "Name": "folic acid",
+   "Value": "0.250"
+  }
+ ]
+}
