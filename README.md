@@ -78,7 +78,7 @@ written "not known".
 - It does not remind you to feed a starter or to bake: it does not run while it is closed. Nor does it say when a starter is ripe.
 - It does not check what you write in My bread. One bake beside another proves little; the page says so. A copy holds no page of Notes.
 
-What you write in My bread is kept until you delete it. It asks for no account and uses no AI. Nothing leaves the tablet but the
+What you write in My bread is kept until you delete it. It asks for no account and has no active AI in the software. Nothing leaves the tablet but the
 requests for an article you ask to read. Each names the app, its version and
 this page, as Wikipedia asks.
 
